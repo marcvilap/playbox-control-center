@@ -2,30 +2,30 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "4.3",
-      "code": 34,
+      "version": "4.4",
+      "code": 35,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3.apk",
-        "sha256": "3a1522920b2009c13e6e3ad3e6abc2cad72ad7018a2d916bbe9e21623bcee13b",
-        "tam": 251143015,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4.apk",
+        "sha256": "3c9ae71443a983f08e9e590085ecc9054220405523467d7aac8ecf5477b5b5c8",
+        "tam": 251153473,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3-PC.zip",
-        "sha256": "54fff8f375c2a08ba433302d00f7b3e8dded6f322e597849cb214353aff9e90b",
-        "tam": 354185696,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4-PC.zip",
+        "sha256": "cf7fb03240a2de82892d66e89949ea987049f72bdb7dfbe79850d11125dd41ff",
+        "tam": 354196264,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4-PC.zip.parte03"
         ]
       },
-      "notas": "Zona Cero 4.3: la llave entra del derecho en la cerradura y opción «Narrador: no» (más miedo: sin narrador, niebla cerrada al empezar y lo primero es escuchar la radio de la policía).",
+      "notas": "Zona Cero 4.4: cada zombi especial tiene su punto débil (gordo: la barriga que brilla; kamikaze: la bomba; bruto: la cabeza), barra de vida en los que aguantan, caída más natural, y el arco y la ballesta llegan en los primeros suministros.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -135,7 +135,7 @@
           }
         ]
       },
-      "firma": "jwPKfXQ9LD3pjG+/fvnmhjDhvUs+CUhO/XJaMfvRax3t+6qUKjomdPdAmqNXFmmQNdTma8XifU/k/3i+pq3zDQ=="
+      "firma": "c5dGwALPlAl+t41+muL0QW+r+YpJxBf4nYbq6x0jclghlShPrpOoFQ1CC44QZbi2oWPiYD1ztExVmB615RsbAw=="
     },
     {
       "id": "piratas",
