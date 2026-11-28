@@ -2,30 +2,30 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "4.2",
-      "code": 33,
+      "version": "4.3",
+      "code": 34,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2.apk",
-        "sha256": "bd081983cea521059f731529fba3e728b4328a4ee7386085256e394e9f501b69",
-        "tam": 251140180,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3.apk",
+        "sha256": "3a1522920b2009c13e6e3ad3e6abc2cad72ad7018a2d916bbe9e21623bcee13b",
+        "tam": 251143015,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2-PC.zip",
-        "sha256": "ecf033cf66fa423f4c858a76d090b140431dbc0bb9562e2794e1cbcbe530d399",
-        "tam": 354182944,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3-PC.zip",
+        "sha256": "54fff8f375c2a08ba433302d00f7b3e8dded6f322e597849cb214353aff9e90b",
+        "tam": 354185696,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.3/ZonaCero-4.3-PC.zip.parte03"
         ]
       },
-      "notas": "Zona Cero 4.2: los zombis salen siempre por un sitio lógico (puertas, fondo de la calle, laterales del escenario, pretil de la azotea), moteros solo en la calle, armas nuevas (ballesta y arco) y opción «Teletransporte» en PlayBox. Incluye la 4.0 (llave pequeña, espejo nítido, efectos al matar).",
+      "notas": "Zona Cero 4.3: la llave entra del derecho en la cerradura y opción «Narrador: no» (más miedo: sin narrador, niebla cerrada al empezar y lo primero es escuchar la radio de la policía).",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -119,10 +119,23 @@
               "No"
             ],
             "defecto": "auto"
+          },
+          {
+            "clave": "narrador",
+            "nombre": "Narrador",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No (más miedo: niebla y radio)"
+            ],
+            "defecto": "si"
           }
         ]
       },
-      "firma": "FpLC2Ql2j9pK8WHeXtzQwwveQuW6mCuoyCKRrIiJF09uWtXEKpT5o/U4WRAOW0NuXX6x4GBjXhXX8zkSS4/gCw=="
+      "firma": "jwPKfXQ9LD3pjG+/fvnmhjDhvUs+CUhO/XJaMfvRax3t+6qUKjomdPdAmqNXFmmQNdTma8XifU/k/3i+pq3zDQ=="
     },
     {
       "id": "piratas",
