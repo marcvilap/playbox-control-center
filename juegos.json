@@ -126,25 +126,26 @@
     },
     {
       "id": "piratas",
-      "version": "0.5",
-      "code": 5,
+      "version": "0.6",
+      "code": 6,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.5/BatallaPirata-0.5.apk",
-        "sha256": "2b3f7d2a1f04ecb48e1ed3d214c3af0e6505d69cb81d2cf38ba3857ffe144770",
-        "tam": 79509359,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.6/BatallaPirata-0.6.apk",
+        "sha256": "52976b160b2a6f9464873b743d888ffadcef953f42da185205febb9d91048054",
+        "tam": 84575313,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.5/BatallaPirata-0.5.apk.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.6/BatallaPirata-0.6.apk.parte00"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.5/Piratas-0.5-PC.zip",
-        "sha256": "2c992acd814cd3b0cf0f890d2a2c7d9cf7a619385c3b4a51c29b056d92abd931",
-        "tam": 37929145,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.6/BatallaPirata-0.6-PC.zip",
+        "sha256": "f7c5aa9c183d8cdf49f424e5a53d74080d1d563a7877bc871a3c4c21f8b4834b",
+        "tam": 115046062,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.5/Piratas-0.5-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.6/BatallaPirata-0.6-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.6/BatallaPirata-0.6-PC.zip.parte01"
         ]
       },
-      "notas": "Batalla Pirata 0.5: la sala se parte en cuatro pistas (cubierta y bodega de cada barco, sin compartir suelo), montacargas pasante y más lento, bala de fuego y bomba de niebla. Sin probar aún en las gafas.",
+      "notas": "Batalla Pirata 0.6: cuatro galeones fondeados alrededor de la batalla (el barco hecho con Magnific), que flanquean al barco rival.",
       "juego": {
         "id": "piratas",
         "nombre": "Batalla Pirata",
@@ -266,7 +267,7 @@
           }
         ]
       },
-      "firma": "AsUeaYlqsxnoUw+3uBiuxpD/+6DnLyaVS4L6JmFN8Sr2gE3+gKkEYnUjgY2Msb9BxR5bReR3S9piL92VrqHtBA=="
+      "firma": "SZYSCVY6JXsFWDyEArEMcHQtsVfG9IGU8a/a1UyDyzvhJ/rXNu/EQPsWYUFWrtRkMuthxTd5ds3SDfEzmgKqDg=="
     }
   ]
 }
