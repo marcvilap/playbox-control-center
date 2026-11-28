@@ -2,29 +2,30 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "3.8",
-      "code": 29,
+      "version": "4.0",
+      "code": 31,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8.apk",
-        "sha256": "7999c368c52a0af05e5363b64fa3a8390f0732a5940cc245cb6150a602a11069",
-        "tam": 251113633,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0.apk",
+        "sha256": "9c19c0a608795a5e0423f3c6eeea77f1967cb1fd919e9aa05f7a8867eb113d4f",
+        "tam": 251122701,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8-PC.zip",
-        "sha256": "d3de2b6d59a94f1f511ca1bb9dacaeba100e42fc38d57be556a8bf055a6b2594",
-        "tam": 211774252,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0-PC.zip",
+        "sha256": "ff803af2c18003d3581df3ce9c1d72be111146f2c9b319e3ea198ccbcbf1e3e3",
+        "tam": 354166760,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0-PC.zip.parte03"
         ]
       },
-      "notas": "Zona Cero 3.8: la aventura con retos (llave, palanca, radio del coche patrulla, tráiler y figura gigante en el vestíbulo, público en la sala de cine), hordas con mejor ritmo y zombis que rodean los obstáculos.",
+      "notas": "Zona Cero 4.0: la llave del coche tiene el tamaño de una llave de verdad; el espejo se ve nítido y con tu personaje iluminado; al matar a un zombi hay aro en el suelo, puntos con rebote, monedas que vuelan a ti, estrellas en los tiros a la cabeza y vibración. Incluye la 3.9 (el cañón baja 14° respecto al mando).",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -106,7 +107,7 @@
           }
         ]
       },
-      "firma": "hM6806UkrTlmbEWHL4StqX0SQRi3Xfp7mi7W50hcrY/1307XH3vNExg9XOlhpvUhSYFu/d8xpXcqJm+tsHVnAw=="
+      "firma": "05X3f8PuvbdnjltrWsufvqHwQk9UV5aKNNW5rKYoBwBRibVBAcskTFKiDU4oz5NIvzXzAYpFN2xFX7h2Z9CyDQ=="
     },
     {
       "id": "piratas",
