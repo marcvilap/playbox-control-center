@@ -110,25 +110,25 @@
     },
     {
       "id": "piratas",
-      "version": "0.3",
-      "code": 3,
+      "version": "0.4",
+      "code": 4,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.3/BatallaPirata-0.3.apk",
-        "sha256": "98383f86d0ca94bb590e8f6253d62312d34b5b8be0c291af637cd498877585ae",
-        "tam": 79500391,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.4/BatallaPirata-0.4.apk",
+        "sha256": "64f19fa0eff1b5ef108a74aa06221c1d883144571c1bec7881e7bc270a1234fc",
+        "tam": 79503495,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.3/BatallaPirata-0.3.apk.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.4/BatallaPirata-0.4.apk.parte00"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.3/Piratas-0.3-PC.zip",
-        "sha256": "88d7b8013b8e9e9711aa10eb6d9cdb66407e058066b9ea3df08baeb5ba89a921",
-        "tam": 37921094,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.4/Piratas-0.4-PC.zip",
+        "sha256": "df3f0adfb9106ece6fe088040a4cc6744d01bc1ccf5d18c2ad0d86a3ac67dbe1",
+        "tam": 37924011,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.3/Piratas-0.3-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.4/Piratas-0.4-PC.zip.parte00"
         ]
       },
-      "notas": "Batalla Pirata 0.3: dos pisos (cubierta arriba y bodega bajo el agua abajo) con montacargas, arco contra el loro bomba y arpón contra el tiburón bomba. Sin probar aún en las gafas.",
+      "notas": "Batalla Pirata 0.4: moverse por el barco con el joystick (izquierdo: saltar; derecho: girar), para salas pequeñas o jugando solo. Sin probar aún en las gafas.",
       "juego": {
         "id": "piratas",
         "nombre": "Batalla Pirata",
@@ -232,10 +232,25 @@
               "Noche"
             ],
             "defecto": "dia"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Moverse con el joystick",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
           }
         ]
       },
-      "firma": "av98ZksXUOSgqrFHHlFFVopVAqKtBRmTrDA4V6d1B9S9telDo00AFMqF2uOSAyuUcoj6G1SYplIVfJRtIjGZBg=="
+      "firma": "7H0ekOWmTbYd6c5dWjRm4KjciXQSvrcqkXnWiqRw+Geyo1uNq7kOMQRs1rDVHkdYlLK93OfIx/A9Ifv0SoKNAA=="
     }
   ]
 }
