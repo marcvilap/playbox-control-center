@@ -2,30 +2,30 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "4.0",
-      "code": 31,
+      "version": "4.2",
+      "code": 33,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0.apk",
-        "sha256": "9c19c0a608795a5e0423f3c6eeea77f1967cb1fd919e9aa05f7a8867eb113d4f",
-        "tam": 251122701,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2.apk",
+        "sha256": "bd081983cea521059f731529fba3e728b4328a4ee7386085256e394e9f501b69",
+        "tam": 251140180,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0-PC.zip",
-        "sha256": "ff803af2c18003d3581df3ce9c1d72be111146f2c9b319e3ea198ccbcbf1e3e3",
-        "tam": 354166760,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2-PC.zip",
+        "sha256": "ecf033cf66fa423f4c858a76d090b140431dbc0bb9562e2794e1cbcbe530d399",
+        "tam": 354182944,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.0/ZonaCero-4.0-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.2/ZonaCero-4.2-PC.zip.parte03"
         ]
       },
-      "notas": "Zona Cero 4.0: la llave del coche tiene el tamaño de una llave de verdad; el espejo se ve nítido y con tu personaje iluminado; al matar a un zombi hay aro en el suelo, puntos con rebote, monedas que vuelan a ti, estrellas en los tiros a la cabeza y vibración. Incluye la 3.9 (el cañón baja 14° respecto al mando).",
+      "notas": "Zona Cero 4.2: los zombis salen siempre por un sitio lógico (puertas, fondo de la calle, laterales del escenario, pretil de la azotea), moteros solo en la calle, armas nuevas (ballesta y arco) y opción «Teletransporte» en PlayBox. Incluye la 4.0 (llave pequeña, espejo nítido, efectos al matar).",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -104,10 +104,25 @@
               "Sí"
             ],
             "defecto": "no"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Automático",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
           }
         ]
       },
-      "firma": "05X3f8PuvbdnjltrWsufvqHwQk9UV5aKNNW5rKYoBwBRibVBAcskTFKiDU4oz5NIvzXzAYpFN2xFX7h2Z9CyDQ=="
+      "firma": "FpLC2Ql2j9pK8WHeXtzQwwveQuW6mCuoyCKRrIiJF09uWtXEKpT5o/U4WRAOW0NuXX6x4GBjXhXX8zkSS4/gCw=="
     },
     {
       "id": "piratas",
