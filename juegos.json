@@ -110,25 +110,25 @@
     },
     {
       "id": "piratas",
-      "version": "0.4",
-      "code": 4,
+      "version": "0.5",
+      "code": 5,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.4/BatallaPirata-0.4.apk",
-        "sha256": "64f19fa0eff1b5ef108a74aa06221c1d883144571c1bec7881e7bc270a1234fc",
-        "tam": 79503495,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.5/BatallaPirata-0.5.apk",
+        "sha256": "2b3f7d2a1f04ecb48e1ed3d214c3af0e6505d69cb81d2cf38ba3857ffe144770",
+        "tam": 79509359,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.4/BatallaPirata-0.4.apk.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.5/BatallaPirata-0.5.apk.parte00"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.4/Piratas-0.4-PC.zip",
-        "sha256": "df3f0adfb9106ece6fe088040a4cc6744d01bc1ccf5d18c2ad0d86a3ac67dbe1",
-        "tam": 37924011,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.5/Piratas-0.5-PC.zip",
+        "sha256": "2c992acd814cd3b0cf0f890d2a2c7d9cf7a619385c3b4a51c29b056d92abd931",
+        "tam": 37929145,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.4/Piratas-0.4-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.5/Piratas-0.5-PC.zip.parte00"
         ]
       },
-      "notas": "Batalla Pirata 0.4: moverse por el barco con el joystick (izquierdo: saltar; derecho: girar), para salas pequeñas o jugando solo. Sin probar aún en las gafas.",
+      "notas": "Batalla Pirata 0.5: la sala se parte en cuatro pistas (cubierta y bodega de cada barco, sin compartir suelo), montacargas pasante y más lento, bala de fuego y bomba de niebla. Sin probar aún en las gafas.",
       "juego": {
         "id": "piratas",
         "nombre": "Batalla Pirata",
@@ -250,7 +250,7 @@
           }
         ]
       },
-      "firma": "7H0ekOWmTbYd6c5dWjRm4KjciXQSvrcqkXnWiqRw+Geyo1uNq7kOMQRs1rDVHkdYlLK93OfIx/A9Ifv0SoKNAA=="
+      "firma": "AsUeaYlqsxnoUw+3uBiuxpD/+6DnLyaVS4L6JmFN8Sr2gE3+gKkEYnUjgY2Msb9BxR5bReR3S9piL92VrqHtBA=="
     }
   ]
 }
