@@ -110,25 +110,25 @@
     },
     {
       "id": "piratas",
-      "version": "0.1",
-      "code": 1,
+      "version": "0.2",
+      "code": 2,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.1/BatallaPirata-0.1.apk",
-        "sha256": "3ae0577dad4873705f7c01803f934fceae3b5e89fee1159e90b1a6bc7c8ac25c",
-        "tam": 79455155,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.2/BatallaPirata-0.2.apk",
+        "sha256": "02d8e3942c9255de5782fec2a7a77e00dce1870418e27d321fdf3d010cc28eda",
+        "tam": 79479823,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.1/BatallaPirata-0.1.apk.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.2/BatallaPirata-0.2.apk.parte00"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.1/Piratas-0.1-PC.zip",
-        "sha256": "34735aaa35f9bb95ba5fb48b424413eb1daa64c738d21cce744cc65ad554f8e8",
-        "tam": 37876326,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.2/Piratas-0.2-PC.zip",
+        "sha256": "512056e6d397afafb9f67711ccf2d10ca90e319c5ee302768e467a55aae30360",
+        "tam": 37900415,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.1/Piratas-0.1-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.2/Piratas-0.2-PC.zip.parte00"
         ]
       },
-      "notas": "Juego nuevo: Batalla Pirata. Dos equipos, cada uno en su barco: cañones, tablas, tormenta y kraken. Primera versión, sin probar aún en las gafas.",
+      "notas": "Batalla Pirata 0.2: loro bomba y tiburón bomba (armas especiales que llegan cada 40 s) y nivel nuevo «Bajo el agua». Sin probar aún en las gafas.",
       "juego": {
         "id": "piratas",
         "nombre": "Batalla Pirata",
@@ -150,6 +150,19 @@
               "15 min"
             ],
             "defecto": "10"
+          },
+          {
+            "clave": "nivel",
+            "nombre": "Nivel",
+            "valores": [
+              "normal",
+              "submarino"
+            ],
+            "etiquetas": [
+              "Normal",
+              "Bajo el agua"
+            ],
+            "defecto": "normal"
           },
           {
             "clave": "dificultad",
@@ -235,7 +248,7 @@
           }
         ]
       },
-      "firma": "1peyv+Ej0CMRcRlVd88bCiYaEN4nPXP+LBXmKApVMg5CFuQ2xSFzwrGfoPiRCsC8n6jHyVSh+lz7fzDBKPQaBw=="
+      "firma": "FPVVwzA2pY6fDUiOLxjoHPwoQmL80/o3jOVb78cyB2g7WG3+iTl+1RcjuBvOgreO2oYod34n0dPF9H+ZklZLAw=="
     }
   ]
 }
