@@ -110,25 +110,25 @@
     },
     {
       "id": "piratas",
-      "version": "0.2",
-      "code": 2,
+      "version": "0.3",
+      "code": 3,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.2/BatallaPirata-0.2.apk",
-        "sha256": "02d8e3942c9255de5782fec2a7a77e00dce1870418e27d321fdf3d010cc28eda",
-        "tam": 79479823,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.3/BatallaPirata-0.3.apk",
+        "sha256": "98383f86d0ca94bb590e8f6253d62312d34b5b8be0c291af637cd498877585ae",
+        "tam": 79500391,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.2/BatallaPirata-0.2.apk.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.3/BatallaPirata-0.3.apk.parte00"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.2/Piratas-0.2-PC.zip",
-        "sha256": "512056e6d397afafb9f67711ccf2d10ca90e319c5ee302768e467a55aae30360",
-        "tam": 37900415,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.3/Piratas-0.3-PC.zip",
+        "sha256": "88d7b8013b8e9e9711aa10eb6d9cdb66407e058066b9ea3df08baeb5ba89a921",
+        "tam": 37921094,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.2/Piratas-0.2-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.3/Piratas-0.3-PC.zip.parte00"
         ]
       },
-      "notas": "Batalla Pirata 0.2: loro bomba y tiburón bomba (armas especiales que llegan cada 40 s) y nivel nuevo «Bajo el agua». Sin probar aún en las gafas.",
+      "notas": "Batalla Pirata 0.3: dos pisos (cubierta arriba y bodega bajo el agua abajo) con montacargas, arco contra el loro bomba y arpón contra el tiburón bomba. Sin probar aún en las gafas.",
       "juego": {
         "id": "piratas",
         "nombre": "Batalla Pirata",
@@ -150,19 +150,6 @@
               "15 min"
             ],
             "defecto": "10"
-          },
-          {
-            "clave": "nivel",
-            "nombre": "Nivel",
-            "valores": [
-              "normal",
-              "submarino"
-            ],
-            "etiquetas": [
-              "Normal",
-              "Bajo el agua"
-            ],
-            "defecto": "normal"
           },
           {
             "clave": "dificultad",
@@ -248,7 +235,7 @@
           }
         ]
       },
-      "firma": "FPVVwzA2pY6fDUiOLxjoHPwoQmL80/o3jOVb78cyB2g7WG3+iTl+1RcjuBvOgreO2oYod34n0dPF9H+ZklZLAw=="
+      "firma": "av98ZksXUOSgqrFHHlFFVopVAqKtBRmTrDA4V6d1B9S9telDo00AFMqF2uOSAyuUcoj6G1SYplIVfJRtIjGZBg=="
     }
   ]
 }
