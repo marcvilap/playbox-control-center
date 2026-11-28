@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "2.2",
-      "code": 13,
+      "version": "3.8",
+      "code": 29,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/2.2/ZonaCero-2.2.apk",
-        "sha256": "934f51a9fc7ce352d933c83e3a42aaffa412f62e6dff5b746719501f62dad9b9",
-        "tam": 244366794,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8.apk",
+        "sha256": "7999c368c52a0af05e5363b64fa3a8390f0732a5940cc245cb6150a602a11069",
+        "tam": 251113633,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/2.2/ZonaCero-2.2.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/2.2/ZonaCero-2.2.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/2.2/ZonaCero-2.2.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/2.2/ZonaCero-2.2-PC.zip",
-        "sha256": "d6486309eb9923765c0bc9fcc47180763c9b13191a9236baf21afbd2bf8d789b",
-        "tam": 205677396,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8-PC.zip",
+        "sha256": "d3de2b6d59a94f1f511ca1bb9dacaeba100e42fc38d57be556a8bf055a6b2594",
+        "tam": 211774252,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/2.2/ZonaCero-2.2-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/2.2/ZonaCero-2.2-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/2.2/ZonaCero-2.2-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/3.8/ZonaCero-3.8-PC.zip.parte02"
         ]
       },
-      "notas": "Menos tirones: ya no hay parones cada pocos segundos, lo que se cargaba en plena partida (zombis, voces, armas) se carga en el menú y el final con el informativo pesa menos en las gafas. Al acabar, «Qué pasó» dice el rendimiento de cada pantalla.",
+      "notas": "Zona Cero 3.8: la aventura con retos (llave, palanca, radio del coche patrulla, tráiler y figura gigante en el vestíbulo, público en la sala de cine), hordas con mejor ritmo y zombis que rodean los obstáculos.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -106,7 +106,7 @@
           }
         ]
       },
-      "firma": "MReybxSV9tKVS6LJTl/k05o5agJNI/w2YmTZWnX/5oqjpZ1OQE+i8QU2tpnk7tcMIDQsIyWm0AXQTb5I5afwDg=="
+      "firma": "hM6806UkrTlmbEWHL4StqX0SQRi3Xfp7mi7W50hcrY/1307XH3vNExg9XOlhpvUhSYFu/d8xpXcqJm+tsHVnAw=="
     },
     {
       "id": "piratas",
