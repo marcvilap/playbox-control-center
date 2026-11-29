@@ -281,6 +281,188 @@
         ]
       },
       "firma": "SZYSCVY6JXsFWDyEArEMcHQtsVfG9IGU8a/a1UyDyzvhJ/rXNu/EQPsWYUFWrtRkMuthxTd5ds3SDfEzmgKqDg=="
+    },
+    {
+      "id": "micromacro",
+      "version": "1.39.0",
+      "code": 44,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.39.0/MicroMacro-1.39.0.apk",
+        "sha256": "2cf2fcb9d90cf66ae52c9863bedd2734ff0d04371e9ee78ce35ac015973834c0",
+        "tam": 153246294,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.39.0/MicroMacro-1.39.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.39.0/MicroMacro-1.39.0.apk.parte01"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.39.0/MicroMacro-1.39.0-PC.zip",
+        "sha256": "3e5c2fa86573d20554f04093cc1867e6c64d61c91b335fb0cd673331f41e9aa2",
+        "tam": 108575273,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.39.0/MicroMacro-1.39.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.39.0/MicroMacro-1.39.0-PC.zip.parte01"
+        ]
+      },
+      "notas": "MICRO·MACRO 1.39.0: primera versión que se lleva entera desde PlayBox (25 minijuegos + aventura del faraón, en equipo)",
+      "juego": {
+        "id": "micromacro",
+        "nombre": "MICRO·MACRO",
+        "paquete": "com.eduroam.micromacro",
+        "prefijo": "MM",
+        "exePC": "MicroMacro.exe",
+        "opciones": [
+          {
+            "clave": "kit",
+            "nombre": "Minijuego",
+            "valores": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20",
+              "21",
+              "22",
+              "23",
+              "24",
+              "25",
+              "26"
+            ],
+            "etiquetas": [
+              "1 · Gegants (10-14)",
+              "2 · Formigues (8-12)",
+              "3 · Clons (8-14)",
+              "4 · Llanterna del temps (8-12)",
+              "5 · Cosmos (10-14)",
+              "6 · Gegants i Nans (8-12)",
+              "7 · Laberint (8-11)",
+              "8 · Tirador (11-15)",
+              "9 · Raigs (10-14)",
+              "10 · Molècules (9-13)",
+              "11 · Geometria viva (10-14)",
+              "12 · Ecos (11-15)",
+              "13 · Circuit (10-14)",
+              "14 · Ecosistema (8-12)",
+              "15 · Mercat (7-11)",
+              "16 · Balança (10-14)",
+              "17 · Cos humà (9-13)",
+              "18 · Volcà (11-15)",
+              "19 · Ritme (7-12)",
+              "20 · Robot (7-12)",
+              "21 · Ponts (11-15)",
+              "22 · Estacions (10-14)",
+              "23 · Reciclatge (6-11)",
+              "24 · El temps (9-13)",
+              "25 · Laboratori (9-13)",
+              "26 · Aventura · El secret del faraó (9-12)"
+            ],
+            "defecto": "1"
+          },
+          {
+            "clave": "idioma",
+            "nombre": "Idioma",
+            "valores": [
+              "es",
+              "ca",
+              "en"
+            ],
+            "etiquetas": [
+              "Castellano",
+              "Català",
+              "English (solo texto)"
+            ],
+            "defecto": "es"
+          },
+          {
+            "clave": "bots",
+            "nombre": "Compañeros simulados",
+            "valores": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "etiquetas": [
+              "Ninguno",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "defecto": "0"
+          },
+          {
+            "clave": "nivel",
+            "nombre": "Nivel (kits 1-2)",
+            "valores": [
+              "0",
+              "1",
+              "2"
+            ],
+            "etiquetas": [
+              "Fácil 8–10",
+              "Normal 10–12",
+              "Difícil 12–14"
+            ],
+            "defecto": "1"
+          },
+          {
+            "clave": "corta",
+            "nombre": "Versión corta (kits 1, 2 y faraón)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          },
+          {
+            "clave": "graficos",
+            "nombre": "Gráficos (kit 1)",
+            "valores": [
+              "1",
+              "2",
+              "4",
+              "3",
+              "5"
+            ],
+            "etiquetas": [
+              "Clásicos",
+              "Nuevos (beta)",
+              "Alto (optimizado)",
+              "Ultra",
+              "Maqueta"
+            ],
+            "defecto": "1"
+          }
+        ]
+      },
+      "firma": "oLpLjrlGdXHn9CknwzUQag4BTpvv7zCS4N0nCvyNvTrllp0fwHDIzhcB/ErnMxZu/JWGmnsCPFQqRi7dbkATBA=="
     }
   ]
 }
