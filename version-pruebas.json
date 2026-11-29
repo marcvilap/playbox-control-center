@@ -1,7 +1,7 @@
 {
-  "version": "0.9.72",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.72.exe",
-  "sha256": "2381120e19f673187972105f8abb3bbb1192c7620e9ff46f9d76bdd9b534bb47",
-  "firma": "85IFH4EqsLonjhnRcOVbtm/vZfp0bBYedZ0ctYUHIGIFItIcJR6Jv7XWEQ1KWFUbjY0G5DVfhYKdHgrcUxndCA==",
-  "notas": "La barra de título de la ventana es del mismo negro que PlayBox y ya no hay destello blanco al abrir."
+  "version": "0.9.73",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.73.exe",
+  "sha256": "f3217f22ba1ccece4fc7b126758c7385b688db727ddaa9cd5516e95a856a5c0d",
+  "firma": "xD5Oh2pDIzv4dQoasZzwmIPydFkAMawcDIzHMlm/8dUakcDT5wjlIK1pF8m0rS8Z/BBHcfgYr/bSXmlqF6TYCw==",
+  "notas": "Juegos: MICRO·MACRO bien maquetado (los 26 minijuegos en rejilla); Horda/Historia solo en Zona Cero"
 }
