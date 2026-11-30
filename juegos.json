@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "4.5",
-      "code": 36,
+      "version": "4.6",
+      "code": 37,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5.apk",
-        "sha256": "162fd4e8cad112b63482c5622d3e541b1e4caf1ae1a5f1b5769bdae38e9a7693",
-        "tam": 254748784,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.6/ZonaCero-4.6.apk",
+        "sha256": "ae78767f1c43817d432a331a69e3751c47fad352c1c14f9c73888e18dabfd6f6",
+        "tam": 254762124,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.6/ZonaCero-4.6.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.6/ZonaCero-4.6.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.6/ZonaCero-4.6.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5-PC.zip",
-        "sha256": "09220de3f7dd24a6fe295f84142db21055d0524139a7364a855bdb6285253d91",
-        "tam": 214008531,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.6/ZonaCero-4.6-PC.zip",
+        "sha256": "aeb13418456fdc3471234137533524aa2adeaf4f11ed1267c87c542f02a3975f",
+        "tam": 214650234,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.6/ZonaCero-4.6-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.6/ZonaCero-4.6-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.6/ZonaCero-4.6-PC.zip.parte02"
         ]
       },
-      "notas": "Zona Cero 4.5: icono y pantalla de carga propios (sin el logo de Godot)",
+      "notas": "Tu personaje ya no aparece delante de ti, se elige también disparando al muñeco, el arma se enfunda al coger una herramienta (etiqueta y luces de guía) y todos los zombis vuelven a ser de polígonos",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -134,7 +134,7 @@
           }
         ]
       },
-      "firma": "lZe0jTczGC2jmOmJdKnlTqrt/T6lkze0Q4SRoFifCg6bMhosxtu1751gydTfzHwUFj1wENS5iyQ7yn4SToDQAQ=="
+      "firma": "xvXzeSVRH74w36Cko0s6crXpkdhZpweT+Gh9eGVT3GzkMtB57eipEh7kdIMte3cVaSPxtJa1aG6VpLXfNAUZBw=="
     },
     {
       "id": "piratas",
