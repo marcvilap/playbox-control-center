@@ -2,30 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "4.4",
-      "code": 35,
+      "version": "4.5",
+      "code": 36,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4.apk",
-        "sha256": "3c9ae71443a983f08e9e590085ecc9054220405523467d7aac8ecf5477b5b5c8",
-        "tam": 251153473,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5.apk",
+        "sha256": "162fd4e8cad112b63482c5622d3e541b1e4caf1ae1a5f1b5769bdae38e9a7693",
+        "tam": 254748784,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4-PC.zip",
-        "sha256": "cf7fb03240a2de82892d66e89949ea987049f72bdb7dfbe79850d11125dd41ff",
-        "tam": 354196264,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5-PC.zip",
+        "sha256": "09220de3f7dd24a6fe295f84142db21055d0524139a7364a855bdb6285253d91",
+        "tam": 214008531,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.4/ZonaCero-4.4-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.5/ZonaCero-4.5-PC.zip.parte02"
         ]
       },
-      "notas": "Zona Cero 4.4: cada zombi especial tiene su punto débil (gordo: la barriga que brilla; kamikaze: la bomba; bruto: la cabeza), barra de vida en los que aguantan, caída más natural, y el arco y la ballesta llegan en los primeros suministros.",
+      "notas": "Zona Cero 4.5: icono y pantalla de carga propios (sin el logo de Godot)",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -135,30 +134,29 @@
           }
         ]
       },
-      "firma": "c5dGwALPlAl+t41+muL0QW+r+YpJxBf4nYbq6x0jclghlShPrpOoFQ1CC44QZbi2oWPiYD1ztExVmB615RsbAw=="
+      "firma": "lZe0jTczGC2jmOmJdKnlTqrt/T6lkze0Q4SRoFifCg6bMhosxtu1751gydTfzHwUFj1wENS5iyQ7yn4SToDQAQ=="
     },
     {
       "id": "piratas",
-      "version": "0.6",
-      "code": 6,
+      "version": "0.7",
+      "code": 7,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.6/BatallaPirata-0.6.apk",
-        "sha256": "52976b160b2a6f9464873b743d888ffadcef953f42da185205febb9d91048054",
-        "tam": 84575313,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.7/BatallaPirata-0.7.apk",
+        "sha256": "c9b60abfeb26fd802f51987034c7c88403644610ede61ef4a8a4a4dd7330eb2b",
+        "tam": 86250448,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.6/BatallaPirata-0.6.apk.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.7/BatallaPirata-0.7.apk.parte00"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.6/BatallaPirata-0.6-PC.zip",
-        "sha256": "f7c5aa9c183d8cdf49f424e5a53d74080d1d563a7877bc871a3c4c21f8b4834b",
-        "tam": 115046062,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.7/BatallaPirata-0.7-PC.zip",
+        "sha256": "f8128cb386e364cb4554ee477b667fa1bab0fd3c0a28c304faacfeb3197ff38c",
+        "tam": 44025984,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.6/BatallaPirata-0.6-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.6/BatallaPirata-0.6-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.7/BatallaPirata-0.7-PC.zip.parte00"
         ]
       },
-      "notas": "Batalla Pirata 0.6: cuatro galeones fondeados alrededor de la batalla (el barco hecho con Magnific), que flanquean al barco rival.",
+      "notas": "Batalla Pirata 0.7: icono y pantalla de carga propios (sin el logo de Godot)",
       "juego": {
         "id": "piratas",
         "nombre": "Batalla Pirata",
@@ -280,31 +278,31 @@
           }
         ]
       },
-      "firma": "SZYSCVY6JXsFWDyEArEMcHQtsVfG9IGU8a/a1UyDyzvhJ/rXNu/EQPsWYUFWrtRkMuthxTd5ds3SDfEzmgKqDg=="
+      "firma": "tYxwr2D4IECmAjUyQoB/EuFXrvcGmJiX3rgCl7nVtKORPfuBr2FjGJ3hw/1hcGVaON/ukk64HKT3SzJF0GZmBw=="
     },
     {
       "id": "micromacro",
-      "version": "1.41.0",
-      "code": 46,
+      "version": "1.42.0",
+      "code": 47,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.41.0/MicroMacro-1.41.0.apk",
-        "sha256": "3f63b16a6a0eca46c77d075ba24057d341b9cf87dd2bb245a549a3940e5934d9",
-        "tam": 153246294,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.42.0/MicroMacro-1.42.0.apk",
+        "sha256": "406a2ef5d7de01910651523384753f4aa3372c40232be8cbf33208d616b65fbf",
+        "tam": 153505371,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.41.0/MicroMacro-1.41.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.41.0/MicroMacro-1.41.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.42.0/MicroMacro-1.42.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.42.0/MicroMacro-1.42.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.41.0/MicroMacro-1.41.0-PC.zip",
-        "sha256": "6ec664b210e176f2d1e67550f066cc2185f5ff5684324f9c1623ec5b05e022b8",
-        "tam": 108575275,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.42.0/MicroMacro-1.42.0-PC.zip",
+        "sha256": "7631827a5dc683bf946f9af8d6881419f370686dc4d674515061ce56967ff671",
+        "tam": 108733718,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.41.0/MicroMacro-1.41.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.41.0/MicroMacro-1.41.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.42.0/MicroMacro-1.42.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.42.0/MicroMacro-1.42.0-PC.zip.parte01"
         ]
       },
-      "notas": "MICRO·MACRO 1.41.0: sin los gráficos «Polygon» (como la 1.39)",
+      "notas": "MICRO·MACRO 1.42.0: icono y pantalla de carga propios; capturas, temas y edades para el buscador de PlayBox",
       "juego": {
         "id": "micromacro",
         "nombre": "MICRO·MACRO",
@@ -371,7 +369,64 @@
               "25 · Laboratori (9-13)",
               "26 · Aventura · El secret del faraó (9-12)"
             ],
-            "defecto": "1"
+            "defecto": "1",
+            "temas": [
+              "Matemáticas / Tierra y espacio",
+              "Seres vivos y cuerpo / Matemáticas",
+              "Tecnología y programación / Matemáticas",
+              "Sociedad y sostenibilidad / Tierra y espacio",
+              "Tierra y espacio / Física",
+              "Matemáticas / Sociedad y sostenibilidad",
+              "Matemáticas",
+              "Física / Matemáticas",
+              "Física",
+              "Química / Física",
+              "Matemáticas",
+              "Física / Seres vivos y cuerpo",
+              "Física / Tecnología y programación",
+              "Seres vivos y cuerpo / Sociedad y sostenibilidad",
+              "Matemáticas / Sociedad y sostenibilidad",
+              "Física / Matemáticas",
+              "Seres vivos y cuerpo",
+              "Tierra y espacio",
+              "Música / Matemáticas",
+              "Tecnología y programación",
+              "Tecnología y programación / Física",
+              "Tierra y espacio",
+              "Sociedad y sostenibilidad",
+              "Tierra y espacio / Física",
+              "Química",
+              "Historia / Sociedad y sostenibilidad"
+            ],
+            "edades": [
+              "10-14",
+              "8-12",
+              "8-14",
+              "8-12",
+              "10-14",
+              "8-12",
+              "8-11",
+              "11-15",
+              "10-14",
+              "9-13",
+              "10-14",
+              "11-15",
+              "10-14",
+              "8-12",
+              "7-11",
+              "10-14",
+              "9-13",
+              "11-15",
+              "7-12",
+              "7-12",
+              "11-15",
+              "10-14",
+              "6-11",
+              "9-13",
+              "9-13",
+              "9-12"
+            ],
+            "imagenes": true
           },
           {
             "clave": "idioma",
@@ -462,7 +517,7 @@
           }
         ]
       },
-      "firma": "HEb6RDzfHjSFsDa4Lw+SerugG6nqzBQFAYRkb/xeLbZC/ppPcG1vgm6QMSdQL58PVNgOSZqrME5XExDjEokiCw=="
+      "firma": "cbYlY/FstbY+95P/s+JbkzPLmhjEkKjVv/bzKOUfk6JY4eTh7VIz/odwnRJDU1+QkE0YAwow8vwnGxpNpYLsBw=="
     }
   ]
 }
