@@ -284,27 +284,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.40.0",
-      "code": 45,
+      "version": "1.41.0",
+      "code": 46,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.40.0/MicroMacro-1.40.0.apk",
-        "sha256": "f45e845c1adae355e8831b246673624b97ced4da0cf4cda45ce3b32e6f4324ac",
-        "tam": 165192520,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.41.0/MicroMacro-1.41.0.apk",
+        "sha256": "3f63b16a6a0eca46c77d075ba24057d341b9cf87dd2bb245a549a3940e5934d9",
+        "tam": 153246294,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.40.0/MicroMacro-1.40.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.40.0/MicroMacro-1.40.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.41.0/MicroMacro-1.41.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.41.0/MicroMacro-1.41.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.40.0/MicroMacro-1.40.0-PC.zip",
-        "sha256": "0ca4e96802498f843bb154c163e552d02567947a59fe1300b48f8e4d6c8ac420",
-        "tam": 118644548,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.41.0/MicroMacro-1.41.0-PC.zip",
+        "sha256": "6ec664b210e176f2d1e67550f066cc2185f5ff5684324f9c1623ec5b05e022b8",
+        "tam": 108575275,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.40.0/MicroMacro-1.40.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.40.0/MicroMacro-1.40.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.41.0/MicroMacro-1.41.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.41.0/MicroMacro-1.41.0-PC.zip.parte01"
         ]
       },
-      "notas": "MICRO·MACRO 1.40.0: gráficos «Polygon» en el kit 1 (pueblo de POLYGON City, efectos de Synty)",
+      "notas": "MICRO·MACRO 1.41.0: sin los gráficos «Polygon» (como la 1.39)",
       "juego": {
         "id": "micromacro",
         "nombre": "MICRO·MACRO",
@@ -449,22 +449,20 @@
               "2",
               "4",
               "3",
-              "5",
-              "6"
+              "5"
             ],
             "etiquetas": [
               "Clásicos",
               "Nuevos (beta)",
               "Alto (optimizado)",
               "Ultra",
-              "Maqueta",
-              "Polygon (ciudad)"
+              "Maqueta"
             ],
             "defecto": "1"
           }
         ]
       },
-      "firma": "WrLgLayjRKDBiwkZ8dRsA9wmke2dPHNGo+Zbh7JLAQUySncFiZ+lzbN86jm2nUtjDTt88x0gCT5ErOTTis6jCg=="
+      "firma": "HEb6RDzfHjSFsDa4Lw+SerugG6nqzBQFAYRkb/xeLbZC/ppPcG1vgm6QMSdQL58PVNgOSZqrME5XExDjEokiCw=="
     }
   ]
 }
