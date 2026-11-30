@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "4.7",
-      "code": 38,
+      "version": "4.8",
+      "code": 39,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.7/ZonaCero-4.7.apk",
-        "sha256": "00540577d455cd10cfff0f2195e5749e952ddac9b9670637f63fc01b60ff91cc",
-        "tam": 254764647,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.8/ZonaCero-4.8.apk",
+        "sha256": "9bc0773de090764dbf03a6e5b0eeca0e2abfb734281a05e6980e9bb75f222b88",
+        "tam": 255087297,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.7/ZonaCero-4.7.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.7/ZonaCero-4.7.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.7/ZonaCero-4.7.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.8/ZonaCero-4.8.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.8/ZonaCero-4.8.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.8/ZonaCero-4.8.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.7/ZonaCero-4.7-PC.zip",
-        "sha256": "b2065768fc8222e3207ac632375391583caa86c8c4157140c6b4eb6973f9596d",
-        "tam": 214654781,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.8/ZonaCero-4.8-PC.zip",
+        "sha256": "ce53623017c257b74eae9a9ab58991b7e23cbcf8fa6392ca9debcf1b3cc3ee5f",
+        "tam": 214969664,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.7/ZonaCero-4.7-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.7/ZonaCero-4.7-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.7/ZonaCero-4.7-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.8/ZonaCero-4.8-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.8/ZonaCero-4.8-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.8/ZonaCero-4.8-PC.zip.parte02"
         ]
       },
-      "notas": "En equipo (modo Horda) ya se puede elegir personaje. Cerradura del maletero integrada en el coche. El cañón de la pistola baja un poco más.",
+      "notas": "Zombis solo con personas de Polygon. Aviso con huellas si te sales del área. Más calma para los retos. Impactos y pies de los zombis. Música nueva y más miedo, sin narrador. Helicóptero de suministros. Luces hasta el generador. Radio sin cable.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -118,23 +118,10 @@
               "No"
             ],
             "defecto": "auto"
-          },
-          {
-            "clave": "narrador",
-            "nombre": "Narrador",
-            "valores": [
-              "si",
-              "no"
-            ],
-            "etiquetas": [
-              "Sí",
-              "No (más miedo: niebla y radio)"
-            ],
-            "defecto": "si"
           }
         ]
       },
-      "firma": "FYz7v15oh2Z8NV9B7w+0GwSzlFFOza0+JH/sAtZrwFcfZgZU2+a7KJTn62M3jmaIhbXchmobzqTiTEjdXPr5CA=="
+      "firma": "kkdwH21M03MxIgrrDlW6XlVT6V3BMBXHJybm/LCwQ9y22F/EcIy5IQEuzxwNPu1LVbxDZO/SIOg8gNwNYLroCg=="
     },
     {
       "id": "piratas",
