@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "6.6",
-      "code": 57,
+      "version": "6.7",
+      "code": 58,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.6/ZonaCero-6.6.apk",
-        "sha256": "5f72748c706a2b09b20120d2de39b1d4259f2ce2134ff5944df51a6ed3bd116c",
-        "tam": 256586179,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.7/ZonaCero-6.7.apk",
+        "sha256": "bacbd4ca131c16d4d522f7ca2fc6df5504a50dac9f0589e74e50b039c9201b99",
+        "tam": 256591774,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.6/ZonaCero-6.6.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.6/ZonaCero-6.6.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.6/ZonaCero-6.6.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.7/ZonaCero-6.7.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.7/ZonaCero-6.7.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.7/ZonaCero-6.7.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.6/ZonaCero-6.6-PC.zip",
-        "sha256": "fa4f73939bb160a883cee012340bd73c20c8a6da5a5983c838d71d4b0efd5255",
-        "tam": 216332726,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.7/ZonaCero-6.7-PC.zip",
+        "sha256": "09121c68eaf860f771a9a3d4df905b7c3787b58c15eceee2b8edee0efa127ca0",
+        "tam": 216337417,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.6/ZonaCero-6.6-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.6/ZonaCero-6.6-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.6/ZonaCero-6.6-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.7/ZonaCero-6.7-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.7/ZonaCero-6.7-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.7/ZonaCero-6.7-PC.zip.parte02"
         ]
       },
-      "notas": "Cuenta atrás de la palanca que se ve y llega a cero, llave que se queda en la cerradura, pantalla de pedidos que responde mejor, mano al acercarte a las llaves y pecho que no tapa el suelo",
+      "notas": "Más contraste al encender el generador, la puerta del cine avisa de cuándo se abre y no deja entrar antes, y susto dentro de la puerta giratoria",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -134,7 +134,7 @@
           }
         ]
       },
-      "firma": "zEbTT39913HpRBg8du0FtzVzaTD6FR/hn6jZXOHO1no1Dg4HNNvZ1BG2EXJhe4tGCvAUmCTkFAQ3r82JgrrvAA=="
+      "firma": "592Nef0S6dkRw3gaA44n2Gim5detVhuxY6v+ZNl/hzXekcFIQBLlc7geruOaT7UNouaEr6ibPoIqwTIjCCANBQ=="
     },
     {
       "id": "piratas",
