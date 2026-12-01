@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "5.1",
-      "code": 42,
+      "version": "5.2",
+      "code": 43,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.1/ZonaCero-5.1.apk",
-        "sha256": "92bc431d2c55be3815ec2f2fdb42447b508e48f66817948153b5187e0d061e3c",
-        "tam": 255396023,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.2/ZonaCero-5.2.apk",
+        "sha256": "15d738c3e4f4341502324094bdfcec5b73f2b86707ddeab3febfe18276364932",
+        "tam": 255635319,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.1/ZonaCero-5.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.1/ZonaCero-5.1.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.1/ZonaCero-5.1.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.2/ZonaCero-5.2.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.2/ZonaCero-5.2.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.2/ZonaCero-5.2.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.1/ZonaCero-5.1-PC.zip",
-        "sha256": "1e7bb4c122d4688ed2ff104ffcb74fd57ffacd352f199719f016b5c699516584",
-        "tam": 215242591,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.2/ZonaCero-5.2-PC.zip",
+        "sha256": "21a4f78d8015f626873e3eae8467d296eccabb29262961bcf6044c2cddb50a1a",
+        "tam": 215452909,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.1/ZonaCero-5.1-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.1/ZonaCero-5.1-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.1/ZonaCero-5.1-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.2/ZonaCero-5.2-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.2/ZonaCero-5.2-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.2/ZonaCero-5.2-PC.zip.parte02"
         ]
       },
-      "notas": "Al coger una herramienta suena y se nota en la mano.",
+      "notas": "Helicóptero, caja de suministros, bidón, palanca y radio nuevos, hechos como piezas del pack.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -121,7 +121,7 @@
           }
         ]
       },
-      "firma": "mdfzn8ISdEfyLvZozJ2A1A3svHLmuzPOExn1ubQC979aGT6g7Qol4hF5BMdEfdQEZKvBg4mBrFmxqQJlOfTfCQ=="
+      "firma": "mEgFVuwOjE0TGs/fpU9Fa9ezShLX6tKxwoeWQqnu9+thHBubbaRpz21J9zaHzt2E+KiPcxE9MXVTKRXa9DD1BA=="
     },
     {
       "id": "piratas",
