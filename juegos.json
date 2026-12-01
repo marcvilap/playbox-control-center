@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "7.5",
-      "code": 66,
+      "version": "7.6",
+      "code": 67,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.5/ZonaCero-7.5.apk",
-        "sha256": "c693b3acb2776a0e1cb0a4b857da3f450a0582daab894eaa46925dd3ce390e45",
-        "tam": 258142107,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.6/ZonaCero-7.6.apk",
+        "sha256": "f0d865ed5ccc30ab5b24d092a9060ebb9c796e45db670c4b0fa0f187845bdd8e",
+        "tam": 258765276,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.5/ZonaCero-7.5.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.5/ZonaCero-7.5.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.5/ZonaCero-7.5.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.6/ZonaCero-7.6.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.6/ZonaCero-7.6.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.6/ZonaCero-7.6.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.5/ZonaCero-7.5-PC.zip",
-        "sha256": "5e7feb012bac587535ef6571a9a2fb300213dd99ff505d20f4affe155fdf271c",
-        "tam": 217750846,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.6/ZonaCero-7.6-PC.zip",
+        "sha256": "9d241321c77849ed8a8641cce70f1fddba00da79d6031aad2b2405207e7caaeb",
+        "tam": 218370759,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.5/ZonaCero-7.5-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.5/ZonaCero-7.5-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.5/ZonaCero-7.5-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.6/ZonaCero-7.6-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.6/ZonaCero-7.6-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.6/ZonaCero-7.6-PC.zip.parte02"
         ]
       },
-      "notas": "La pantalla grande del vestíbulo enseña la serie de colores; refresco (+40 de vida) y chuches (disparo doble 25 s) se compran con 20 de oro",
+      "notas": "Paso a la sala como en el cine (se apagan las luces y cuenta atrás), película Zombis en pijama a color en la pantalla y música de miedo en la sala",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -134,7 +134,7 @@
           }
         ]
       },
-      "firma": "RUSaIczYafSiTyW43Egm0BJuHv+TD9yiDMrNn/Wwhyg4Tl/QtGbhLoaa7M9ZFpbWyU0uXKCaiPf49kXBghQSDQ=="
+      "firma": "d0xkjHX6wASmV/7GIdxerjasSdFZfKfLfAudDjq/759TiIJn9LY6BWAD5/QCdQsy/yA9HR4lp0d8NoKVMIHuDA=="
     },
     {
       "id": "piratas",
