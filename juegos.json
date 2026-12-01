@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "5.6",
-      "code": 47,
+      "version": "5.7",
+      "code": 48,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.6/ZonaCero-5.6.apk",
-        "sha256": "8ac56285b03cdde4ab5291019fc78046915fce158ad978a8b1a6078d46f7ced5",
-        "tam": 255777004,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7.apk",
+        "sha256": "506a6e36214a96b72dceb83b77ad3ce9787d37af595e43e7b7af22ad1aac976e",
+        "tam": 255776896,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.6/ZonaCero-5.6.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.6/ZonaCero-5.6.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.6/ZonaCero-5.6.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.6/ZonaCero-5.6-PC.zip",
-        "sha256": "c281ad64ae6a974a33ec57673b794de1b51dad8af00ad45f8f283b0046022a37",
-        "tam": 215581872,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7-PC.zip",
+        "sha256": "92a84f8f19a81b64355e40b0a4791359ff88e0974505bbc843ea55cea6abad65",
+        "tam": 215581753,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.6/ZonaCero-5.6-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.6/ZonaCero-5.6-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.6/ZonaCero-5.6-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7-PC.zip.parte02"
         ]
       },
-      "notas": "Los bidones se cogen sin salir del área de juego.",
+      "notas": "El bidón del contenedor vuelve a su sitio. El del maletero sale al parachoques al abrirse.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -121,7 +121,7 @@
           }
         ]
       },
-      "firma": "tIwhoV3H9zjUiEB+8kIyjAnFsvv9yYX2SHjetQVS6apV9z/ufWlCoaKt8/nBeXX6m3ZdZ1pNWwOL8NL1N1spBg=="
+      "firma": "FY+wlJqmCzIkeLYP374fmGAgPIB3DCCXDaTDZUm6q8dQPIaEklTtRSO33LBUoPXHWRk0+X21qHqezc3EfTXXAA=="
     },
     {
       "id": "piratas",
