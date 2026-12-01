@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "5.7",
-      "code": 48,
+      "version": "5.8",
+      "code": 49,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7.apk",
-        "sha256": "506a6e36214a96b72dceb83b77ad3ce9787d37af595e43e7b7af22ad1aac976e",
-        "tam": 255776896,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.8/ZonaCero-5.8.apk",
+        "sha256": "f63bddb54872e41f575e64f80d9fdd332c7bd40a898084ebd985fe131ee26d53",
+        "tam": 255778975,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.8/ZonaCero-5.8.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.8/ZonaCero-5.8.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.8/ZonaCero-5.8.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7-PC.zip",
-        "sha256": "92a84f8f19a81b64355e40b0a4791359ff88e0974505bbc843ea55cea6abad65",
-        "tam": 215581753,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.8/ZonaCero-5.8-PC.zip",
+        "sha256": "43335ee409edd95fef785ac8362c3eb021ef6bd185a0cc1933d20137c5bf4330",
+        "tam": 215584734,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.7/ZonaCero-5.7-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.8/ZonaCero-5.8-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.8/ZonaCero-5.8-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.8/ZonaCero-5.8-PC.zip.parte02"
         ]
       },
-      "notas": "El bidón del contenedor vuelve a su sitio. El del maletero sale al parachoques al abrirse.",
+      "notas": "Coche azul y coche de policía separados.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -121,7 +121,7 @@
           }
         ]
       },
-      "firma": "FY+wlJqmCzIkeLYP374fmGAgPIB3DCCXDaTDZUm6q8dQPIaEklTtRSO33LBUoPXHWRk0+X21qHqezc3EfTXXAA=="
+      "firma": "aigSjz/Bcud1VBUjH8kdOaJmkKWt8SwDYGFfAcDJGMNo1/BxfhgRKR8qV0/ENu5NkFSyAS4t2CTkg7LgX22IBg=="
     },
     {
       "id": "piratas",
