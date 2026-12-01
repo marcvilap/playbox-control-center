@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "4.9",
-      "code": 40,
+      "version": "5.0",
+      "code": 41,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.9/ZonaCero-4.9.apk",
-        "sha256": "b04dee5006186486e3e3b6c18be36779b6f54a417314be100e7225de16a3e573",
-        "tam": 255100310,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.0/ZonaCero-5.0.apk",
+        "sha256": "c542546a532806febad25effdfb05b59f87131a85d45323e5a84a5b37d810327",
+        "tam": 255349095,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.9/ZonaCero-4.9.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.9/ZonaCero-4.9.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.9/ZonaCero-4.9.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.0/ZonaCero-5.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.0/ZonaCero-5.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.0/ZonaCero-5.0.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.9/ZonaCero-4.9-PC.zip",
-        "sha256": "45d33ad8e6d3e2660947aaf0a9803f010fc8bec0ce027124da96ab1af225db32",
-        "tam": 214985160,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.0/ZonaCero-5.0-PC.zip",
+        "sha256": "73f4f4d9304dee520ad5ca2ac4d97708a3bab031a0f7812686b2314e8871ee30",
+        "tam": 215216171,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.9/ZonaCero-4.9-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.9/ZonaCero-4.9-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/4.9/ZonaCero-4.9-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.0/ZonaCero-5.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.0/ZonaCero-5.0-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/5.0/ZonaCero-5.0-PC.zip.parte02"
         ]
       },
-      "notas": "Generador nuevo: se echa la gasolina por el embudo y se arranca tirando del cordón.",
+      "notas": "Generador, llave del coche y flechas del suelo nuevos, hechos como piezas del pack.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -121,7 +121,7 @@
           }
         ]
       },
-      "firma": "EKRG/J8MCfiWVf8mWsZbOb3Qajb8lA+j20upqe8v5wmv+NMBlpsLCv1TdCHItSvx7NzvnOQNadnYUG3usQsZDw=="
+      "firma": "QEywgLIczgr17+pjLmSptNMg9cjGxaBVCFzF3bU91P66pHkdzWNQbA3PmhouGVhN+2pEjYtRXhJvaSpenoHcDA=="
     },
     {
       "id": "piratas",
