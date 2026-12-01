@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "7.8",
-      "code": 69,
+      "version": "8.0",
+      "code": 71,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.8/ZonaCero-7.8.apk",
-        "sha256": "0bcc12331de8e6ef895b5f73543f86ecf4a6728174a4c43957faaab58e89c657",
-        "tam": 258770641,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.0/ZonaCero-8.0.apk",
+        "sha256": "b2931f1d82f7fbc1a9fb7ed3fdb817f31c5bd3eb9ea3f6a2d0c57572ba446c25",
+        "tam": 259147409,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.8/ZonaCero-7.8.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.8/ZonaCero-7.8.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.8/ZonaCero-7.8.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.0/ZonaCero-8.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.0/ZonaCero-8.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.0/ZonaCero-8.0.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.8/ZonaCero-7.8-PC.zip",
-        "sha256": "5d1111be7d2082fba3c823ecfbe08d5b9eaae8e3a07085d95c42d3119f608182",
-        "tam": 218380567,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.0/ZonaCero-8.0-PC.zip",
+        "sha256": "308f37e515f7554e7235b5c5596a66711cf2997570660cdc99fcb46816a5ed2a",
+        "tam": 218758073,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.8/ZonaCero-7.8-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.8/ZonaCero-7.8-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/7.8/ZonaCero-7.8-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.0/ZonaCero-8.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.0/ZonaCero-8.0-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.0/ZonaCero-8.0-PC.zip.parte02"
         ]
       },
-      "notas": "Reloj en la muñeca, más pequeño y con pulsera; la mano ya se ve en las salas oscuras",
+      "notas": "Azotea nueva: se ve la ciudad entera con la luna, cuatro balizas y una bengala que se manejan con las manos, música propia de la huida. Final nuevo: entras en el helicóptero, el piloto se gira y os felicita, y las noticias salen en la tele de la cabina",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -134,7 +134,7 @@
           }
         ]
       },
-      "firma": "zowXWymZOf4lBclbnyr3mVh1ZTKvuD/klmlMHFSOpPfgEyF5xLCMR6BthiQUXnDaVcCtPyiVTjGrN1DeCpC1CQ=="
+      "firma": "9KSBeVXYKXsb50eAYKgM/OIiVRWh6RL4btg7LJPsqMXFHTbKcf0kQyDMl48ovV0eGlZ4rUcRyEJWswGnrA/oAw=="
     },
     {
       "id": "piratas",
