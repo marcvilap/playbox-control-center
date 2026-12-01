@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "6.0",
-      "code": 51,
+      "version": "6.1",
+      "code": 52,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.0/ZonaCero-6.0.apk",
-        "sha256": "ae7895fd72102ab7d49faa7504136459cf424638eed40c82d27ec22f440b471b",
-        "tam": 256199364,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.1/ZonaCero-6.1.apk",
+        "sha256": "897fdb7849eb00930e022d73aacd8a28aa88bdfb1c6fa9271e38e1d4281f9381",
+        "tam": 256225786,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.0/ZonaCero-6.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.0/ZonaCero-6.0.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.0/ZonaCero-6.0.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.1/ZonaCero-6.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.1/ZonaCero-6.1.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.1/ZonaCero-6.1.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.0/ZonaCero-6.0-PC.zip",
-        "sha256": "be6e24a330a3e939c22e3d660a43227c5e8492344f52c5b4d9fa9cc0e436dad9",
-        "tam": 215973579,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.1/ZonaCero-6.1-PC.zip",
+        "sha256": "847625ad60e646f70b0165e2d71b9235112ffa97ffe56318b801489a958b4563",
+        "tam": 215992864,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.0/ZonaCero-6.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.0/ZonaCero-6.0-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.0/ZonaCero-6.0-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.1/ZonaCero-6.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.1/ZonaCero-6.1-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/6.1/ZonaCero-6.1-PC.zip.parte02"
         ]
       },
-      "notas": "El maletero se abre bien jugando en equipo (el bidón ya se puede coger) y el Zomburger se abre llamando al timbre de pedidos",
+      "notas": "Zomburger: tótem de pedidos con pantalla táctil (comida, bebida, postre y PAGAR) en lugar del pulsador",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -121,7 +121,7 @@
           }
         ]
       },
-      "firma": "J5I10TUp2XcTXwg9mXOX7SwFCBwmBbnWnU6zT9oTO/7t4ZzhlZJDkhlAWUZRTZ+2QYQRF9ODkvDX1so+254VCQ=="
+      "firma": "qF2RUqhtnd2MZrTZNaOmIpKhBaKNV/DPtqDSYib1nAtaWWUti3kF+/Ht1hsQv0/M176o7iplT2AZcBi8r7uxDA=="
     },
     {
       "id": "piratas",
