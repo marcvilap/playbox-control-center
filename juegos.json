@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "8.9",
-      "code": 80,
+      "version": "9.0",
+      "code": 81,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.9/ZonaCero-8.9.apk",
-        "sha256": "a1fe369649716707c01a67d7e1f885e9af2f62e3c95a115a77bad7bdd15bddfe",
-        "tam": 259204384,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0.apk",
+        "sha256": "ee83731f1fbbe80bccb5112846595830cc20b289a8790de38f767d2128d05257",
+        "tam": 259207863,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.9/ZonaCero-8.9.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.9/ZonaCero-8.9.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.9/ZonaCero-8.9.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.9/ZonaCero-8.9-PC.zip",
-        "sha256": "b9a02c8404d78ea54b6fcb00816e6a90bf185d5fa697c89ac3f80e41222a85fb",
-        "tam": 218811695,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0-PC.zip",
+        "sha256": "3762db384bcdd81b5f77500aa65c4850851d78dff941f94214ec52f01aa30041",
+        "tam": 218815175,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.9/ZonaCero-8.9-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.9/ZonaCero-8.9-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.9/ZonaCero-8.9-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0-PC.zip.parte02"
         ]
       },
-      "notas": "Pasillos nuevos: planta a oscuras con linternas, el suelo hundido que se cruza por un tablón o una cornisa, una puerta atrancada que se abre a empujones y una falsa salida.",
+      "notas": "Quitada la habitación de los cables: de la escalera se sale directamente a la azotea.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -134,7 +134,7 @@
           }
         ]
       },
-      "firma": "2qWdcKprgLD/GScNjDdVq22tsbjgZaLBOC2r/pYKIFH7HAUbJ6hxj66uDWW6gxUCtOM2nC/Z9LJEKdL5KkoQAg=="
+      "firma": "LjH4SjvCkGKeNctBva2uOWApz82YE40PyFbEXGONitq8W712UNRnO9z37RfE8imQAzQHY7SlGjHEyiQyh1WbAQ=="
     },
     {
       "id": "piratas",
