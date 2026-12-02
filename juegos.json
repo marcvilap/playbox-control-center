@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "8.6",
-      "code": 77,
+      "version": "8.7",
+      "code": 78,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.6/ZonaCero-8.6.apk",
-        "sha256": "d42896bce013cef978dc6af13ea57404f53f255d9981f1d9d4b159be721ad512",
-        "tam": 259167009,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.7/ZonaCero-8.7.apk",
+        "sha256": "e6cf64d353746e19a4c90aa093de382a6efeee7960976ea30f792e917af6a9d1",
+        "tam": 259173916,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.6/ZonaCero-8.6.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.6/ZonaCero-8.6.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.6/ZonaCero-8.6.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.7/ZonaCero-8.7.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.7/ZonaCero-8.7.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.7/ZonaCero-8.7.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.6/ZonaCero-8.6-PC.zip",
-        "sha256": "774e7c27112c9a57c7d57aec39041549b5e7ebc509809b0198cc2629a7495de7",
-        "tam": 218776335,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.7/ZonaCero-8.7-PC.zip",
+        "sha256": "441e2f85e458a911660dce247ddad6b9c49d165e4a89e29017eaf6daadc54d68",
+        "tam": 218782156,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.6/ZonaCero-8.6-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.6/ZonaCero-8.6-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.6/ZonaCero-8.6-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.7/ZonaCero-8.7-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.7/ZonaCero-8.7-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.7/ZonaCero-8.7-PC.zip.parte02"
         ]
       },
-      "notas": "Ya no sale gente atada que haya que salvar, ni en la calle ni en la sala",
+      "notas": "Los compañeros se ven con el personaje que eligieron (brazos y cabeza siguen al jugador), ya no como un muñeco oscuro.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -134,7 +134,7 @@
           }
         ]
       },
-      "firma": "f9zxO9u/WbsShTyMrkV9sT8V0kFo3xcLHhuzAM90D0vacpl3B1TFVp5d1WVedsm+z1fyeW/fEu+sAfKW9IJ7AA=="
+      "firma": "NKKf8dzYmJ3sPeBoJWwQB6WwiKu4tXho4jDINvcu17xhSrwD4by17XDaAVNmsWPcpyOiMXujKEZe/ykPSXIvAQ=="
     },
     {
       "id": "piratas",
