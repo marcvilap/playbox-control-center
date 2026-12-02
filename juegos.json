@@ -2,29 +2,29 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "8.3",
-      "code": 74,
+      "version": "8.4",
+      "code": 75,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.3/ZonaCero-8.3.apk",
-        "sha256": "9941b29b72186f15a80d3428756fcb26cc4c57637fb5f8f1f42abad78b83ed07",
-        "tam": 259156573,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.4/ZonaCero-8.4.apk",
+        "sha256": "256e48e2e34238e69219b03db2b7e7ca974f2196e516c13e3e8eba02f3e9f73b",
+        "tam": 259164177,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.3/ZonaCero-8.3.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.3/ZonaCero-8.3.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.3/ZonaCero-8.3.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.4/ZonaCero-8.4.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.4/ZonaCero-8.4.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.4/ZonaCero-8.4.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.3/ZonaCero-8.3-PC.zip",
-        "sha256": "0f26d8426d9e96b34d9baa5a1b0de09c252a4aeb05cb060388c714d6e1e95e6b",
-        "tam": 218766270,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.4/ZonaCero-8.4-PC.zip",
+        "sha256": "799940a4095841de70a30bf1b986f90577c15614eb4a0f89cff9a70d40349a4e",
+        "tam": 218773377,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.3/ZonaCero-8.3-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.3/ZonaCero-8.3-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.3/ZonaCero-8.3-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.4/ZonaCero-8.4-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.4/ZonaCero-8.4-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/8.4/ZonaCero-8.4-PC.zip.parte02"
         ]
       },
-      "notas": "Montacargas nuevos: dos cabinas estrechas de 1 metro pegadas a los lados (5 personas cada una), con cuadro de mandos, extintor nuevo y entrada por todo el lado; se llaman con un botón verde grande en vez de con palancas. Más sitio para jugar en la sala",
+      "notas": "Helicóptero con mucho más detalle por dentro: cuadernas y techo acolchado, asientos de lona con cinturones, red de carga, correas para agarrarse, botiquín, extintor, auriculares, cajas, torno de rescate y cabina de vuelo con relojes, palancas y luces",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -134,7 +134,7 @@
           }
         ]
       },
-      "firma": "ZL1Orgtp1yLOK4oZhy48PqMh683y7Mmxk9cKQZ2zkopZdZY91xCNw3sf/kVFAustzizVE8836cIjGU5W+k2HAw=="
+      "firma": "jPNKrLPM8augKYUuJAwg0UVu7Rz/ai9D9WmC4ICwYz90gHNd1JUGz8iq4E3lYfTuyw0jxnCyL+lvdzMR1fVOBw=="
     },
     {
       "id": "piratas",
