@@ -2,31 +2,32 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "9.2",
-      "code": 83,
+      "version": "9.3",
+      "code": 84,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.2/ZonaCero-9.2.apk",
-        "sha256": "aa8f8149f6d8d959fc7c2f86d8c19483137a1ab147910cefac13361aa6df68bf",
-        "tam": 345537824,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.3/ZonaCero-9.3.apk",
+        "sha256": "03fe83e1a3a63d0e9f63e4c6c6de5bfd85722aeb0418e3531f331e80f1df7d23",
+        "tam": 379606708,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.2/ZonaCero-9.2.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.2/ZonaCero-9.2.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.2/ZonaCero-9.2.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.2/ZonaCero-9.2.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.3/ZonaCero-9.3.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.3/ZonaCero-9.3.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.3/ZonaCero-9.3.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.3/ZonaCero-9.3.apk.parte03",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.3/ZonaCero-9.3.apk.parte04"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.2/ZonaCero-9.2-PC.zip",
-        "sha256": "b6fd0c47e897e4324e88d8fc33186fdeafe4d795dc3cff818ca21a50200adbfa",
-        "tam": 305029701,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.3/ZonaCero-9.3-PC.zip",
+        "sha256": "ac3369abf8cbb009cc0c759410c55e37819625400451dc4bc86bbc029135d56d",
+        "tam": 339072725,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.2/ZonaCero-9.2-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.2/ZonaCero-9.2-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.2/ZonaCero-9.2-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.2/ZonaCero-9.2-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.3/ZonaCero-9.3-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.3/ZonaCero-9.3-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.3/ZonaCero-9.3-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.3/ZonaCero-9.3-PC.zip.parte03"
         ]
       },
-      "notas": "Teatro (en obras): linterna antigua de asa con menos luz; la mano que la lleva no lleva pistola.",
+      "notas": "Prueba: un modelo hecho con Tripo (un corazón) en el suelo, al salir del montacargas en «4 · Teatro (prueba)».",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -138,7 +139,7 @@
           }
         ]
       },
-      "firma": "p58zJGj09ATngxErzb9d7jAJxyh6uAQ9BcMnXvx9b+vD45d9rrNcfyHpWAnnzgDYCSjKJWvJkzmJSS3fBztoCA=="
+      "firma": "cKVH5ejAlILkiCRLc+QQEmYPSKpXZbe1ER8cQVz0irToGJgkY53+dySzxMe8Ph46Y1TfWBUTqJMy6MR1bf/ODg=="
     },
     {
       "id": "piratas",
