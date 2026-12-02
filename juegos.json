@@ -2,29 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "9.0",
-      "code": 81,
+      "version": "9.1",
+      "code": 82,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0.apk",
-        "sha256": "ee83731f1fbbe80bccb5112846595830cc20b289a8790de38f767d2128d05257",
-        "tam": 259207863,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.1/ZonaCero-9.1.apk",
+        "sha256": "5217bc55b5aca0c25922fc99a0f3fc4091a9c8e8dd727283896d8a84a1fe3802",
+        "tam": 339990184,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.1/ZonaCero-9.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.1/ZonaCero-9.1.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.1/ZonaCero-9.1.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.1/ZonaCero-9.1.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0-PC.zip",
-        "sha256": "3762db384bcdd81b5f77500aa65c4850851d78dff941f94214ec52f01aa30041",
-        "tam": 218815175,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.1/ZonaCero-9.1-PC.zip",
+        "sha256": "e4a576dbde8dca13d2837344b968ac9354fb55eb3a7d2ed68fde87d6b554c5d3",
+        "tam": 299488841,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.0/ZonaCero-9.0-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.1/ZonaCero-9.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.1/ZonaCero-9.1-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.1/ZonaCero-9.1-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.1/ZonaCero-9.1-PC.zip.parte03"
         ]
       },
-      "notas": "Quitada la habitación de los cables: de la escalera se sale directamente a la azotea.",
+      "notas": "En obras: la planta 4 pasa a ser un teatro abandonado. Para verlo directamente: Empieza en → 4 · Teatro (prueba). Terminada solo la primera estancia (cortinas y máscaras).",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -69,12 +71,14 @@
             "valores": [
               "1",
               "2",
-              "3"
+              "3",
+              "4"
             ],
             "etiquetas": [
               "1 · Calle",
               "2 · Cine",
-              "3 · Huida"
+              "3 · Huida",
+              "4 · Teatro (prueba)"
             ],
             "defecto": "1"
           },
@@ -134,7 +138,7 @@
           }
         ]
       },
-      "firma": "LjH4SjvCkGKeNctBva2uOWApz82YE40PyFbEXGONitq8W712UNRnO9z37RfE8imQAzQHY7SlGjHEyiQyh1WbAQ=="
+      "firma": "PJtbDNI+iEW+odDBZlGwN/z4mSvDLS09gOHFiCdkkN+L9QGz1e+mtP9fQvb2tlsYmFfVdBJclB7OaC4G4fiAAw=="
     },
     {
       "id": "piratas",
