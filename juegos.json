@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "9.6",
-      "code": 87,
+      "version": "9.7",
+      "code": 88,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.6/ZonaCero-9.6.apk",
-        "sha256": "1b48f9a17d765eac9b246b37e0885f3ad7199a24c82039ecb6617b532ec5e51e",
-        "tam": 345771483,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7.apk",
+        "sha256": "b1d2b013609d55a5aeeea05845ab5693dda5753483c80f41754d7c59b731f05b",
+        "tam": 345782100,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.6/ZonaCero-9.6.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.6/ZonaCero-9.6.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.6/ZonaCero-9.6.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.6/ZonaCero-9.6.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.6/ZonaCero-9.6-PC.zip",
-        "sha256": "77e12ab0af7843f9e8c6bde6418880ba753adf0f9ebe5cd7d31f8e3eb0fd945f",
-        "tam": 305211383,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7-PC.zip",
+        "sha256": "e7b98055ecaa56ae0b008a46f4e278bba1d33bb219e5ad871165a3d4ec6a1f3c",
+        "tam": 305220264,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.6/ZonaCero-9.6-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.6/ZonaCero-9.6-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.6/ZonaCero-9.6-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.6/ZonaCero-9.6-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7-PC.zip.parte03"
         ]
       },
-      "notas": "Final nuevo en la azotea: el rescate. Balizas y baliza dorada, un gancho, subida de uno en uno al helicóptero a 12 m, mano para entrar, cubrir desde arriba y el último izado entre todos.",
+      "notas": "Almacén de los fantasmas ordenado: el centro queda libre y el atrezo va pegado a las paredes, todo en estilo low-poly. La reja brilla mientras la cierran los fantasmas.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -138,7 +138,7 @@
           }
         ]
       },
-      "firma": "sK82czwKqv4/7GIIDMpI7vm8CmG42ddpKt8vmzOONLbh2kN9OmSQk7DNAht3C9oXnvrEJNPl8OJErewe3C7DDw=="
+      "firma": "0/m/cEPyarmk3/OdH6r4CXZdZECooiPxeCih/LgmPpWTmdTmKy3TjxAai5fq3TbG5rEMw1zWuSjPze8mAapHCA=="
     },
     {
       "id": "piratas",
