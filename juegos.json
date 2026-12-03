@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "9.4",
-      "code": 85,
+      "version": "9.5",
+      "code": 86,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.4/ZonaCero-9.4.apk",
-        "sha256": "1f1901c0d22f5cbd6cb85e370661f028312ec07d1f8bf73dcd879a089c9d86b9",
-        "tam": 345574411,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.5/ZonaCero-9.5.apk",
+        "sha256": "be4c354ab4c8160c421aef44e62e99f6c1c61302fd6b236729493768f29c8ee0",
+        "tam": 345722206,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.4/ZonaCero-9.4.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.4/ZonaCero-9.4.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.4/ZonaCero-9.4.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.4/ZonaCero-9.4.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.5/ZonaCero-9.5.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.5/ZonaCero-9.5.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.5/ZonaCero-9.5.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.5/ZonaCero-9.5.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.4/ZonaCero-9.4-PC.zip",
-        "sha256": "547b631aedd37942293a367b387cb9bb8dbb76d41dff960ce8c3ad4d6faf3c73",
-        "tam": 305065501,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.5/ZonaCero-9.5-PC.zip",
+        "sha256": "d444671e6c4db2656d7b1874f7eb485433da913d8307fd31e24c92c1f6a99e06",
+        "tam": 305161969,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.4/ZonaCero-9.4-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.4/ZonaCero-9.4-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.4/ZonaCero-9.4-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.4/ZonaCero-9.4-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.5/ZonaCero-9.5-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.5/ZonaCero-9.5-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.5/ZonaCero-9.5-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.5/ZonaCero-9.5-PC.zip.parte03"
         ]
       },
-      "notas": "Prueba de vértigo: «4 · Teatro (prueba)» es ahora la tramoya, pasarelas de tablones a 12 m sobre el escenario del viejo teatro.",
+      "notas": "Planta de arriba nueva: el teatro de los fantasmas. Linterna en una mano y lazo en la otra; reja, tablón de uno en uno a 12 m, torno y el director. Entra por «4 · Teatro (prueba)».",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -138,7 +138,7 @@
           }
         ]
       },
-      "firma": "PZ7npfKQUh4jTmQVDg6eHsxLjaeqeLFjgCsHMrplSDgCCvdpvG9/jVS2db/1rXgTRMKJu4QJDTIRWgvNzwCsAA=="
+      "firma": "dkJ5VfScNSaMmaiK3GE+lUZp+xMelY9hr3M02KeGk2feJ+Q0e3291Yvc7hx8zoXdTVYf9OSRWX1xkVsC8I3lBA=="
     },
     {
       "id": "piratas",
