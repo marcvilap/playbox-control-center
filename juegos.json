@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.42.0",
-      "code": 47,
+      "version": "1.43.0",
+      "code": 48,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.42.0/MicroMacro-1.42.0.apk",
-        "sha256": "406a2ef5d7de01910651523384753f4aa3372c40232be8cbf33208d616b65fbf",
-        "tam": 153505371,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.43.0/MicroMacro-1.43.0.apk",
+        "sha256": "e270d12ea9fd1c4ad7f13ccad35651cfee62914a2a5c76051d463d8c28279198",
+        "tam": 153907120,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.42.0/MicroMacro-1.42.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.42.0/MicroMacro-1.42.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.43.0/MicroMacro-1.43.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.43.0/MicroMacro-1.43.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.42.0/MicroMacro-1.42.0-PC.zip",
-        "sha256": "7631827a5dc683bf946f9af8d6881419f370686dc4d674515061ce56967ff671",
-        "tam": 108733718,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.43.0/MicroMacro-1.43.0-PC.zip",
+        "sha256": "3d81ad449667b4e90aeead0b7cb7420454fac72c3821c0c89506050900557a44",
+        "tam": 109129161,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.42.0/MicroMacro-1.42.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.42.0/MicroMacro-1.42.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.43.0/MicroMacro-1.43.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.43.0/MicroMacro-1.43.0-PC.zip.parte01"
         ]
       },
-      "notas": "MICRO·MACRO 1.42.0: icono y pantalla de carga propios; capturas, temas y edades para el buscador de PlayBox",
+      "notas": "MICRO·MACRO 1.43.0: opción de prueba «Modelos (kit 1, prueba)» con casas y árboles de KayKit en Gegants (por defecto, los propios)",
       "juego": {
         "id": "micromacro",
         "nombre": "MICRO·MACRO",
@@ -518,10 +518,23 @@
               "Maqueta"
             ],
             "defecto": "1"
+          },
+          {
+            "clave": "packs",
+            "nombre": "Modelos (kit 1, prueba)",
+            "valores": [
+              "no",
+              "kaykit"
+            ],
+            "etiquetas": [
+              "Propios",
+              "KayKit (prueba)"
+            ],
+            "defecto": "no"
           }
         ]
       },
-      "firma": "cbYlY/FstbY+95P/s+JbkzPLmhjEkKjVv/bzKOUfk6JY4eTh7VIz/odwnRJDU1+QkE0YAwow8vwnGxpNpYLsBw=="
+      "firma": "d1rebtynB5Mn8bp7yK5pnCU22Ln7YFh3uhHPdviFHhDPMTUxqws2Jl/3UCHFnEgtKoahed51zPue04Y3XCWsAA=="
     }
   ]
 }
