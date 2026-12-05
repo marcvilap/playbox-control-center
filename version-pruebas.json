@@ -1,7 +1,7 @@
 {
-  "version": "0.9.75",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.75.exe",
-  "sha256": "f584485846dee57786089b823874078c4db461ea7bbadb985cfca6e98f23f061",
-  "firma": "GYqgxPSos7VCu1h+foeHx6UKCtz6MBAB3RWIXe+c5P32V08iXxriyKW0BTyF4CV3XlUwWjs5bMTb77QUhtNDAw==",
-  "notas": "Juegos: guía docente de MICRO·MACRO dentro de PlayBox («Cómo se juega · guía docente»: los 26 minijuegos animados, qué hacen los alumnos, qué aprenden y qué hace el profesor)"
+  "version": "0.9.76",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.76.exe",
+  "sha256": "8da9541bd3ece5f5edb89f6051603f805e075d229f77d5418768968c760d56b2",
+  "firma": "9NTikDmtV4VD/aJA2wdFC+s5sdTGwEwlTqCZnT2oWfZwZCLl0LPLAzekj9SUTAk+jSYXfy3GoNBYvmTdUeI1CQ==",
+  "notas": "Juegos: mandos del monitor en la partida en equipo de MICRO·MACRO (pausar, pista para todos, saltar reto, reiniciar) con el reto en marcha, pistas y rescates; informe al acabar; canal de pruebas también para los juegos"
 }
