@@ -1,7 +1,7 @@
 {
-  "version": "0.9.76",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.76.exe",
-  "sha256": "8da9541bd3ece5f5edb89f6051603f805e075d229f77d5418768968c760d56b2",
-  "firma": "9NTikDmtV4VD/aJA2wdFC+s5sdTGwEwlTqCZnT2oWfZwZCLl0LPLAzekj9SUTAk+jSYXfy3GoNBYvmTdUeI1CQ==",
-  "notas": "Juegos: mandos del monitor en la partida en equipo de MICRO·MACRO (pausar, pista para todos, saltar reto, reiniciar) con el reto en marcha, pistas y rescates; informe al acabar; canal de pruebas también para los juegos"
+  "version": "0.9.77",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.77.exe",
+  "sha256": "62c55268ddabd4d2136602daa9394d1ddf5fdcf7d6fd5b51779444abd3759f56",
+  "firma": "YYvU75humWYzhLs923kF1CSK+c751fbjMx//WkWsqN5QmPn+Eut0NG6hPmdzpQRPn1n1pGyw15k7qhHCPcq2Dg==",
+  "notas": "MICRO·MACRO pasa a llamarse AULIA VR: portada nueva y guía docente con el nombre nuevo."
 }
