@@ -286,30 +286,30 @@
     },
     {
       "id": "micromacro",
-      "version": "1.47.0",
-      "code": 52,
+      "version": "1.48.0",
+      "code": 53,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.47.0/MicroMacro-1.47.0.apk",
-        "sha256": "32a551ecfa22ecaa1075aa508cd8a6ebbdb1504f84f4504ea59bc2d6d48b324c",
-        "tam": 154235271,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.48.0/MicroMacro-1.48.0.apk",
+        "sha256": "a867c6d1922d9a85c4e0568d30e7190c748510b1db0dc4207e65e771b75d4ba9",
+        "tam": 152693530,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.47.0/MicroMacro-1.47.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.47.0/MicroMacro-1.47.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.48.0/MicroMacro-1.48.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.48.0/MicroMacro-1.48.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.47.0/MicroMacro-1.47.0-PC.zip",
-        "sha256": "708fdb643463f78bf97efa41abd05c9275bb5319556c719c8c09c002680e7659",
-        "tam": 109453847,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.48.0/MicroMacro-1.48.0-PC.zip",
+        "sha256": "7685c56d350bbcf7c6549d006ad6b66cb4bb95cbdca47868fce3703f2a620387",
+        "tam": 108924214,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.47.0/MicroMacro-1.47.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.47.0/MicroMacro-1.47.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.48.0/MicroMacro-1.48.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.48.0/MicroMacro-1.48.0-PC.zip.parte01"
         ]
       },
-      "notas": "MICRO·MACRO 1.47.0: sin el recuadro negro en medio de la vista (la tarea va en el bocadillo de Mida y en el reloj); con PlayBox 0.9.76, mandos del monitor, informe al acabar y rendimiento por reto; área de juego desde el límite de PICO",
+      "notas": "AULIA VR 1.48.0 (antes MICRO·MACRO): nombre nuevo provisional, pantalla de inicio e icono nuevos; la Mida ya no queda atravesada por plantas ni decorado; revisión automática de objetos que se atraviesan.",
       "juego": {
         "id": "micromacro",
-        "nombre": "MICRO·MACRO",
+        "nombre": "AULIA VR",
         "paquete": "com.eduroam.micromacro",
         "prefijo": "MM",
         "exePC": "MicroMacro.exe",
@@ -534,7 +534,7 @@
           }
         ]
       },
-      "firma": "v27ZRa9sU/3n7M2VDEq3HA5Ht6UzTuCVVIK9E9auTiKcLndwlBjdbKaQYkNRwPb/BlU7fh5gH3V9jAghuddpCQ=="
+      "firma": "1Np2oD1MJqRiFPYT7kuv8M9Ylgm8nKoMUWBJk2ZGjeGXsHRmxGAEsQXPAM8XUr7+y9ix2tW6wIjX4lPoXsqcDw=="
     }
   ]
 }
