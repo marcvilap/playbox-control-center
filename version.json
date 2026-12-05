@@ -1,7 +1,7 @@
 {
-  "version": "0.9.74",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.74.exe",
-  "sha256": "e25a5026a4e0bd06e67e4c2ae747a55c8b17df2e17f3386a8b13760e4279681a",
-  "firma": "GSyjHqhAqrh/OjrclKjMdcUoeg00v+rOvRh4CwEC4n6tcm67C0XRzoBF5BBr8NKodnp3COeQmEd9renLtkePBg==",
-  "notas": "Juegos: MICRO·MACRO con la captura de cada minijuego, buscador y filtros de tema y edad; portadas"
+  "version": "0.9.75",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.75.exe",
+  "sha256": "f584485846dee57786089b823874078c4db461ea7bbadb985cfca6e98f23f061",
+  "firma": "GYqgxPSos7VCu1h+foeHx6UKCtz6MBAB3RWIXe+c5P32V08iXxriyKW0BTyF4CV3XlUwWjs5bMTb77QUhtNDAw==",
+  "notas": "Juegos: guía docente de MICRO·MACRO dentro de PlayBox («Cómo se juega · guía docente»: los 26 minijuegos animados, qué hacen los alumnos, qué aprenden y qué hace el profesor)"
 }
