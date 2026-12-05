@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.44.0",
-      "code": 49,
+      "version": "1.45.0",
+      "code": 50,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.44.0/MicroMacro-1.44.0.apk",
-        "sha256": "24307c0dff270c30e5f3267a35d04075500da3f872f00110a1af3e6f2ef54fa7",
-        "tam": 154198952,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.45.0/MicroMacro-1.45.0.apk",
+        "sha256": "7a6f44235a0544a1d7c7fdca923d7bdbf3893dafcba2a96e0e4dc97e7930b4c9",
+        "tam": 154224910,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.44.0/MicroMacro-1.44.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.44.0/MicroMacro-1.44.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.45.0/MicroMacro-1.45.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.45.0/MicroMacro-1.45.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.44.0/MicroMacro-1.44.0-PC.zip",
-        "sha256": "59c435b18a5c92f83621714198bfe85549b60fa0f58114c96dc78296243ec324",
-        "tam": 109418428,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.45.0/MicroMacro-1.45.0-PC.zip",
+        "sha256": "a95b98cbee538a0b3b78617d9c3e15d68222e8f9a50c35771b45e668efcfc384",
+        "tam": 109444917,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.44.0/MicroMacro-1.44.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.44.0/MicroMacro-1.44.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.45.0/MicroMacro-1.45.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.45.0/MicroMacro-1.45.0-PC.zip.parte01"
         ]
       },
-      "notas": "MICRO·MACRO 1.44.0: textos, pizarras y botones rehechos en los 26 minijuegos (pizarras con marco y tizas, bocadillos de Mida y Meret, letra nueva y sin textos que se salgan); se mantiene la opción de prueba «Modelos (kit 1, prueba)»",
+      "notas": "MICRO·MACRO 1.45.0: reloj de muñeca nuevo (se enciende al mirarlo) con botón PISTA (tocarlo o toque corto de Y; 20 s entre pistas; aviso en el PC) y tarjeta de pista con bombilla, sonido y vibración",
       "juego": {
         "id": "micromacro",
         "nombre": "MICRO·MACRO",
@@ -534,7 +534,7 @@
           }
         ]
       },
-      "firma": "/VfccKee6AIWVAVeSVxC0hI3Rnhf5C06u7Yy/V5UFxDB+wW84Okg8HdbNvvlEtEuqKucmG20thVbWoYp85KrCg=="
+      "firma": "aLXf6s7o8wggIhfsSXInXOYaaa2SaWLKhDcpjauDGgUy6k/3fRncpCNR3BkIQNOreF1KigQLVG/ehq9be9YQAw=="
     }
   ]
 }
