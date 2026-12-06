@@ -1,7 +1,7 @@
 {
-  "version": "0.9.77",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.77.exe",
-  "sha256": "62c55268ddabd4d2136602daa9394d1ddf5fdcf7d6fd5b51779444abd3759f56",
-  "firma": "YYvU75humWYzhLs923kF1CSK+c751fbjMx//WkWsqN5QmPn+Eut0NG6hPmdzpQRPn1n1pGyw15k7qhHCPcq2Dg==",
-  "notas": "MICRO·MACRO pasa a llamarse AULIA VR: portada nueva y guía docente con el nombre nuevo."
+  "version": "0.9.78",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.78.exe",
+  "sha256": "cef7ae52f813182fc5fcd88d51242d64959c91ed836e183b3791b170eb2617eb",
+  "firma": "gITMKLVnpHgF1mNPh4vjQE6rWUnJiFhOZVUZA7VKxK6VJxr0wsOH8gEndB0IAlPlFZCgHHqL0neuAdQ47T5NDg==",
+  "notas": "AULIA VR: PlayBox muestra el tamaño de sala que detectan las gafas y tiene mandos del aula de bienvenida (lanzar minijuego, volver al aula, terminar sesión)."
 }
