@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.58.0",
-      "code": 63,
+      "version": "1.59.0",
+      "code": 64,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.58.0/MicroMacro-1.58.0.apk",
-        "sha256": "29ad8c97412e40bc7a48aceac0f67a3f8b49044460ce7d36aff35b1cc2015727",
-        "tam": 153113397,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.59.0/MicroMacro-1.59.0.apk",
+        "sha256": "864a00f90cc6dedfe576922168f7aaf7e50a5dedfa50fc0f342b19380882bdd8",
+        "tam": 153153353,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.58.0/MicroMacro-1.58.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.58.0/MicroMacro-1.58.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.59.0/MicroMacro-1.59.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.59.0/MicroMacro-1.59.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.58.0/MicroMacro-1.58.0-PC.zip",
-        "sha256": "f9fc3e9a98136a5e233851b8fe7def81b367f3a2cee0672552eacc1d35dc82d7",
-        "tam": 109556804,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.59.0/MicroMacro-1.59.0-PC.zip",
+        "sha256": "d7195b6db08fe487d7a8b5ac9dfeaf2f3c82bf3ab26f4164d35d39e19828c5a7",
+        "tam": 109596174,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.58.0/MicroMacro-1.58.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.58.0/MicroMacro-1.58.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.59.0/MicroMacro-1.59.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.59.0/MicroMacro-1.59.0-PC.zip.parte01"
         ]
       },
-      "notas": "Kits 30 (Encén la Ciutat) i 31 (La Plaça Decideix) refets amb món i mecànica propis.",
+      "notas": "Kits 29 (El Mapa Gegant), 32 (La Fira de la Sort) i 33 (La Recta Gegant) refets amb món i mecànica propis.",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -587,7 +587,7 @@
           }
         ]
       },
-      "firma": "8H4bg0ccbC9GlD8GmFndY/bDOHwQFjF1Mu7JuWgb8VitnjGJK9yaH+xgVkOPn+dzfS4xuU/qyBCX3EWB9Iy0Dw=="
+      "firma": "sCxj1qi/OuFLAuo53F4yOi/2pXI6n1n1FfQbbyUeDOfjqzGpvGlRyjL3Be/NDmhVD4A90c6HE8EYgq3JLukPDA=="
     }
   ]
 }
