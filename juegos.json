@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.61.0",
-      "code": 66,
+      "version": "1.62.0",
+      "code": 67,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.61.0/MicroMacro-1.61.0.apk",
-        "sha256": "f3819ff9ef94bd02273bf936baded51ee8bce3f8f9f9154696e3a643b50bb4f3",
-        "tam": 153656091,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.62.0/MicroMacro-1.62.0.apk",
+        "sha256": "cda1577828f494868c4ca596c1d11a03a06b3b24d7f6c287e17593bd6248fe80",
+        "tam": 153241642,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.61.0/MicroMacro-1.61.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.61.0/MicroMacro-1.61.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.62.0/MicroMacro-1.62.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.62.0/MicroMacro-1.62.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.61.0/MicroMacro-1.61.0-PC.zip",
-        "sha256": "6ba93704951f96ad9b7bdf1e89c31f5932d21516c2c93b8f0ff80f7c638ef86b",
-        "tam": 109881507,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.62.0/MicroMacro-1.62.0-PC.zip",
+        "sha256": "a367e2a8ae426566033b35d0a1ebd402190a093855014af0d519e1726f9c4c44",
+        "tam": 109467986,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.61.0/MicroMacro-1.61.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.61.0/MicroMacro-1.61.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.62.0/MicroMacro-1.62.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.62.0/MicroMacro-1.62.0-PC.zip.parte01"
         ]
       },
-      "notas": "AULIA VR 1.61.0: aula de bienvenida nueva («Observatorio de los mundos»: llegada con luces, ventanas a los mundos de los minijuegos, nombres de los niños, portal hacia cada juego) y listas de sesión desde PlayBox (los minijuegos de la lista se encadenan solos pasando por el aula).",
+      "notas": "AULIA VR 1.62.0: escenarios más bonitos (paisajes lejanos con montañas, pueblos, nubes y pájaros en los kits 28 a 37; hierba con viento y hormigas nuevas en el kit 2; cueva mágica con murciélagos nuevos en el kit 12) y guía para los pequeños en todos los minijuegos (una mano enseña qué hacer al empezar cada reto, flechas sobre lo que se puede coger y ayuda si nadie se mueve en 15 s).",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -587,7 +587,7 @@
           }
         ]
       },
-      "firma": "JpfAxREKJPA3jCfa53yz4FtNEf5v2ff0Fffcwe3y5sP+/6DVoxHDfaGZSd7TI4WbrqYN7/qOGbKYJhVu/xN0CA=="
+      "firma": "N5zCvazwczKnND2QF0enD1PsDThbxTaWfQtAmKzUzgE3WH/w8eMFDM2gk4ltnTYSTbMjE7SYe1LI+alLhw0CDQ=="
     }
   ]
 }
