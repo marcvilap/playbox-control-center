@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.55.0",
-      "code": 60,
+      "version": "1.56.0",
+      "code": 61,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.55.0/MicroMacro-1.55.0.apk",
-        "sha256": "36cee52eaf8bd84e2ca283ab1853c200b9e7812ead31c52de3f59c3aa3dd7078",
-        "tam": 152933733,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.56.0/MicroMacro-1.56.0.apk",
+        "sha256": "fd247802f895be54117600d7ab2c0eadceb6e0623374d2ea0b4cd3b911604f79",
+        "tam": 153002161,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.55.0/MicroMacro-1.55.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.55.0/MicroMacro-1.55.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.56.0/MicroMacro-1.56.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.56.0/MicroMacro-1.56.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.55.0/MicroMacro-1.55.0-PC.zip",
-        "sha256": "418c6cf802a911f2f1992b7e68cc3b34585d4942f63db15d712373e98894d6fa",
-        "tam": 109159917,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.56.0/MicroMacro-1.56.0-PC.zip",
+        "sha256": "385a5eae7304dc597449a89ac654d4a415b7476d0322eed0861f5c46bdc79bcf",
+        "tam": 109228648,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.55.0/MicroMacro-1.55.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.55.0/MicroMacro-1.55.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.56.0/MicroMacro-1.56.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.56.0/MicroMacro-1.56.0-PC.zip.parte01"
         ]
       },
-      "notas": "AULIA VR 1.55.0: dos minijuegos nuevos de Coneixement del Medi: 36 «El Plato del Bienestar» (alimentación equilibrada, hábitos de bienestar, emociones) y 37 «El Barrio que Funciona» (sectores económicos, impuestos, consumo responsable).",
+      "notas": "AULIA VR 1.56.0: los minijuegos 36 «El Plato del Bienestar» y 37 «El Barrio que Funciona» rehechos con mundo y mecánica propios (cocinar con gestos, un día en un minuto, emociones de Nil; cadena del pan con molino y horno, impuestos que construyen el barrio, mercado con huella).",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -587,7 +587,7 @@
           }
         ]
       },
-      "firma": "uftoASUYMVQEjM6DO0mrDcAqdHq0O6Nz3m+ZyPhShvto1M/jkesjBdTkhoqBdfgaszvNailZVZt5o//jYhmaCw=="
+      "firma": "nNSbyaWLNR2ioN2FXiQWYzlY6Mwqv0QVxUKhmDDGdXDGnnNjulGXtOQvIC8nihSX/QENPTk48yoe7ziDiwQFDQ=="
     }
   ]
 }
