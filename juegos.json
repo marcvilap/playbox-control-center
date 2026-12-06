@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.54.0",
-      "code": 59,
+      "version": "1.55.0",
+      "code": 60,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.54.0/MicroMacro-1.54.0.apk",
-        "sha256": "4bfbcb445f1baef8de2696c4f2fe815f1f82725e611b254b16ce5129bc1786ff",
-        "tam": 152909473,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.55.0/MicroMacro-1.55.0.apk",
+        "sha256": "36cee52eaf8bd84e2ca283ab1853c200b9e7812ead31c52de3f59c3aa3dd7078",
+        "tam": 152933733,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.54.0/MicroMacro-1.54.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.54.0/MicroMacro-1.54.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.55.0/MicroMacro-1.55.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.55.0/MicroMacro-1.55.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.54.0/MicroMacro-1.54.0-PC.zip",
-        "sha256": "e9951381d91ea09eb1b1b8a8a1b74849bc174eca364e4b073aac1277a3ae8531",
-        "tam": 109136825,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.55.0/MicroMacro-1.55.0-PC.zip",
+        "sha256": "418c6cf802a911f2f1992b7e68cc3b34585d4942f63db15d712373e98894d6fa",
+        "tam": 109159917,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.54.0/MicroMacro-1.54.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.54.0/MicroMacro-1.54.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.55.0/MicroMacro-1.55.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.55.0/MicroMacro-1.55.0-PC.zip.parte01"
         ]
       },
-      "notas": "AULIA VR 1.54.0: kits 34 El Taller d'Invents (disseny i tecnologia) i 35 La Gota Viatgera (aigua i clima)",
+      "notas": "AULIA VR 1.55.0: dos minijuegos nuevos de Coneixement del Medi: 36 «El Plato del Bienestar» (alimentación equilibrada, hábitos de bienestar, emociones) y 37 «El Barrio que Funciona» (sectores económicos, impuestos, consumo responsable).",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -351,7 +351,9 @@
               "32",
               "33",
               "34",
-              "35"
+              "35",
+              "36",
+              "37"
             ],
             "etiquetas": [
               "1 · Gigantes del Valle · Gegants (10-14)",
@@ -387,7 +389,9 @@
               "32 · La Feria de la Suerte · Atzar (8-12)",
               "33 · La Recta Gigante · Recta numèrica (8-12)",
               "34 · El Taller de Inventos · Disseny (8-12)",
-              "35 · La Gota Viajera · Aigua i clima (8-12)"
+              "35 · La Gota Viajera · Aigua i clima (8-12)",
+              "36 · El Plato del Bienestar · Salut (8-12)",
+              "37 · El Barrio que Funciona · Economia (8-12)"
             ],
             "defecto": "1",
             "temas": [
@@ -424,7 +428,9 @@
               "Matemáticas",
               "Matemáticas",
               "Tecnología / Sociedad y sostenibilidad",
-              "Tierra / Sociedad y sostenibilidad"
+              "Tierra / Sociedad y sostenibilidad",
+              "Vida y salud",
+              "Sociedad y sostenibilidad"
             ],
             "edades": [
               "10-14",
@@ -453,6 +459,8 @@
               "9-13",
               "9-13",
               "9-12",
+              "8-12",
+              "8-12",
               "8-12",
               "8-12",
               "8-12",
@@ -579,7 +587,7 @@
           }
         ]
       },
-      "firma": "GipE642nS+ZYVjkdYX3wNzM9KpzWX5DPx+w4X3eVa3trA/3YyaCwV+YEFRjCrPFW51su8ki8QvdMnEWmGsffDQ=="
+      "firma": "uftoASUYMVQEjM6DO0mrDcAqdHq0O6Nz3m+ZyPhShvto1M/jkesjBdTkhoqBdfgaszvNailZVZt5o//jYhmaCw=="
     }
   ]
 }
