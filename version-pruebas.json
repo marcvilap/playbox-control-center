@@ -1,7 +1,7 @@
 {
-  "version": "0.9.80",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.80.exe",
-  "sha256": "42434b5e83b1861272aca87cb4ddcaba9c3eb30f9bfe0bf2429585699b424c7e",
-  "firma": "xzsO4wprR1Pqw6ekB8mGk6Rw69Co1u1KZ9cLILJFLxj4Zb7yV5aqHx/LxW3xFfLs6ViLvghaWE4rJJbnRLXjDA==",
-  "notas": "Carátulas de los minijuegos nuevos de AULIA VR (Mapa Gigante, Enciende la Ciudad, La Plaza Decide)."
+  "version": "0.9.81",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.81.exe",
+  "sha256": "956340a1f884be9104e9186a63b2f5feade91beae20b320c1a46258ea7aade74",
+  "firma": "AODrRm/EjYQpxwtMFC1HhNhIiAspAS/jItBoVPStlTGx4axmk1mzG6tvbM4SwcOEipAngd/PWg5CZePbEN0tDw==",
+  "notas": "Carátulas de los minijuegos 32 y 33 de AULIA VR."
 }
