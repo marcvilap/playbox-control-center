@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.51.0",
-      "code": 56,
+      "version": "1.52.0",
+      "code": 57,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.51.0/MicroMacro-1.51.0.apk",
-        "sha256": "2b6432ea031e22671e2217605672aca21fd3102806bd550c3222f975bf7237a0",
-        "tam": 152777024,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.52.0/MicroMacro-1.52.0.apk",
+        "sha256": "a355cfd23c7da264d7f89a4743ed16bea5ec1a66ae846aa11957ab4fc7c3523a",
+        "tam": 152831644,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.51.0/MicroMacro-1.51.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.51.0/MicroMacro-1.51.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.52.0/MicroMacro-1.52.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.52.0/MicroMacro-1.52.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.51.0/MicroMacro-1.51.0-PC.zip",
-        "sha256": "e28dd099e747ec303ef3b5d1dfc53ecac00c0bfbf9a1d9ba0306c3ae304565ac",
-        "tam": 109007140,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.52.0/MicroMacro-1.52.0-PC.zip",
+        "sha256": "57f84529792855d1984d720fe29bfe0e3988eb64dd759fb1ec45ecc6d3ebe4cc",
+        "tam": 109059831,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.51.0/MicroMacro-1.51.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.51.0/MicroMacro-1.51.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.52.0/MicroMacro-1.52.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.52.0/MicroMacro-1.52.0-PC.zip.parte01"
         ]
       },
-      "notas": "AULIA VR 1.51.0: minijuego nuevo 29 «El Mapa Gigante» (territorio de Cataluña: capitales, paisajes y población) y nombres divertidos en el selector de minijuego.",
+      "notas": "AULIA VR 1.52.0: dos juegos nuevos del currículo: «Enciende la Ciudad» (energía: fuentes renovables y no renovables, centrales, ahorro) y «La Plaza Decide» (instituciones, recuento de una votación, normas justas).",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -345,7 +345,9 @@
               "25",
               "26",
               "28",
-              "29"
+              "29",
+              "30",
+              "31"
             ],
             "etiquetas": [
               "1 · Gigantes del Valle · Gegants (10-14)",
@@ -375,7 +377,9 @@
               "25 · Pociones de Ciencia · Laboratori (9-13)",
               "26 · El Secreto del Faraón · Aventura · El secret del faraó (9-12)",
               "28 · La Feria de los Datos · Fira de les Dades (8-12)",
-              "29 · El Mapa Gigante · Mapa Gegant de Catalunya (8-12)"
+              "29 · El Mapa Gigante · Mapa Gegant de Catalunya (8-12)",
+              "30 · Enciende la Ciudad · Energia (8-12)",
+              "31 · La Plaza Decide · Democràcia (8-12)"
             ],
             "defecto": "1",
             "temas": [
@@ -406,7 +410,9 @@
               "Química",
               "Historia / Sociedad y sostenibilidad",
               "Matemáticas",
-              "Historia / Sociedad y sostenibilidad"
+              "Historia / Sociedad y sostenibilidad",
+              "Física / Sociedad y sostenibilidad",
+              "Sociedad y sostenibilidad"
             ],
             "edades": [
               "10-14",
@@ -435,6 +441,8 @@
               "9-13",
               "9-13",
               "9-12",
+              "8-12",
+              "8-12",
               "8-12",
               "8-12"
             ],
@@ -555,7 +563,7 @@
           }
         ]
       },
-      "firma": "sGwhGjixUKcmUhVpQdf9Oo4IX0iOsE2QK532iHHcP6m5M6mgsE6YJarycxMiUhs4k3y3qzHrvXCaLuOh9bZiCQ=="
+      "firma": "/dkQ3nBRZ7uwTWfmXcgiuVPyGJ+C1A65/t5SmMBg6ifN4RnXWGIfjy/J9l7JU7eyrEHlsHrZNiESx3IZAhQDCw=="
     }
   ]
 }
