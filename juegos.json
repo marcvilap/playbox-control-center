@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.49.0",
-      "code": 54,
+      "version": "1.50.0",
+      "code": 55,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.49.0/MicroMacro-1.49.0.apk",
-        "sha256": "71950002721d06541d90a7fe011bfd5fbe6466d6e957c697b167aeb54162a739",
-        "tam": 152695202,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.50.0/MicroMacro-1.50.0.apk",
+        "sha256": "4ff0a0d95b21aafeb202255a8f043a6b4b79cd9808992d658ba64ecb6cab1c33",
+        "tam": 152748111,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.49.0/MicroMacro-1.49.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.49.0/MicroMacro-1.49.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.50.0/MicroMacro-1.50.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.50.0/MicroMacro-1.50.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.49.0/MicroMacro-1.49.0-PC.zip",
-        "sha256": "06f810d2cf11c6eead7c17e2ef1cebb75c91e359d3b791e41c176b205be02a98",
-        "tam": 108925402,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.50.0/MicroMacro-1.50.0-PC.zip",
+        "sha256": "549ef46b76b5f96ddc156e7f471afd1d7bf03bf5014ad4ccd23ce04c88904312",
+        "tam": 109193324,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.49.0/MicroMacro-1.49.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.49.0/MicroMacro-1.49.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.50.0/MicroMacro-1.50.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.50.0/MicroMacro-1.50.0-PC.zip.parte01"
         ]
       },
-      "notas": "AULIA VR 1.49.0: ningún objeto atraviesa a otro en ningún minijuego (revisión automática a 0); hormigas y piedras ya no salen dentro de montículos ni rocas.",
+      "notas": "Tamaño de sala: en salas grandes los escenarios se reparten por todo el espacio. Aula de bienvenida antes de cada minijuego (se lanza desde PlayBox). Minijuego nuevo 28 · Fira de les Dades (estadística, 8-12). Arreglado el botón de pista en las gafas.",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -343,7 +343,8 @@
               "23",
               "24",
               "25",
-              "26"
+              "26",
+              "28"
             ],
             "etiquetas": [
               "1 · Gegants (10-14)",
@@ -371,7 +372,8 @@
               "23 · Reciclatge (6-11)",
               "24 · El temps (9-13)",
               "25 · Laboratori (9-13)",
-              "26 · Aventura · El secret del faraó (9-12)"
+              "26 · Aventura · El secret del faraó (9-12)",
+              "28 · Fira de les Dades (8-12)"
             ],
             "defecto": "1",
             "temas": [
@@ -400,7 +402,8 @@
               "Sociedad y sostenibilidad",
               "Tierra y espacio / Física",
               "Química",
-              "Historia / Sociedad y sostenibilidad"
+              "Historia / Sociedad y sostenibilidad",
+              "Matemáticas"
             ],
             "edades": [
               "10-14",
@@ -428,9 +431,23 @@
               "6-11",
               "9-13",
               "9-13",
-              "9-12"
+              "9-12",
+              "8-12"
             ],
             "imagenes": true
+          },
+          {
+            "clave": "aula",
+            "nombre": "Aula de bienvenida",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí (empiezan en el aula; tú lanzas el minijuego)",
+              "No (directos al minijuego)"
+            ],
+            "defecto": "si"
           },
           {
             "clave": "idioma",
@@ -534,7 +551,7 @@
           }
         ]
       },
-      "firma": "meIjzEARp0biFE6iISh8bEG7pbZeuRKv5ri5u6tq3vLZZvZ0a7CvWvkTh3N00cxgtePHlL5/waccgjcxa4DeAQ=="
+      "firma": "vKS8KpzyWiuEgPPycvV+MfmiXolG8X/q94SuT4HhMHYy0yKdyRS6DUygx77ABwrujKgVFIfA8ZAA3l2aZXpSCQ=="
     }
   ]
 }
