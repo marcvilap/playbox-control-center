@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.50.0",
-      "code": 55,
+      "version": "1.51.0",
+      "code": 56,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.50.0/MicroMacro-1.50.0.apk",
-        "sha256": "4ff0a0d95b21aafeb202255a8f043a6b4b79cd9808992d658ba64ecb6cab1c33",
-        "tam": 152748111,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.51.0/MicroMacro-1.51.0.apk",
+        "sha256": "2b6432ea031e22671e2217605672aca21fd3102806bd550c3222f975bf7237a0",
+        "tam": 152777024,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.50.0/MicroMacro-1.50.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.50.0/MicroMacro-1.50.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.51.0/MicroMacro-1.51.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.51.0/MicroMacro-1.51.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.50.0/MicroMacro-1.50.0-PC.zip",
-        "sha256": "549ef46b76b5f96ddc156e7f471afd1d7bf03bf5014ad4ccd23ce04c88904312",
-        "tam": 109193324,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.51.0/MicroMacro-1.51.0-PC.zip",
+        "sha256": "e28dd099e747ec303ef3b5d1dfc53ecac00c0bfbf9a1d9ba0306c3ae304565ac",
+        "tam": 109007140,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.50.0/MicroMacro-1.50.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.50.0/MicroMacro-1.50.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.51.0/MicroMacro-1.51.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.51.0/MicroMacro-1.51.0-PC.zip.parte01"
         ]
       },
-      "notas": "Tamaño de sala: en salas grandes los escenarios se reparten por todo el espacio. Aula de bienvenida antes de cada minijuego (se lanza desde PlayBox). Minijuego nuevo 28 · Fira de les Dades (estadística, 8-12). Arreglado el botón de pista en las gafas.",
+      "notas": "AULIA VR 1.51.0: minijuego nuevo 29 «El Mapa Gigante» (territorio de Cataluña: capitales, paisajes y población) y nombres divertidos en el selector de minijuego.",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -344,36 +344,38 @@
               "24",
               "25",
               "26",
-              "28"
+              "28",
+              "29"
             ],
             "etiquetas": [
-              "1 · Gegants (10-14)",
-              "2 · Formigues (8-12)",
-              "3 · Clons (8-14)",
-              "4 · Llanterna del temps (8-12)",
-              "5 · Cosmos (10-14)",
-              "6 · Gegants i Nans (8-12)",
-              "7 · Laberint (8-11)",
-              "8 · Tirador (11-15)",
-              "9 · Raigs (10-14)",
-              "10 · Molècules (9-13)",
-              "11 · Geometria viva (10-14)",
-              "12 · Ecos (11-15)",
-              "13 · Circuit (10-14)",
-              "14 · Ecosistema (8-12)",
-              "15 · Mercat (7-11)",
-              "16 · Balança (10-14)",
-              "17 · Cos humà (9-13)",
-              "18 · Volcà (11-15)",
-              "19 · Ritme (7-12)",
-              "20 · Robot (7-12)",
-              "21 · Ponts (11-15)",
-              "22 · Estacions (10-14)",
-              "23 · Reciclatge (6-11)",
-              "24 · El temps (9-13)",
-              "25 · Laboratori (9-13)",
-              "26 · Aventura · El secret del faraó (9-12)",
-              "28 · Fira de les Dades (8-12)"
+              "1 · Gigantes del Valle · Gegants (10-14)",
+              "2 · Misión Hormiga · Formigues (8-12)",
+              "3 · La Fábrica de Clones · Clons (8-14)",
+              "4 · La Linterna del Tiempo · Llanterna del temps (8-12)",
+              "5 · Planetas en la Mano · Cosmos (10-14)",
+              "6 · Gigantes y Enanos · Gegants i Nans (8-12)",
+              "7 · El Laberinto Brújula · Laberint (8-11)",
+              "8 · Tirachinas Espacial · Tirador (11-15)",
+              "9 · Cazadores de Luz · Raigs (10-14)",
+              "10 · ¡Somos Agua! · Molècules (9-13)",
+              "11 · Vértices Vivos · Geometria viva (10-14)",
+              "12 · La Cueva de los Ecos · Ecos (11-15)",
+              "13 · Chispa Humana · Circuit (10-14)",
+              "14 · El Prado Vivo · Ecosistema (8-12)",
+              "15 · ¡Al Mercado! · Mercat (7-11)",
+              "16 · Equilibristas · Balança (10-14)",
+              "17 · Viaje por el Cuerpo · Cos humà (9-13)",
+              "18 · ¡Volcán a la Vista! · Volcà (11-15)",
+              "19 · La Orquesta Loca · Ritme (7-12)",
+              "20 · Programa a Bolt · Robot (7-12)",
+              "21 · Puentes Imposibles · Ponts (11-15)",
+              "22 · Sol y Sombra · Estacions (10-14)",
+              "23 · Planeta Reciclado · Reciclatge (6-11)",
+              "24 · Cazatormentas · El temps (9-13)",
+              "25 · Pociones de Ciencia · Laboratori (9-13)",
+              "26 · El Secreto del Faraón · Aventura · El secret del faraó (9-12)",
+              "28 · La Feria de los Datos · Fira de les Dades (8-12)",
+              "29 · El Mapa Gigante · Mapa Gegant de Catalunya (8-12)"
             ],
             "defecto": "1",
             "temas": [
@@ -403,7 +405,8 @@
               "Tierra y espacio / Física",
               "Química",
               "Historia / Sociedad y sostenibilidad",
-              "Matemáticas"
+              "Matemáticas",
+              "Historia / Sociedad y sostenibilidad"
             ],
             "edades": [
               "10-14",
@@ -432,6 +435,7 @@
               "9-13",
               "9-13",
               "9-12",
+              "8-12",
               "8-12"
             ],
             "imagenes": true
@@ -551,7 +555,7 @@
           }
         ]
       },
-      "firma": "vKS8KpzyWiuEgPPycvV+MfmiXolG8X/q94SuT4HhMHYy0yKdyRS6DUygx77ABwrujKgVFIfA8ZAA3l2aZXpSCQ=="
+      "firma": "sGwhGjixUKcmUhVpQdf9Oo4IX0iOsE2QK532iHHcP6m5M6mgsE6YJarycxMiUhs4k3y3qzHrvXCaLuOh9bZiCQ=="
     }
   ]
 }
