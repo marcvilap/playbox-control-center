@@ -1,7 +1,7 @@
 {
-  "version": "0.9.78",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.78.exe",
-  "sha256": "cef7ae52f813182fc5fcd88d51242d64959c91ed836e183b3791b170eb2617eb",
-  "firma": "gITMKLVnpHgF1mNPh4vjQE6rWUnJiFhOZVUZA7VKxK6VJxr0wsOH8gEndB0IAlPlFZCgHHqL0neuAdQ47T5NDg==",
-  "notas": "AULIA VR: PlayBox muestra el tamaño de sala que detectan las gafas y tiene mandos del aula de bienvenida (lanzar minijuego, volver al aula, terminar sesión)."
+  "version": "0.9.79",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.79.exe",
+  "sha256": "0af5532fe68403a458d737d9f484de81fce045dc7fe57c8f281cc3aa7420c388",
+  "firma": "XBwpjUYoNbfTkDMCzrLcbmRnIgShJwiUUYv2RBgGkAa4wv33d+nx1+q3KtdfmXsHluVja1x8SEhOHCgwSpMRCA==",
+  "notas": "AULIA VR: carátulas nuevas de cada minijuego (con nombre divertido) y la del kit 28 Fira de les Dades."
 }
