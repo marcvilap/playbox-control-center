@@ -588,6 +588,82 @@
         ]
       },
       "firma": "gnmsVVgdNCJC6w5JBlwECT4Q+7OLvwwdkECvzPR3UhqhCd0JAF60Ef/nK2W7OSh4PTctZP5QE0Pk7rWu9O/+Cg=="
+    },
+    {
+      "id": "lagohelado",
+      "version": "1.0.0",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.0.0/LagoHelado-1.0.0.apk",
+        "sha256": "2e0e8a92744c99d4592c0705ad949928fba4a3d87c9926f9155c8c76a3f3e811",
+        "tam": 103224733,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.0.0/LagoHelado-1.0.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.0.0/LagoHelado-1.0.0.apk.parte01"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.0.0/LagoHelado-1.0.0-PC.zip",
+        "sha256": "67b4e2afff4fde57f8f756b85edd21eaf68c6909b1a159c22a10d3f651fce2f6",
+        "tam": 59781360,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.0.0/LagoHelado-1.0.0-PC.zip.parte00"
+        ]
+      },
+      "notas": "Juego de Navidad nuevo: Lago Helado. Hasta 12 niños sobre un lago helado que cruje: esquivar bolas de nieve, coger regalos y no quedarse quieto. Tres rondas y «La Lista de Papá Noel» al final.",
+      "juego": {
+        "id": "lagohelado",
+        "nombre": "Lago Helado",
+        "paquete": "es.playbox.lagohelado",
+        "prefijo": "LH",
+        "exePC": "LagoHelado.exe",
+        "opciones": [
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "corta",
+              "normal",
+              "larga"
+            ],
+            "etiquetas": [
+              "Corta (3 × 45 s)",
+              "Normal (3 × 1 min)",
+              "Larga (3 × 75 s)"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "dificultad",
+            "nombre": "Dificultad",
+            "valores": [
+              "facil",
+              "normal",
+              "dificil"
+            ],
+            "etiquetas": [
+              "Fácil",
+              "Normal",
+              "Difícil"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "idioma",
+            "nombre": "Idioma",
+            "valores": [
+              "es",
+              "ca"
+            ],
+            "etiquetas": [
+              "Castellano",
+              "Català"
+            ],
+            "defecto": "es"
+          }
+        ]
+      },
+      "firma": "ZPDZl1wzmbphJqJf0DITs8Nc/Pm5AZEWjdk7OfPkAGIe+guT/ml3DhYO9f0lqPlQNuy/sS4fyKtssex1rCkDBQ=="
     }
   ]
 }
