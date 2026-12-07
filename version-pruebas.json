@@ -1,7 +1,7 @@
 {
-  "version": "0.9.89",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.89.exe",
-  "sha256": "76d615c25e9fed30a6b266ce309c6477098f8ed50dfa7d042c17101794f8fb7a",
-  "firma": "8Jlsy9cSXV/IrBKc6+YGGYEx+n2Tw7EzuTVmYBF/5mAm76L0n6wmgGpxA5c5rCfgjcZi3s3yB6OhDRkeILJXDg==",
-  "notas": "Listas de sesión de AULIA VR: prepara una lista de minijuegos (añadir, ordenar, guardar con nombre) y lánzala; los mandos Siguiente, Repetir y Saltar dicen por dónde va el grupo."
+  "version": "0.9.90",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.90.exe",
+  "sha256": "b7dce8848befda91e4b931b404c654a11fbf551401a7c00729811297fdf5b499",
+  "firma": "u7zYZp5jepys8ZxUXTuKM0sJVexFiC1UgEtc4IjjAF059zL5pkmETFwfHHKuaGlyHvD8VTz7bwjVoHEU4DOHBQ==",
+  "notas": "Portada del juego nuevo de Navidad, Lago Helado, en la pestaña Juegos."
 }
