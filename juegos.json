@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.65.0",
-      "code": 70,
+      "version": "1.66.0",
+      "code": 71,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.65.0/MicroMacro-1.65.0.apk",
-        "sha256": "1371ee046ff06aebc06029d8a45f426cee3863b65b47bfc8fea72f0e356b2932",
-        "tam": 153283250,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.0/MicroMacro-1.66.0.apk",
+        "sha256": "102a1c8e981b738754a257e69f8046ba1e649cec0a4dfcd0a9b26493f067ee5e",
+        "tam": 153455855,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.65.0/MicroMacro-1.65.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.65.0/MicroMacro-1.65.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.0/MicroMacro-1.66.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.0/MicroMacro-1.66.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.65.0/MicroMacro-1.65.0-PC.zip",
-        "sha256": "5d76a10a2d64b5ec0c5234beb0c182a424c6046d29c4c3ec0fbc82f57eab73c5",
-        "tam": 109725661,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.0/MicroMacro-1.66.0-PC.zip",
+        "sha256": "b558bcf2ad626cc9b761e551b167b69010b2da8ab38e6d0f0e1063c87757bf16",
+        "tam": 109669888,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.65.0/MicroMacro-1.65.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.65.0/MicroMacro-1.65.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.0/MicroMacro-1.66.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.0/MicroMacro-1.66.0-PC.zip.parte01"
         ]
       },
-      "notas": "Ventanales en Cazadores de Luz (se ven las sierras, la ciudad y las estrellas); decorado de verdad en los interiores: taller eléctrico (Chispa Humana), vaso sanguíneo con glóbulos y luz que late (Viaje por el Cuerpo) y fábrica de robótica con brazos robot y pantallas (Programa a Bolt).",
+      "notas": "Efecto wow al final de cada minijuego: un momento espectacular que provocan los propios niños con un gesto (tocar, tirar de una palanca, saltar, dar una palmada, soplar…).",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -587,7 +587,7 @@
           }
         ]
       },
-      "firma": "gnmsVVgdNCJC6w5JBlwECT4Q+7OLvwwdkECvzPR3UhqhCd0JAF60Ef/nK2W7OSh4PTctZP5QE0Pk7rWu9O/+Cg=="
+      "firma": "zv2pMoCXfpjOOL+LNTvY0Fqr5dPcenhjcCEC1SGGkF39cn7e5GBVFboQuPFArwoLg+FIbLy6aXkz33F5OU0CAg=="
     },
     {
       "id": "lagohelado",
