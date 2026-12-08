@@ -1,7 +1,7 @@
 {
-  "version": "0.9.90",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.90.exe",
-  "sha256": "b7dce8848befda91e4b931b404c654a11fbf551401a7c00729811297fdf5b499",
-  "firma": "u7zYZp5jepys8ZxUXTuKM0sJVexFiC1UgEtc4IjjAF059zL5pkmETFwfHHKuaGlyHvD8VTz7bwjVoHEU4DOHBQ==",
-  "notas": "Portada del juego nuevo de Navidad, Lago Helado, en la pestaña Juegos."
+  "version": "0.9.91",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.91.exe",
+  "sha256": "9311b3329960835dd9703b84ccb5eb769399972a3926db7713da7038865c8779",
+  "firma": "HmRHhQzmPmqImxE+NGlP0EmFTNZ5XLNF11KBSNX2Zg6QEMwMyaZ1Ly7ezEETPEWL5JTLdqskEbBK4OK/Vy+IDg==",
+  "notas": "Avisos de Inicio que se pueden cerrar; última batería de la gafa y de los mandos visible con la gafa apagada."
 }
