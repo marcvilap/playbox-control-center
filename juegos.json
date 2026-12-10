@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.66.2",
-      "code": 73,
+      "version": "1.66.3",
+      "code": 74,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.2/MicroMacro-1.66.2.apk",
-        "sha256": "66bfccfd878187d91375241f3318f0576988b7c055450ada4cc10a20215e467c",
-        "tam": 153460766,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.3/MicroMacro-1.66.3.apk",
+        "sha256": "fd2c1136d2610972a6d3b81b69f33999ad4a5fc04be7985592b3add74f3fcc1f",
+        "tam": 153469270,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.2/MicroMacro-1.66.2.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.2/MicroMacro-1.66.2.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.3/MicroMacro-1.66.3.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.3/MicroMacro-1.66.3.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.2/MicroMacro-1.66.2-PC.zip",
-        "sha256": "bf9e32b6528df6be6b36a1bb04c868ecff9aa156f000f16c6b95e9c1f6030fed",
-        "tam": 109673006,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.3/MicroMacro-1.66.3-PC.zip",
+        "sha256": "5a32ba23ef8dce8fe793b3626246fceeb86e0b8b7e28e28967dda266d7559946",
+        "tam": 109680478,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.2/MicroMacro-1.66.2-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.2/MicroMacro-1.66.2-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.3/MicroMacro-1.66.3-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.3/MicroMacro-1.66.3-PC.zip.parte01"
         ]
       },
-      "notas": "Pared de seguridad con la medida real del área de PICO (en salas alargadas cortaba los minijuegos); en Planetas, el lanzador señalado con cartel y aro, y la instrucción más clara.",
+      "notas": "Planetas: fase nueva de Rotación (cada planeta gira sobre su eje inclinado real; encontrar el que rueda tumbado, Urano, y el que gira al revés, Venus; cartel con lo que tarda cada uno en dar una vuelta).",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -587,7 +587,7 @@
           }
         ]
       },
-      "firma": "o/ysku5cfiT8Xab/XYXZp3MAC+tzi7wZhNIA6WcptNQS4iUOdaQOPb9b2LaFzmvGg+UF4dDvxH0qOS55fvUrAw=="
+      "firma": "uMu4yunNBrZL0Boq7iHiMoHCy3SqTKJ8k1QKvw3RMoFRLzDbas5VCwHGalYBVcvutZ241j/ZQjTuq6hs8YHMAA=="
     },
     {
       "id": "lagohelado",
