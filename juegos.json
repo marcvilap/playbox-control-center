@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.67.1",
-      "code": 77,
+      "version": "1.67.2",
+      "code": 78,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.1/MicroMacro-1.67.1.apk",
-        "sha256": "3e95c41d42190a018c23f21522d82def009262453af3dcbe525c41ecdf457f3c",
-        "tam": 162599192,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.2/MicroMacro_v78.apk",
+        "sha256": "9efceca359978615a33ba93f8490296ff55c0112cb164f41722a2a94e33312c5",
+        "tam": 167041248,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.1/MicroMacro-1.67.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.1/MicroMacro-1.67.1.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.2/MicroMacro_v78.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.2/MicroMacro_v78.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.1/MicroMacro-1.67.1-PC.zip",
-        "sha256": "5a380a46e20970994e11fa9b17741a7c2c6b284755c4b281923f2d8d97fbcca6",
-        "tam": 123205828,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.2/MicroMacro-1.67.2-pc.zip",
+        "sha256": "88efecfd77385f23ff90d789bc44a7a02b5487a580cec41ab5fc0463cf969337",
+        "tam": 123451817,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.1/MicroMacro-1.67.1-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.1/MicroMacro-1.67.1-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.2/MicroMacro-1.67.2-pc.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.2/MicroMacro-1.67.2-pc.zip.parte01"
         ]
       },
-      "notas": "Jugar con las manos: guantes nuevos (mano de guante de verdad, grafito con brillo y un aro de luz en el puño) que siguen cada dedo; el reloj vuelve a la muñeca y los objetos se cogen igual que con los mandos.",
+      "notas": "Juego del corazón con panel de guía nuevo y latido más claro; arreglado el APK (la 1.67.1 salió sin OpenXR y no arrancaba en VR)",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -591,7 +591,7 @@
           }
         ]
       },
-      "firma": "GV4BQIbIP9Ens/PQYhLZP34rYNqHMkj7JyKEhqqXaqeXrwxhQI+NLBbUtyCPLMIn8Btbt1Yk0IkOfoXYM8U6DA=="
+      "firma": "bHQqHdIqSMoDJVsNqCdoArDce5MqPogCAnKQxBaADVf8V5Oo/JQtrjHa45kZWIGgxlkvnKVO3xFmWsE2jH8eBg=="
     },
     {
       "id": "lagohelado",
