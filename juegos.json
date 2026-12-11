@@ -286,27 +286,27 @@
     },
     {
       "id": "micromacro",
-      "version": "1.67.0",
-      "code": 76,
+      "version": "1.67.1",
+      "code": 77,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.0/MicroMacro-1.67.0.apk",
-        "sha256": "d2101f2381711f73d7c74762642e3f15001cb3531fe84101b9f9a08d1a348ea8",
-        "tam": 166105838,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.1/MicroMacro-1.67.1.apk",
+        "sha256": "3e95c41d42190a018c23f21522d82def009262453af3dcbe525c41ecdf457f3c",
+        "tam": 162599192,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.0/MicroMacro-1.67.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.0/MicroMacro-1.67.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.1/MicroMacro-1.67.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.1/MicroMacro-1.67.1.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.0/MicroMacro-1.67.0-PC.zip",
-        "sha256": "2d20be03e0844a7e686b651d0d550a5a6247c8485bc8b2c009da094c7ab9e52d",
-        "tam": 143496463,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.1/MicroMacro-1.67.1-PC.zip",
+        "sha256": "5a380a46e20970994e11fa9b17741a7c2c6b284755c4b281923f2d8d97fbcca6",
+        "tam": 123205828,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.0/MicroMacro-1.67.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.0/MicroMacro-1.67.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.1/MicroMacro-1.67.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.1/MicroMacro-1.67.1-PC.zip.parte01"
         ]
       },
-      "notas": "Minijuego nuevo 38 · Dentro del Corazón (hiperrealista): los niños son glóbulos rojos dentro de un corazón de verdad; lo hacen latir apretando el músculo cuando llega la chispa eléctrica, cierran una válvula con las cuerdas tendinosas, llevan la sangre a los pulmones y a la aorta, ven subir el pulso al correr y al final ven el corazón entero desde fuera (con un vídeo de prueba de una doctora). Y se puede jugar con las manos, sin mandos: al soltar los mandos aparecen unos guantes; pellizcar o cerrar el puño es agarrar.",
+      "notas": "Jugar con las manos: guantes nuevos (mano de guante de verdad, grafito con brillo y un aro de luz en el puño) que siguen cada dedo; el reloj vuelve a la muñeca y los objetos se cogen igual que con los mandos.",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -591,7 +591,7 @@
           }
         ]
       },
-      "firma": "ZvMfNBbHHdujZgvnWQm1PhgbB3x69RKb5mryr5PNeXax5RPgroOiJL0Cbi9Y79vPqj3gaLM/uv+84jIHP4ftAA=="
+      "firma": "GV4BQIbIP9Ens/PQYhLZP34rYNqHMkj7JyKEhqqXaqeXrwxhQI+NLBbUtyCPLMIn8Btbt1Yk0IkOfoXYM8U6DA=="
     },
     {
       "id": "lagohelado",
