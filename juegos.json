@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "9.8",
-      "code": 89,
+      "version": "9.9",
+      "code": 90,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8.apk",
-        "sha256": "4c331cbe804bb19e889af1b6746f8217752c748ff54e6b5ede527e7ecd6ed64b",
-        "tam": 345790127,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9.apk",
+        "sha256": "c9a3bd6855c848ec2cd0d8989ce1111c64b20a02eafc93827fbbe78a63400ef6",
+        "tam": 350823465,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8-PC.zip",
-        "sha256": "dcdd7e3d11dac70175932124680660ddc83fa103165fad99d632054a11735ede",
-        "tam": 304585598,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9-PC.zip",
+        "sha256": "74eb2ed07c7a2bce45021bfb409b3088b18ea692c4bb2868c7fab8159c647b9d",
+        "tam": 309609149,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9-PC.zip.parte03"
         ]
       },
-      "notas": "La ciudad de la azotea y de la huida, rehecha: una ciudad de verdad en estilo Polygon, con manzanas de pisos, torres de oficinas, calles con farolas, parques, coches que circulan con los faros encendidos y un horizonte de rascacielos, sin niebla.",
+      "notas": "Ciudad más variada (colores, torres escalonadas y de cristal, más tráfico y autobuses). Arnés nuevo: cógelo, se abre, póntelo en el pecho (clic y holograma). Subida con tirón. Cabina detallada con piloto y copilota. Película de verdad en la pantalla del final. Al acabar: «Gracias por jugar» y el juego se cierra.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -138,7 +138,7 @@
           }
         ]
       },
-      "firma": "Ut32tiKD43YlhiHAb/dT00Nuj0p5BaqJt0ywkuNysxab6FIVVlHgcydWJuOAAOWe4ul0EkJuLnPhn2QiO0KCBg=="
+      "firma": "2IMLdDIVJ2dCOHXvpnCYV+7KsSGDiLjK8jVXHvwWlArmltFRgK9z7+RcVyR1I6c90qOmW3VrQgo0Zwl80GKtAQ=="
     },
     {
       "id": "piratas",
