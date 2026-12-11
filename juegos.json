@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "9.7",
-      "code": 88,
+      "version": "9.8",
+      "code": 89,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7.apk",
-        "sha256": "b1d2b013609d55a5aeeea05845ab5693dda5753483c80f41754d7c59b731f05b",
-        "tam": 345782100,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8.apk",
+        "sha256": "4c331cbe804bb19e889af1b6746f8217752c748ff54e6b5ede527e7ecd6ed64b",
+        "tam": 345790127,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7-PC.zip",
-        "sha256": "e7b98055ecaa56ae0b008a46f4e278bba1d33bb219e5ad871165a3d4ec6a1f3c",
-        "tam": 305220264,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8-PC.zip",
+        "sha256": "dcdd7e3d11dac70175932124680660ddc83fa103165fad99d632054a11735ede",
+        "tam": 304585598,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.7/ZonaCero-9.7-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.8/ZonaCero-9.8-PC.zip.parte03"
         ]
       },
-      "notas": "Almacén de los fantasmas ordenado: el centro queda libre y el atrezo va pegado a las paredes, todo en estilo low-poly. La reja brilla mientras la cierran los fantasmas.",
+      "notas": "La ciudad de la azotea y de la huida, rehecha: una ciudad de verdad en estilo Polygon, con manzanas de pisos, torres de oficinas, calles con farolas, parques, coches que circulan con los faros encendidos y un horizonte de rascacielos, sin niebla.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -138,7 +138,7 @@
           }
         ]
       },
-      "firma": "0/m/cEPyarmk3/OdH6r4CXZdZECooiPxeCih/LgmPpWTmdTmKy3TjxAai5fq3TbG5rEMw1zWuSjPze8mAapHCA=="
+      "firma": "Ut32tiKD43YlhiHAb/dT00Nuj0p5BaqJt0ywkuNysxab6FIVVlHgcydWJuOAAOWe4ul0EkJuLnPhn2QiO0KCBg=="
     },
     {
       "id": "piratas",
