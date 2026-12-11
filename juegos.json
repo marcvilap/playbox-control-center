@@ -286,74 +286,72 @@
     },
     {
       "id": "micromacro",
-      "version": "1.66.3",
-      "code": 74,
+      "version": "1.66.4",
+      "code": 75,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.3/MicroMacro-1.66.3.apk",
-        "sha256": "fd2c1136d2610972a6d3b81b69f33999ad4a5fc04be7985592b3add74f3fcc1f",
-        "tam": 153469270,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.4/MicroMacro-1.66.4.apk",
+        "sha256": "8490e71f1948ca6ee670fe0c1e708811fd65f02c62ceed73357dec6b12731040",
+        "tam": 161329497,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.3/MicroMacro-1.66.3.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.3/MicroMacro-1.66.3.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.4/MicroMacro-1.66.4.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.4/MicroMacro-1.66.4.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.3/MicroMacro-1.66.3-PC.zip",
-        "sha256": "5a32ba23ef8dce8fe793b3626246fceeb86e0b8b7e28e28967dda266d7559946",
-        "tam": 109680478,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.4/MicroMacro-1.66.4-PC.zip",
+        "sha256": "c1c1dd804ee93dcb8635fd004b4d5ab1f348331aef5dac3b325c8982b5b15512",
+        "tam": 134131613,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.3/MicroMacro-1.66.3-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.3/MicroMacro-1.66.3-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.4/MicroMacro-1.66.4-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.66.4/MicroMacro-1.66.4-PC.zip.parte01"
         ]
       },
-      "notas": "Planetas: fase nueva de Rotación (cada planeta gira sobre su eje inclinado real; encontrar el que rueda tumbado, Urano, y el que gira al revés, Venus; cartel con lo que tarda cada uno en dar una vuelta).",
+      "notas": "Cuerpo humano (kit 17): ahora se juega dentro de un corazón realista: paredes de músculo húmedo que laten, válvula mitral que se abre y se cierra con el latido, glóbulos rojos circulando y, en la salida de la aorta, un vídeo real de la sangre viajando por la arteria, integrado en el paisaje.",
       "juego": {
+        "exePC": "MicroMacro.exe",
         "id": "micromacro",
         "nombre": "AULIA VR",
-        "paquete": "com.eduroam.micromacro",
-        "prefijo": "MM",
-        "exePC": "MicroMacro.exe",
         "opciones": [
           {
             "clave": "kit",
-            "nombre": "Minijuego",
-            "valores": [
-              "1",
-              "2",
-              "3",
-              "4",
-              "5",
-              "6",
-              "7",
-              "8",
-              "9",
-              "10",
-              "11",
-              "12",
-              "13",
-              "14",
-              "15",
-              "16",
-              "17",
-              "18",
-              "19",
-              "20",
-              "21",
-              "22",
-              "23",
-              "24",
-              "25",
-              "26",
-              "28",
-              "29",
-              "30",
-              "31",
-              "32",
-              "33",
-              "34",
-              "35",
-              "36",
-              "37"
+            "defecto": "1",
+            "edades": [
+              "10-14",
+              "8-12",
+              "8-14",
+              "8-12",
+              "10-14",
+              "8-12",
+              "8-11",
+              "11-15",
+              "10-14",
+              "9-13",
+              "10-14",
+              "11-15",
+              "10-14",
+              "8-12",
+              "7-11",
+              "10-14",
+              "9-13",
+              "11-15",
+              "7-12",
+              "7-12",
+              "11-15",
+              "10-14",
+              "6-11",
+              "9-13",
+              "9-13",
+              "9-12",
+              "8-12",
+              "8-12",
+              "8-12",
+              "8-12",
+              "8-12",
+              "8-12",
+              "8-12",
+              "8-12",
+              "8-12",
+              "8-12"
             ],
             "etiquetas": [
               "1 · Gigantes del Valle · Gegants (10-14)",
@@ -393,7 +391,8 @@
               "36 · El Plato del Bienestar · Salut (8-12)",
               "37 · El Barrio que Funciona · Economia (8-12)"
             ],
-            "defecto": "1",
+            "imagenes": true,
+            "nombre": "Minijuego",
             "temas": [
               "Matemáticas / Tierra y espacio",
               "Seres vivos y cuerpo / Matemáticas",
@@ -432,87 +431,76 @@
               "Vida y salud",
               "Sociedad y sostenibilidad"
             ],
-            "edades": [
-              "10-14",
-              "8-12",
-              "8-14",
-              "8-12",
-              "10-14",
-              "8-12",
-              "8-11",
-              "11-15",
-              "10-14",
-              "9-13",
-              "10-14",
-              "11-15",
-              "10-14",
-              "8-12",
-              "7-11",
-              "10-14",
-              "9-13",
-              "11-15",
-              "7-12",
-              "7-12",
-              "11-15",
-              "10-14",
-              "6-11",
-              "9-13",
-              "9-13",
-              "9-12",
-              "8-12",
-              "8-12",
-              "8-12",
-              "8-12",
-              "8-12",
-              "8-12",
-              "8-12",
-              "8-12",
-              "8-12",
-              "8-12"
-            ],
-            "imagenes": true
-          },
-          {
-            "clave": "aula",
-            "nombre": "Aula de bienvenida",
             "valores": [
-              "si",
-              "no"
-            ],
-            "etiquetas": [
-              "Sí (empiezan en el aula; tú lanzas el minijuego)",
-              "No (directos al minijuego)"
-            ],
-            "defecto": "si"
-          },
-          {
-            "clave": "idioma",
-            "nombre": "Idioma",
-            "valores": [
-              "es",
-              "ca",
-              "en"
-            ],
-            "etiquetas": [
-              "Castellano",
-              "Català",
-              "English (solo texto)"
-            ],
-            "defecto": "es"
-          },
-          {
-            "clave": "bots",
-            "nombre": "Compañeros simulados",
-            "valores": [
-              "0",
               "1",
               "2",
               "3",
               "4",
               "5",
               "6",
-              "7"
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20",
+              "21",
+              "22",
+              "23",
+              "24",
+              "25",
+              "26",
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "35",
+              "36",
+              "37"
+            ]
+          },
+          {
+            "clave": "aula",
+            "defecto": "si",
+            "etiquetas": [
+              "Sí (empiezan en el aula; tú lanzas el minijuego)",
+              "No (directos al minijuego)"
             ],
+            "nombre": "Aula de bienvenida",
+            "valores": [
+              "si",
+              "no"
+            ]
+          },
+          {
+            "clave": "idioma",
+            "defecto": "es",
+            "etiquetas": [
+              "Castellano",
+              "Català",
+              "English (solo texto)"
+            ],
+            "nombre": "Idioma",
+            "valores": [
+              "es",
+              "ca",
+              "en"
+            ]
+          },
+          {
+            "clave": "bots",
+            "defecto": "0",
             "etiquetas": [
               "Ninguno",
               "1",
@@ -523,46 +511,49 @@
               "6",
               "7"
             ],
-            "defecto": "0"
-          },
-          {
-            "clave": "nivel",
-            "nombre": "Nivel (kits 1-2)",
+            "nombre": "Compañeros simulados",
             "valores": [
               "0",
               "1",
-              "2"
-            ],
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ]
+          },
+          {
+            "clave": "nivel",
+            "defecto": "1",
             "etiquetas": [
               "Fácil 8–10",
               "Normal 10–12",
               "Difícil 12–14"
             ],
-            "defecto": "1"
+            "nombre": "Nivel (kits 1-2)",
+            "valores": [
+              "0",
+              "1",
+              "2"
+            ]
           },
           {
             "clave": "corta",
-            "nombre": "Versión corta (kits 1, 2 y faraón)",
-            "valores": [
-              "no",
-              "si"
-            ],
+            "defecto": "no",
             "etiquetas": [
               "No",
               "Sí"
             ],
-            "defecto": "no"
+            "nombre": "Versión corta (kits 1, 2 y faraón)",
+            "valores": [
+              "no",
+              "si"
+            ]
           },
           {
             "clave": "graficos",
-            "nombre": "Gráficos (kit 1)",
-            "valores": [
-              "1",
-              "2",
-              "4",
-              "3",
-              "5"
-            ],
+            "defecto": "1",
             "etiquetas": [
               "Clásicos",
               "Nuevos (beta)",
@@ -570,24 +561,33 @@
               "Ultra",
               "Maqueta"
             ],
-            "defecto": "1"
+            "nombre": "Gráficos (kit 1)",
+            "valores": [
+              "1",
+              "2",
+              "4",
+              "3",
+              "5"
+            ]
           },
           {
             "clave": "packs",
-            "nombre": "Modelos (kit 1, prueba)",
-            "valores": [
-              "no",
-              "kaykit"
-            ],
+            "defecto": "no",
             "etiquetas": [
               "Propios",
               "KayKit (prueba)"
             ],
-            "defecto": "no"
+            "nombre": "Modelos (kit 1, prueba)",
+            "valores": [
+              "no",
+              "kaykit"
+            ]
           }
-        ]
+        ],
+        "paquete": "com.eduroam.micromacro",
+        "prefijo": "MM"
       },
-      "firma": "uMu4yunNBrZL0Boq7iHiMoHCy3SqTKJ8k1QKvw3RMoFRLzDbas5VCwHGalYBVcvutZ241j/ZQjTuq6hs8YHMAA=="
+      "firma": "SSUXSFuh8GUI62ZuQjOJ1btfAXn9/gUDSu5cFV+hHE4pQ6haCk5xtL22ZC9bjMslQZiqBeUFmVnDAhvSf4FfAQ=="
     },
     {
       "id": "lagohelado",
