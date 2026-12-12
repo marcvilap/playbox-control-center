@@ -286,28 +286,28 @@
     },
     {
       "id": "micromacro",
-      "version": "1.67.4",
-      "code": 80,
+      "version": "1.67.5",
+      "code": 81,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.4/MicroMacro_v80.apk",
-        "sha256": "bb34a1672af06bd291aa84c7f733a422fc24856c69f5e858c679431a4e995acf",
-        "tam": 190947021,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.5/MicroMacro_v81.apk",
+        "sha256": "6a6bdfe672eed3a0e1d261a0a1c3adfbb84fd90a636059c9e27b18c08adf7286",
+        "tam": 190964421,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.4/MicroMacro_v80.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.4/MicroMacro_v80.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.4/MicroMacro_v80.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.5/MicroMacro_v81.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.5/MicroMacro_v81.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.5/MicroMacro_v81.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.4/MicroMacro-1.67.4-pc.zip",
-        "sha256": "ffa8e025c836696631a1d8538116db8526f12553f93bf7d2ea4963e690a484c8",
-        "tam": 147105756,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.5/MicroMacro-1.67.5-pc.zip",
+        "sha256": "eab2fdcbb34e4da74209fbd240e886ce15368c54c36ff720b0efa90a1391b0a1",
+        "tam": 147123224,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.4/MicroMacro-1.67.4-pc.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.4/MicroMacro-1.67.4-pc.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.5/MicroMacro-1.67.5-pc.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.5/MicroMacro-1.67.5-pc.zip.parte01"
         ]
       },
-      "notas": "Nuevo juego 39 · Dentro del Volcán: romper cristales y llevarlos a su cazuela, tapar grietas de lava con rocas, subir en el montacargas y ver la erupción desde fuera. Voces en castellano.",
+      "notas": "Volcán: indicaciones en holograma (marca el objeto y dice qué hacer) y teletransporte de prueba (señalar con el dedo y cerrar el puño, o joystick).",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -596,7 +596,7 @@
           }
         ]
       },
-      "firma": "VHA+K2HsdYiUEHs0TaDobJ1DzkmK0xeHH8o53PmuVI/EHpcQjaoCCIGeOuyTbn1HFv6dAos3WWUjpVDcphyqAg=="
+      "firma": "Cyj/oaZr8YlNsn9kQk/UtNu1c+qtpJ/kS3OceUiDsSxYxhK7pirwEr8fkCLpsRleccZL5DtO6icecBjLYrbvDQ=="
     },
     {
       "id": "lagohelado",
