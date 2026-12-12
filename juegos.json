@@ -286,28 +286,28 @@
     },
     {
       "id": "micromacro",
-      "version": "1.67.7",
-      "code": 83,
+      "version": "1.67.8",
+      "code": 84,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.7/MicroMacro_v83.apk",
-        "sha256": "748412d8a657d7883e4b8a235fad670f785853e4e22fea0416d307d7472631b7",
-        "tam": 195851077,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.8/MicroMacro-1.67.8.apk",
+        "sha256": "e83ed69a90c1238c4080861ac7ef19828502beb14c31c50a6107ada2f0e62312",
+        "tam": 199054218,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.7/MicroMacro_v83.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.7/MicroMacro_v83.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.7/MicroMacro_v83.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.8/MicroMacro-1.67.8.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.8/MicroMacro-1.67.8.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.8/MicroMacro-1.67.8.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.7/MicroMacro-1.67.7-pc.zip",
-        "sha256": "47204718bd3ca8f4f0ed8c894a00597911838495ddf73054b31164a8ffd83db5",
-        "tam": 152009527,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.8/MicroMacro-1.67.8-PC.zip",
+        "sha256": "e811d0e3bc875a735e34df2857af94f64d21070b778731b8137bb8ce8aa63f30",
+        "tam": 155407978,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.7/MicroMacro-1.67.7-pc.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.7/MicroMacro-1.67.7-pc.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.8/MicroMacro-1.67.8-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.8/MicroMacro-1.67.8-PC.zip.parte01"
         ]
       },
-      "notas": "Viaje con el magma: fondo de 360° de la cámara magmática, trozos de cristal que salen disparados, datos de los minerales, 4 grietas con explicaciones, piedra pómez que flota y una cuarta pregunta.",
+      "notas": "Kit 41 «Expedició al volcà»: expedició de 25-30 min en nou capítols (casc, baixada, termòmetre, sensors, sirena i ràdio, bombes de lava, mànega, llavors) amb veus en castellà.",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -357,7 +357,8 @@
               "37",
               "38",
               "39",
-              "40"
+              "40",
+              "41"
             ],
             "etiquetas": [
               "1 · Gigantes del Valle · Gegants (10-14)",
@@ -398,7 +399,8 @@
               "37 · El Barrio que Funciona · Economia (8-12)",
               "38 · Dentro del Corazón · Cor (8-12)",
               "39 · Dentro del Volcán · Volcà (8-12)",
-              "40 · Viaje con el magma · Volcà (8-12)"
+              "40 · Viaje con el magma · Volcà (8-12)",
+              "41 · Expedición al volcán · Volcà (8-12)"
             ],
             "defecto": "1",
             "temas": [
@@ -440,6 +442,7 @@
               "Sociedad y sostenibilidad",
               "Vida y salud",
               "Tierra y espacio",
+              "Tierra y espacio",
               "Tierra y espacio"
             ],
             "edades": [
@@ -469,6 +472,7 @@
               "9-13",
               "9-13",
               "9-12",
+              "8-12",
               "8-12",
               "8-12",
               "8-12",
@@ -600,7 +604,7 @@
           }
         ]
       },
-      "firma": "UsaWwUUJ2iYvo0vJHWxWe3xOGCcq3IuNW/qk3cN2rL04/4pcOhU6Wnwtp+tSZJ+j5P3gaLHqDHTj6yJ7KOqFDg=="
+      "firma": "ga6+mB91IA4lLOIkTv1moFLFh9GuJAoolOtREMSkRmoa0KZd+WXCqtFc2MHWd8gNHvtxhHsNHzRTsv+HxX2MCA=="
     },
     {
       "id": "lagohelado",
