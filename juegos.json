@@ -608,26 +608,26 @@
     },
     {
       "id": "lagohelado",
-      "version": "1.1.0",
-      "code": 2,
+      "version": "1.2.0",
+      "code": 3,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.1.0/LagoHelado-1.1.0.apk",
-        "sha256": "e133a3ddc04eacc8180c7cabfef009656c6011a7b8ee236c1dbf72517c97b380",
-        "tam": 103876534,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.2.0/LagoHelado-1.2.0.apk",
+        "sha256": "5454f51420ee2e387c3a997be4b02d9e28c8a129c40966e1502f5e35a39654d5",
+        "tam": 111328321,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.1.0/LagoHelado-1.1.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.1.0/LagoHelado-1.1.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.2.0/LagoHelado-1.2.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.2.0/LagoHelado-1.2.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.1.0/LagoHelado-1.1.0-PC.zip",
-        "sha256": "945c322fca7c621e5eb236d4293be4bdb4b055df2603d85a945f2510ee22ca19",
-        "tam": 60430561,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.2.0/LagoHelado-1.2.0-PC.zip",
+        "sha256": "b1b17d69b75ac46c1474c95bb2f51e2234a076b5a94be573094261d738b9b550",
+        "tam": 67854120,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.1.0/LagoHelado-1.1.0-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.2.0/LagoHelado-1.2.0-PC.zip.parte00"
         ]
       },
-      "notas": "Música de Navidad (Jingle Bells), cada ronda un poco más rápida; opción «Música» en PlayBox. En la pantalla de la sala y la tele: cámara Sala / Ojos de un niño, idioma y música.",
+      "notas": "Paisaje nuevo: el lago de la foto de Marc alrededor y pista de hielo de verdad, más grande que la zona de juego. Multijugador como Zona Cero: mismo espacio con el mapa de PICO, la gafa que se cae vuelve con sus puntos y sala de espera «Ya estáis 2 de 3».",
       "juego": {
         "id": "lagohelado",
         "nombre": "Lago Helado",
@@ -693,7 +693,7 @@
           }
         ]
       },
-      "firma": "UGc7zBTRh7hM9fETwNnGLPTBNWC2hQhGKLlqURDC4XB6VPunxKuWU5kib3CEBg8R5DZuTThkmJ95OzCFrRq+BQ=="
+      "firma": "PdFm/vMRj7/Q5Ep3/FxL4I0luYq6UctIpP5TZdyanFNl0FIl8bAUwayCW6Ui+UdaUJLzUv50IM10wJuwye9HDg=="
     }
   ]
 }
