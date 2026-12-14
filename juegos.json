@@ -286,28 +286,28 @@
     },
     {
       "id": "micromacro",
-      "version": "1.67.9",
-      "code": 85,
+      "version": "1.67.10",
+      "code": 86,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.9/MicroMacro-1.67.9.apk",
-        "sha256": "0de1e963ef0b4d6e8186814711682337536c166330ba40e6181ecd44424fe26e",
-        "tam": 209900491,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.10/MicroMacro-1.67.10.apk",
+        "sha256": "80d3c62a9bfdceed7de5e182e521550067929588ca538438d2b41651e7e681fb",
+        "tam": 221655350,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.9/MicroMacro-1.67.9.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.9/MicroMacro-1.67.9.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.9/MicroMacro-1.67.9.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.10/MicroMacro-1.67.10.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.10/MicroMacro-1.67.10.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.10/MicroMacro-1.67.10.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.9/MicroMacro-1.67.9-PC.zip",
-        "sha256": "885e6aa9b1ce494e6983656735256791a48ed029fd11ec05c8ea359521452d17",
-        "tam": 165925662,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.10/MicroMacro-1.67.10-PC.zip",
+        "sha256": "a23177beada0a31eb83188f4d044f419be9e926e566713182b4c4ae5dea24fb9",
+        "tam": 177372390,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.9/MicroMacro-1.67.9-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.9/MicroMacro-1.67.9-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.10/MicroMacro-1.67.10-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.10/MicroMacro-1.67.10-PC.zip.parte01"
         ]
       },
-      "notas": "Kit 41 «Expedició al volcà»: dos jocs nous (protegir l'antena de les boles de lava i el terra que es trenca), baixada per les capes amb parades i mostres de roca, final en tres etapes (1, 10 i 100 anys) amb paisatges nous, cascades i lava que flueixen i cristalls més reals.",
+      "notas": "Kit 41 «Expedició al volcà»: campament de nit nou amb el volcà de 360°, ascensor amb terra de vidre (sense tanca), capes del pou amb roca real, cartell d'ajuda sempre a la vista, casc amb visera i llanterna, i palanca, termòmetre, sensors, sirena i ràdio refets.",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -604,7 +604,7 @@
           }
         ]
       },
-      "firma": "zHadx6r36SL52ZI4t5+RZ9exjp7QjyEIK+ZsDcmkf4OlaCbyNvRNj1esgPoxu5MX9tGifCs+QW3xJaMl745OBQ=="
+      "firma": "YvIy/s/beJ0z9b4GOlCyBON0/LX6gyUkcwQBV1qGvqTBJ8ATrRc1Qch6+7lnkWMjh/KhAwIDiU7e3bB2Jy+ODw=="
     },
     {
       "id": "lagohelado",
