@@ -286,28 +286,28 @@
     },
     {
       "id": "micromacro",
-      "version": "1.67.12",
-      "code": 88,
+      "version": "1.67.13",
+      "code": 89,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12.apk",
-        "sha256": "c65519f4e60bc0c267def4884e9a31122f9e5eb182d7170483dfbaf54b1229d3",
-        "tam": 222817124,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.13/MicroMacro-1.67.13.apk",
+        "sha256": "980b9daffce72dc18751d2a8c7156cd69a42c80210b54b6083d90f23c0417733",
+        "tam": 219447489,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.13/MicroMacro-1.67.13.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.13/MicroMacro-1.67.13.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.13/MicroMacro-1.67.13.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12-PC.zip",
-        "sha256": "b749b83562f002b69add7d6d0b96c79b1d38842ca82208b04257a346e7d3e461",
-        "tam": 178520433,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.13/MicroMacro-1.67.13-PC.zip",
+        "sha256": "df89765dccc9f76b33642ec569c3432bb8b6cd9455b69c9ad74180ce1cfd2ca4",
+        "tam": 181931554,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.13/MicroMacro-1.67.13-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.13/MicroMacro-1.67.13-PC.zip.parte01"
         ]
       },
-      "notas": "Kit 41 «Expedició al volcà»: dues proves noves de moure's per tota la sala, «Les columnes» (el terra és lava: creua de riba a riba per les columnes de basalt abans que s'enfonsin) i «Caça tremolors» (posa't damunt de la placa encesa quan hi passa l'ona P o la S). Mànega de bombers de veritat amb raig, gotes, esquitxos i vapor; l'aigua refreda la lava allà on cau. La lava de l'erupció avança per llengües, a batzegades. Els companys simulats ara juguen (casc, cristalls, roques, boles de lava, columnes i plaques). Sala de 8 × 8: terres, ascensor, pou i campament a mida.",
+      "notas": "Kit 41 «Expedició al volcà»: paisatges de 360° nous, amb el mateix volcà des del campament fins al final (nit, erupció, 1, 10 i 100 anys) i sense el tall vertical. Arribada a la cambra de magma sense tall: l'ascensor baixa per la xemeneia i es posa damunt la roca; a la fugida es torna a pujar per la mateixa xemeneia. Dron guia amb cara. Estació de mostres nova. A l'alarma, l'antena sola al mig, amb soroll i fletxa a terra quan ve una bola de lava. Llengua de lava sense tires rectes; l'aigua de la mànega fa vapor i refreda on toca. Sense el feix de llum blau. A tots els kits: el rellotge del canell mostra el temps que portem d'experiència.",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -604,7 +604,7 @@
           }
         ]
       },
-      "firma": "9FHbCClAA4dzFYsqDS3R0pkqGo3PR+C1TRBViKI+L1c3e8h6dUa63GPN8QT2T+EjF0/E2VO+uIpLkk/EKzqZCA=="
+      "firma": "FbUyoOK0RLM/q6sG+gyxNSZe6/rVjeCY6wUVnIroX5I6Q+bzKdZyw42HC8hy3/S6qYZeGofCNKaMGKJ33so5Cg=="
     },
     {
       "id": "lagohelado",
