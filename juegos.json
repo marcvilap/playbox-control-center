@@ -286,28 +286,28 @@
     },
     {
       "id": "micromacro",
-      "version": "1.67.11",
-      "code": 87,
+      "version": "1.67.12",
+      "code": 88,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.11/MicroMacro-1.67.11.apk",
-        "sha256": "ad20ece149fcedfce722b44e6293db1d31cf501e2a520319963f03ef81c14618",
-        "tam": 222070007,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12.apk",
+        "sha256": "c65519f4e60bc0c267def4884e9a31122f9e5eb182d7170483dfbaf54b1229d3",
+        "tam": 222817124,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.11/MicroMacro-1.67.11.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.11/MicroMacro-1.67.11.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.11/MicroMacro-1.67.11.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.11/MicroMacro-1.67.11-PC.zip",
-        "sha256": "f911f34ee9bc0032930f5466d02a336631cda0174498c7bb5150e85fedd5a4c9",
-        "tam": 177781093,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12-PC.zip",
+        "sha256": "b749b83562f002b69add7d6d0b96c79b1d38842ca82208b04257a346e7d3e461",
+        "tam": 178520433,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.11/MicroMacro-1.67.11-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.11/MicroMacro-1.67.11-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/micromacro/1.67.12/MicroMacro-1.67.12-PC.zip.parte01"
         ]
       },
-      "notas": "Kit 41 «Expedició al volcà»: tendes d'expedició amb l'interior encès i material de campament, una perforadora que treu les mostres de roca, cel del pou amb estrelles de veritat, lava nova (plaques a la deriva, cascades que acceleren i esquitxen), un robot volador fa de guia en lloc de la Mida, palanca arreglada, un sol rètol alhora i espores de liquen.",
+      "notas": "Kit 41 «Expedició al volcà»: dues proves noves de moure's per tota la sala, «Les columnes» (el terra és lava: creua de riba a riba per les columnes de basalt abans que s'enfonsin) i «Caça tremolors» (posa't damunt de la placa encesa quan hi passa l'ona P o la S). Mànega de bombers de veritat amb raig, gotes, esquitxos i vapor; l'aigua refreda la lava allà on cau. La lava de l'erupció avança per llengües, a batzegades. Els companys simulats ara juguen (casc, cristalls, roques, boles de lava, columnes i plaques). Sala de 8 × 8: terres, ascensor, pou i campament a mida.",
       "juego": {
         "id": "micromacro",
         "nombre": "AULIA VR",
@@ -604,7 +604,7 @@
           }
         ]
       },
-      "firma": "NKWHh01TbEqUQZg3vQqnouV0dnALEyCK0DBUYBb8+yQW1QwGrG/9Oe1hIP219Y/qLwc8LxCCP02QbfHt/VnWCA=="
+      "firma": "9FHbCClAA4dzFYsqDS3R0pkqGo3PR+C1TRBViKI+L1c3e8h6dUa63GPN8QT2T+EjF0/E2VO+uIpLkk/EKzqZCA=="
     },
     {
       "id": "lagohelado",
