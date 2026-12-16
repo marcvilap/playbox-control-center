@@ -608,47 +608,65 @@
     },
     {
       "id": "lagohelado",
-      "version": "1.2.0",
-      "code": 3,
+      "version": "1.3.0",
+      "code": 4,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.2.0/LagoHelado-1.2.0.apk",
-        "sha256": "5454f51420ee2e387c3a997be4b02d9e28c8a129c40966e1502f5e35a39654d5",
-        "tam": 111328321,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.3.0/PuebloNavidad-1.3.0.apk",
+        "sha256": "f1bd97fc65219ef727b1dd6a6c9ac42d8efc9dd65b16b82ca22370768d6c8788",
+        "tam": 168681250,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.2.0/LagoHelado-1.2.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.2.0/LagoHelado-1.2.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.3.0/PuebloNavidad-1.3.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.3.0/PuebloNavidad-1.3.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.2.0/LagoHelado-1.2.0-PC.zip",
-        "sha256": "b1b17d69b75ac46c1474c95bb2f51e2234a076b5a94be573094261d738b9b550",
-        "tam": 67854120,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.3.0/PuebloNavidad-1.3.0-PC.zip",
+        "sha256": "1c0a278e48acb20ac9bc661fcc2ac72af1bab7b698ae3fbc34572137fe50623d",
+        "tam": 125459035,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.2.0/LagoHelado-1.2.0-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.3.0/PuebloNavidad-1.3.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.3.0/PuebloNavidad-1.3.0-PC.zip.parte01"
         ]
       },
-      "notas": "Paisaje nuevo: el lago de la foto de Marc alrededor y pista de hielo de verdad, más grande que la zona de juego. Multijugador como Zona Cero: mismo espacio con el mapa de PICO, la gafa que se cae vuelve con sus puntos y sala de espera «Ya estáis 2 de 3».",
+      "notas": "Pueblo de Navidad: el lago se convierte en un pueblo con tres minijuegos (Lago Helado, Caza a Escarcho y Muros de Hielo) que los niños votan con los Portales Mágicos, historia «Los cascabeles perdidos», cada niño vuelve a su aro entre juegos, duración a medida (10-30 min), cabaña de Papá Noel realista, nieve con montañitas alrededor, orilla variada con galleta de jengibre, árboles de Navidad realistas, fondo 8K y el cascabel dorado escondido en el lago.",
       "juego": {
         "id": "lagohelado",
-        "nombre": "Lago Helado",
+        "nombre": "Pueblo de Navidad",
         "paquete": "es.playbox.lagohelado",
         "prefijo": "LH",
         "exePC": "LagoHelado.exe",
         "opciones": [
           {
+            "clave": "modo",
+            "nombre": "Qué jugar",
+            "valores": [
+              "pueblo",
+              "lago"
+            ],
+            "etiquetas": [
+              "Pueblo de Navidad (historia y los juegos)",
+              "Solo Lago Helado"
+            ],
+            "defecto": "pueblo"
+          },
+          {
             "clave": "duracion",
             "nombre": "Duración",
             "valores": [
-              "corta",
-              "normal",
-              "larga"
+              "10",
+              "15",
+              "20",
+              "25",
+              "30"
             ],
             "etiquetas": [
-              "Corta (3 × 45 s)",
-              "Normal (3 × 1 min)",
-              "Larga (3 × 75 s)"
+              "10 minutos",
+              "15 minutos",
+              "20 minutos",
+              "25 minutos",
+              "30 minutos"
             ],
-            "defecto": "normal"
+            "defecto": "15"
           },
           {
             "clave": "dificultad",
@@ -686,14 +704,14 @@
               "no"
             ],
             "etiquetas": [
-              "Sí (Jingle Bells)",
+              "Sí",
               "No (solo efectos)"
             ],
             "defecto": "si"
           }
         ]
       },
-      "firma": "PdFm/vMRj7/Q5Ep3/FxL4I0luYq6UctIpP5TZdyanFNl0FIl8bAUwayCW6Ui+UdaUJLzUv50IM10wJuwye9HDg=="
+      "firma": "TN6fqJOFczxhuyIM6Ymdm5tZAIEDicANrn1Ci6uU+tIitsO2ohMgAfQcxjztqqQ9Jb09eE9X4EVAMpfXOVygDA=="
     }
   ]
 }
