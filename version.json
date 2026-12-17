@@ -1,12 +1,12 @@
 {
-  "version": "0.9.93",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.93.exe",
-  "sha256": "d3d665379ad02994cb3874299ce416f6c6b5210e8e579f1d6feb81ba6a1917b8",
-  "firma": "lyCLfhcxWEEkn2UvuQh6KqBcFLoLKNKFQbcxILoaa2/7hMYQ0Rp78ZkSdD8HfiI7kOU1oyxiDWCr0Qs2eFWSBg==",
-  "notas": "PlayBox también para Mac (Apple Silicon): se descarga PlayBox-mac.zip, se abre en su propia ventana, sigue funcionando para las gafas aunque se cierre la ventana y se abre solo al iniciar sesión.",
+  "version": "0.9.94",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.94.exe",
+  "sha256": "c24ad2f956bce7d286396b7611d33a0839140adfdff9a7bcb6def01a055f57b4",
+  "firma": "AMA5Hi9QktpC7hRVNrsPyC+CU+kp0XzoNKcGvZrbVetEDEUEYEe/a3b/iNKdgD4JtwYGz2VTqNYU1jEKdUNMBg==",
+  "notas": "Mac: PlayBox.app firmada entera, para que macOS no diga que está dañada al abrirla; las actualizaciones ya no dejan archivos dentro de la app.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.93-mac",
-    "sha256": "ee2a11eccb266f4d732ef517bdf35e6f3fc1f924241ded4774f4f9444abc6e69",
-    "firma": "XHYv/2A44zpTizCtRk4dpkgVp+n00bfqyXuWFunbb8f4QQXMJOILEW+OIaehxyBQJw7HPOsqDGkO9VFjYbdSBQ=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.94-mac",
+    "sha256": "d1d1bb5cf367375a0531657d53dcf6ca5cf740f6c99589575190a391ab148b1a",
+    "firma": "UPVXrAv++9ZvfeLjZ1Fjo5XJ+dQu9iYTeyDykShGnAmE5V0JYg4hpDaYtIYuvJX9qy/7Td+8tE+yAUNGPQpNBw=="
   }
 }
