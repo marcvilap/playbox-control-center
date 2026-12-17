@@ -608,27 +608,27 @@
     },
     {
       "id": "lagohelado",
-      "version": "1.3.0",
-      "code": 4,
+      "version": "1.4.0",
+      "code": 5,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.3.0/PuebloNavidad-1.3.0.apk",
-        "sha256": "f1bd97fc65219ef727b1dd6a6c9ac42d8efc9dd65b16b82ca22370768d6c8788",
-        "tam": 168681250,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.0/PuebloNavidad-1.4.0.apk",
+        "sha256": "655993d97c5fc953d56440cf57162ced7a6ee2a34eed568d42929db0b850541b",
+        "tam": 187167507,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.3.0/PuebloNavidad-1.3.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.3.0/PuebloNavidad-1.3.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.0/PuebloNavidad-1.4.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.0/PuebloNavidad-1.4.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.3.0/PuebloNavidad-1.3.0-PC.zip",
-        "sha256": "1c0a278e48acb20ac9bc661fcc2ac72af1bab7b698ae3fbc34572137fe50623d",
-        "tam": 125459035,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.0/PuebloNavidad-1.4.0-PC.zip",
+        "sha256": "b7a6c4d730c4bd255737ae858ec3a39d9f7e9641ab458ae25479ebbe3401e85d",
+        "tam": 143921014,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.3.0/PuebloNavidad-1.3.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.3.0/PuebloNavidad-1.3.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.0/PuebloNavidad-1.4.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.0/PuebloNavidad-1.4.0-PC.zip.parte01"
         ]
       },
-      "notas": "Pueblo de Navidad: el lago se convierte en un pueblo con tres minijuegos (Lago Helado, Caza a Escarcho y Muros de Hielo) que los niños votan con los Portales Mágicos, historia «Los cascabeles perdidos», cada niño vuelve a su aro entre juegos, duración a medida (10-30 min), cabaña de Papá Noel realista, nieve con montañitas alrededor, orilla variada con galleta de jengibre, árboles de Navidad realistas, fondo 8K y el cascabel dorado escondido en el lago.",
+      "notas": "Pueblo de Navidad 1.4: pizarra con la misión y cómo se juega a cada juego (ilustraciones y voz de Papá Noel), familia Escarcho animada que corre alrededor de toda la pista, abetos como los del fondo, Muros de Hielo para 10-12 niños (cada uno ve su muro, sitios a 2 m) con niveles Muy fácil/Normal, agua azul con pez, música nueva (y otra solo para Muros), túnel macizo y pista sin franja gris.",
       "juego": {
         "id": "lagohelado",
         "nombre": "Pueblo de Navidad",
@@ -672,14 +672,12 @@
             "clave": "dificultad",
             "nombre": "Dificultad",
             "valores": [
-              "facil",
-              "normal",
-              "dificil"
+              "muyfacil",
+              "normal"
             ],
             "etiquetas": [
-              "Fácil",
-              "Normal",
-              "Difícil"
+              "Muy fácil (peques)",
+              "Normal (7 años o más)"
             ],
             "defecto": "normal"
           },
@@ -711,7 +709,7 @@
           }
         ]
       },
-      "firma": "TN6fqJOFczxhuyIM6Ymdm5tZAIEDicANrn1Ci6uU+tIitsO2ohMgAfQcxjztqqQ9Jb09eE9X4EVAMpfXOVygDA=="
+      "firma": "LX1ZX0t0ZD25bv9yX7XHOGPMqDKcmSQin76AlfQbQQlBd8/iAs3VIi4NO1VxgvkeaAGnmlQM09jPxsHWZMv6Dg=="
     }
   ]
 }
