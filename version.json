@@ -1,7 +1,12 @@
 {
-  "version": "0.9.92",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.92.exe",
-  "sha256": "bbf0e8d82f67ecfaf969164f23d4be953c91a893452abcc61479523c5742ed1a",
-  "firma": "MzzG8zdStON8pcPHHon7d/xAZfsgBvgnXSekoChrCnE/GfYZ11I3U2Nlk0mr7TEgi/qH5hHe1zfD5nSMTAqYBA==",
-  "notas": "Portada nueva de Pueblo de Navidad (antes Lago Helado) en el catálogo de Juegos."
+  "version": "0.9.93",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.93.exe",
+  "sha256": "d3d665379ad02994cb3874299ce416f6c6b5210e8e579f1d6feb81ba6a1917b8",
+  "firma": "lyCLfhcxWEEkn2UvuQh6KqBcFLoLKNKFQbcxILoaa2/7hMYQ0Rp78ZkSdD8HfiI7kOU1oyxiDWCr0Qs2eFWSBg==",
+  "notas": "PlayBox también para Mac (Apple Silicon): se descarga PlayBox-mac.zip, se abre en su propia ventana, sigue funcionando para las gafas aunque se cierre la ventana y se abre solo al iniciar sesión.",
+  "mac": {
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.93-mac",
+    "sha256": "ee2a11eccb266f4d732ef517bdf35e6f3fc1f924241ded4774f4f9444abc6e69",
+    "firma": "XHYv/2A44zpTizCtRk4dpkgVp+n00bfqyXuWFunbb8f4QQXMJOILEW+OIaehxyBQJw7HPOsqDGkO9VFjYbdSBQ=="
+  }
 }
