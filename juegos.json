@@ -731,7 +731,17 @@
           }
         ]
       },
-      "firma": "6GNuf/PYKsQZCKb76AJIaMEsDxpk//n0EqbEScOmEp6K+YrjFhWBrPXwzowEQAXlmQoue2lI82D9zVyxawtcCQ=="
+      "firma": "6GNuf/PYKsQZCKb76AJIaMEsDxpk//n0EqbEScOmEp6K+YrjFhWBrPXwzowEQAXlmQoue2lI82D9zVyxawtcCQ==",
+      "mac": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.3-mac/PuebloNavidad-1.4.3-Mac.zip",
+        "sha256": "ecf5d329215afc0d00e19bc06afe1965bb4886cfbb705b82246b7dde9a788067",
+        "tam": 182577631,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.3-mac/PuebloNavidad-1.4.3-Mac.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.3-mac/PuebloNavidad-1.4.3-Mac.zip.parte01"
+        ]
+      },
+      "firma_mac": "PIkSDUwGaPwJSVBK4cLf29Vvnac2e1dVcpDDXszabV2qBi2V3bqOxrVdRpVpHOkXqPYXoReq5T8WhWRF5ZwiBA=="
     }
   ]
 }
