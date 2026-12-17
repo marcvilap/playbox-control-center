@@ -608,27 +608,28 @@
     },
     {
       "id": "lagohelado",
-      "version": "1.4.0",
-      "code": 5,
+      "version": "1.4.1",
+      "code": 6,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.0/PuebloNavidad-1.4.0.apk",
-        "sha256": "655993d97c5fc953d56440cf57162ced7a6ee2a34eed568d42929db0b850541b",
-        "tam": 187167507,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.1/PuebloNavidad-1.4.1.apk",
+        "sha256": "41b943f225f594a4f8dc8585d6d1ca5116bb6c7bf534d08dd13ec88a26c3f0ad",
+        "tam": 195592647,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.0/PuebloNavidad-1.4.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.0/PuebloNavidad-1.4.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.1/PuebloNavidad-1.4.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.1/PuebloNavidad-1.4.1.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.1/PuebloNavidad-1.4.1.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.0/PuebloNavidad-1.4.0-PC.zip",
-        "sha256": "b7a6c4d730c4bd255737ae858ec3a39d9f7e9641ab458ae25479ebbe3401e85d",
-        "tam": 143921014,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.1/PuebloNavidad-1.4.1-PC.zip",
+        "sha256": "3a77b8ab4a09cf8999f6db57c2d9c777e5a4a63fe869d1be330472cf44962e51",
+        "tam": 152347067,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.0/PuebloNavidad-1.4.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.0/PuebloNavidad-1.4.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.1/PuebloNavidad-1.4.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.1/PuebloNavidad-1.4.1-PC.zip.parte01"
         ]
       },
-      "notas": "Pueblo de Navidad 1.4: pizarra con la misión y cómo se juega a cada juego (ilustraciones y voz de Papá Noel), familia Escarcho animada que corre alrededor de toda la pista, abetos como los del fondo, Muros de Hielo para 10-12 niños (cada uno ve su muro, sitios a 2 m) con niveles Muy fácil/Normal, agua azul con pez, música nueva (y otra solo para Muros), túnel macizo y pista sin franja gris.",
+      "notas": "Pueblo de Navidad 1.4.1: final con Papá Noel en el trineo y el vídeo del trineo volando en la pizarra; en Lago Helado tiran bolas los Escarcho escondidos tras montones de nieve; túnel todo del mismo hielo; el hielo acaba en el límite (sin línea ni franja); destellos de estrellas; duendes que desaparecen con un destello y halo dorado en los que valen doble; opción «Jugadores de prueba» para probar con más gente.",
       "juego": {
         "id": "lagohelado",
         "nombre": "Pueblo de Navidad",
@@ -706,10 +707,27 @@
               "No (solo efectos)"
             ],
             "defecto": "si"
+          },
+          {
+            "clave": "bots",
+            "nombre": "Jugadores de prueba",
+            "valores": [
+              "0",
+              "3",
+              "6",
+              "11"
+            ],
+            "etiquetas": [
+              "Ninguno",
+              "3 de mentira",
+              "6 de mentira",
+              "11 de mentira"
+            ],
+            "defecto": "0"
           }
         ]
       },
-      "firma": "LX1ZX0t0ZD25bv9yX7XHOGPMqDKcmSQin76AlfQbQQlBd8/iAs3VIi4NO1VxgvkeaAGnmlQM09jPxsHWZMv6Dg=="
+      "firma": "0f3TaLrHy+Vd5uQe/+ghFU1ArUcGKSjwNShRTlQUGS3Z59qnku3gYvdk2uKyEVEVSVIyKxIO/mDi8RAToOiWAQ=="
     }
   ]
 }
