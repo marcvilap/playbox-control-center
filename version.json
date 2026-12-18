@@ -1,12 +1,12 @@
 {
-  "version": "0.9.95",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.95.exe",
-  "sha256": "a0f4663c4c5504e785d8b0f0438531c81c85a2e056e3c1ab20e2216bff132aab",
-  "firma": "8PcFLvL+1VDKhaJTX4vaXeWVhGwlP+GqPwKgV94Xjr8UVqsKPg6ZKLxS7LYydM9Epcdhqpo6Qiq95H2+DtceDQ==",
-  "notas": "Portada nueva de Pueblo de Navidad en el catálogo de Juegos (los tres Portales Mágicos).",
+  "version": "0.9.96",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.96.exe",
+  "sha256": "463378812dfe2b7d75d4bce40d36d93b4fdc3c0b0b737cb5ae7fa8943e7a93c2",
+  "firma": "7SsbApMlS65PRsuCWTYYrUKFJpqB50aE6UEdk2mSxjCKTWn+RhnCPnSp6qgAH0ELdrEAk4uLh70UEIyyqd5bCQ==",
+  "notas": "Portada definitiva de Pueblo de Navidad en el catálogo de Juegos.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.95-mac",
-    "sha256": "c013e5762c86b31acdc526ce086e1514a3a74f81bde941ea77a8ed2bc4180c61",
-    "firma": "pCZx5d8rytUIUAcOptGbSJ8YtHOaULS0pMHlqbJCM/WdAhqFoLYwt5QLktc+4nISXXuwhEu/D1t9S7qnjCUwAA=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.96-mac",
+    "sha256": "4d129c523569f58d24231c8f3c36b82cbe0268381120fcb1e5b10f9d1502838a",
+    "firma": "WfgJGZdf+oShFs19j0OjqL6fowLVexDxRhLqQPk0UdsQYTA3zbgtT01MfW8xdL9FOvKiCTkbttU+NDMlAHKpAA=="
   }
 }
