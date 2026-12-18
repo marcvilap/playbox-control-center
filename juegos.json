@@ -608,28 +608,28 @@
     },
     {
       "id": "lagohelado",
-      "version": "1.4.6",
-      "code": 11,
+      "version": "1.4.7",
+      "code": 12,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.6/PuebloNavidad-1.4.6.apk",
-        "sha256": "43453a37b1df48d5a16656da56d0b30bbeaf326cd78333f76cb9bcd642a83c11",
-        "tam": 196669621,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.7/PuebloNavidad-1.4.7.apk",
+        "sha256": "c8cc18a9a4abfe3eb830e0717e5b94ae9afe549edde23961774d7a3d62e96c39",
+        "tam": 196658752,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.6/PuebloNavidad-1.4.6.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.6/PuebloNavidad-1.4.6.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.6/PuebloNavidad-1.4.6.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.7/PuebloNavidad-1.4.7.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.7/PuebloNavidad-1.4.7.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.7/PuebloNavidad-1.4.7.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.6/PuebloNavidad-1.4.6-PC.zip",
-        "sha256": "b1dd626ee228f1f8336cf28ddf7641e3ebf96782439b3b3c00e82bee7cb71aef",
-        "tam": 153411619,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.7/PuebloNavidad-1.4.7-PC.zip",
+        "sha256": "4fa644ebd28b8db1a0c429d5e8d4e29f40ccc3ea251ebc4d5854ba6012728f7b",
+        "tam": 153398685,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.6/PuebloNavidad-1.4.6-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.6/PuebloNavidad-1.4.6-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.7/PuebloNavidad-1.4.7-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.7/PuebloNavidad-1.4.7-PC.zip.parte01"
         ]
       },
-      "notas": "Reloj de Papá Noel en la muñeca; bolas que chocan con todo; Escarcho más rápido, con más caras y alguno con luces; casa y Papá Noel de la ventana mejorados; muros con 10 formas y más exigentes; túnel y carámbanos nuevos; manoplas que se cierran; renos delante al despegar; árboles con más luces.",
+      "notas": "Avisos nuevos más vistosos; regalos para abrir a bolazos en la Caza a Escarcho; el hielo deja ver el agua y hay más peces; pizarra con el Escarcho nuevo; sin cuadrado negro y menos peso para las gafas.",
       "juego": {
         "id": "lagohelado",
         "nombre": "Pueblo de Navidad",
@@ -731,17 +731,17 @@
           }
         ]
       },
-      "firma": "c4O42VxfOJpT8uYpi++5jLKQPbW3SuS83UK3qCwAogDb15i4jDbWjQq8BuXCSCO30+pblQtAWIc8kFS0AoKMCA==",
+      "firma": "QEkGcSvIULfVsVoSddTSp/Cl0FKdyZ6c9N6PYCCggYZrRK79zMHCU+W8XveLFgK/oH/3057925MxQwzDNg8nDQ==",
       "mac": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.6/PuebloNavidad-1.4.6-Mac.zip",
-        "sha256": "41bfccbbeb52b26659c7a637e00b288d1d536ed7aadbb95f2368a521224a112c",
-        "tam": 183434216,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.7/PuebloNavidad-1.4.7-Mac.zip",
+        "sha256": "081e65216333c5e3afd61c5ceceec1457bf2a3b3ce24a313f63d861f402b4e50",
+        "tam": 183422667,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.6/PuebloNavidad-1.4.6-Mac.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.6/PuebloNavidad-1.4.6-Mac.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.7/PuebloNavidad-1.4.7-Mac.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.4.7/PuebloNavidad-1.4.7-Mac.zip.parte01"
         ]
       },
-      "firma_mac": "cQY+Kngg4OX8fLNf6OQ55gavPIC6G8aEW8l/axJGzuxMvheLVja9/OvtuntL0qlNyokB3srpR36zwsisYLkEDA=="
+      "firma_mac": "5zH4cXJe2uircvyZ0XRbyX+Y0b8Ku7PfbJypKg+cYtDeTn6HUjDkV0NgFS1mMtzhyZpMFsZmltxk3gWpyAr+Aw=="
     }
   ]
 }
