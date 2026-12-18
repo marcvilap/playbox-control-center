@@ -1,12 +1,12 @@
 {
-  "version": "0.9.96",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.96.exe",
-  "sha256": "463378812dfe2b7d75d4bce40d36d93b4fdc3c0b0b737cb5ae7fa8943e7a93c2",
-  "firma": "7SsbApMlS65PRsuCWTYYrUKFJpqB50aE6UEdk2mSxjCKTWn+RhnCPnSp6qgAH0ELdrEAk4uLh70UEIyyqd5bCQ==",
-  "notas": "Portada definitiva de Pueblo de Navidad en el catálogo de Juegos.",
+  "version": "0.9.97",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.97.exe",
+  "sha256": "85b89eda0e2587cb76b49174926d1568b934fe82d07f6044cbc3a6bf6927a705",
+  "firma": "lz0sYVaeXA4LvfNHXZMqrY6vYumxa6Xc/pXjtczlWP17s04vbOgqTHayf5irTi5BirBRyldcrdrstTWUfVgwBQ==",
+  "notas": "Portada nueva de Pueblo de Navidad con Escarcho en el catálogo de Juegos.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.96-mac",
-    "sha256": "4d129c523569f58d24231c8f3c36b82cbe0268381120fcb1e5b10f9d1502838a",
-    "firma": "WfgJGZdf+oShFs19j0OjqL6fowLVexDxRhLqQPk0UdsQYTA3zbgtT01MfW8xdL9FOvKiCTkbttU+NDMlAHKpAA=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.97-mac",
+    "sha256": "c0abf4ae818933d56a1bdd83e3401c5ca759cc65e3c140db896aa7f91d7ac790",
+    "firma": "qkynrRyazl1Cbgya4/CDjbExJm2bM24QbwjXLL8cDK2oEp0DKViGCMzxQq5KrF5pBKYX6yoT9lEKX4Wkx11qCg=="
   }
 }
