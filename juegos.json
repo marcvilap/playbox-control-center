@@ -142,26 +142,26 @@
     },
     {
       "id": "piratas",
-      "version": "1.0",
-      "code": 8,
+      "version": "1.1",
+      "code": 9,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.0/LaFuriaDelKraken-1.0.apk",
-        "sha256": "b86d9bcb958cbde81b7468d0ade168d48f035fa5c4980bb53a602c3f59626786",
-        "tam": 104625098,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.1/LaFuriaDelKraken-1.1.apk",
+        "sha256": "3938e659402d3eeb683e2d1c0c8d93dc227c49b7d5212c4ffec27275dcd2d750",
+        "tam": 105314094,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.0/LaFuriaDelKraken-1.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.0/LaFuriaDelKraken-1.0.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.1/LaFuriaDelKraken-1.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.1/LaFuriaDelKraken-1.1.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.0/Piratas-1.0-PC.zip",
-        "sha256": "ae4925bfb76909dc0c2d8a364e16b9e524883a99d72db3ddf8a173eb7cf0c1a2",
-        "tam": 61936492,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.1/Piratas-1.1-PC.zip",
+        "sha256": "65782673d6235e314c2dca80f525b1588821aa90e1f08efe66ccad423585fdaa",
+        "tam": 62620700,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.0/Piratas-1.0-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.1/Piratas-1.1-PC.zip.parte00"
         ]
       },
-      "notas": "La Furia del Kraken (antes Batalla Pirata): barcos, mar, kraken, música y sonido nuevos; palomas y ballesta, garfio, racha, catalejo, bomba de achique y cañón giratorio. Teletransporte activado para probar.",
+      "notas": "Tarjetas con dibujos que explican cada arma y cada tarea, una mano que enseña el gesto, el arco se dispara también con una sola mano, arco y ballesta dan a todo lo que vuela, puntería corregida y el kraken se puede enfadar contra el otro barco.",
       "juego": {
         "id": "piratas",
         "nombre": "La Furia del Kraken",
@@ -283,7 +283,7 @@
           }
         ]
       },
-      "firma": "iioNClFLrCiTZh8GuB84rE6cqL8TMaJid9CwGazzgW/quVmBvyH15KoHm4P2bxTWurHMXLjfYPODMlslRQ6EAQ=="
+      "firma": "kKu7+QTU4WBWoHjkvzDWpdV4WnxovJp9/3v3y9+O6r1CeQvAjRdHOO7xYnqhcb97T1VkDm/sMfIPKfev2ZJsAw=="
     },
     {
       "id": "micromacro",
