@@ -142,28 +142,29 @@
     },
     {
       "id": "piratas",
-      "version": "0.7",
-      "code": 7,
+      "version": "1.0",
+      "code": 8,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.7/BatallaPirata-0.7.apk",
-        "sha256": "c9b60abfeb26fd802f51987034c7c88403644610ede61ef4a8a4a4dd7330eb2b",
-        "tam": 86250448,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.0/LaFuriaDelKraken-1.0.apk",
+        "sha256": "b86d9bcb958cbde81b7468d0ade168d48f035fa5c4980bb53a602c3f59626786",
+        "tam": 104625098,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.7/BatallaPirata-0.7.apk.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.0/LaFuriaDelKraken-1.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.0/LaFuriaDelKraken-1.0.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.7/BatallaPirata-0.7-PC.zip",
-        "sha256": "f8128cb386e364cb4554ee477b667fa1bab0fd3c0a28c304faacfeb3197ff38c",
-        "tam": 44025984,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.0/Piratas-1.0-PC.zip",
+        "sha256": "ae4925bfb76909dc0c2d8a364e16b9e524883a99d72db3ddf8a173eb7cf0c1a2",
+        "tam": 61936492,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/0.7/BatallaPirata-0.7-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.0/Piratas-1.0-PC.zip.parte00"
         ]
       },
-      "notas": "Batalla Pirata 0.7: icono y pantalla de carga propios (sin el logo de Godot)",
+      "notas": "La Furia del Kraken (antes Batalla Pirata): barcos, mar, kraken, música y sonido nuevos; palomas y ballesta, garfio, racha, catalejo, bomba de achique y cañón giratorio. Teletransporte activado para probar.",
       "juego": {
         "id": "piratas",
-        "nombre": "Batalla Pirata",
+        "nombre": "La Furia del Kraken",
         "paquete": "es.playbox.piratas",
         "prefijo": "BP",
         "exePC": "Piratas.exe",
@@ -267,7 +268,7 @@
           },
           {
             "clave": "teleport",
-            "nombre": "Moverse con el joystick",
+            "nombre": "Teletransporte (joystick)",
             "valores": [
               "auto",
               "si",
@@ -278,11 +279,11 @@
               "Sí",
               "No"
             ],
-            "defecto": "auto"
+            "defecto": "si"
           }
         ]
       },
-      "firma": "tYxwr2D4IECmAjUyQoB/EuFXrvcGmJiX3rgCl7nVtKORPfuBr2FjGJ3hw/1hcGVaON/ukk64HKT3SzJF0GZmBw=="
+      "firma": "iioNClFLrCiTZh8GuB84rE6cqL8TMaJid9CwGazzgW/quVmBvyH15KoHm4P2bxTWurHMXLjfYPODMlslRQ6EAQ=="
     },
     {
       "id": "micromacro",
