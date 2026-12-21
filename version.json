@@ -1,12 +1,12 @@
 {
-  "version": "0.9.98",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.98.exe",
-  "sha256": "bf4940b23a726de1556319dade7ada6528c392767d2284695f260095e4c6a2f3",
-  "firma": "vPi+QbRCtQBSQ1Uy+8XUHj91BiJRiZpAhgB1z1Tg7XzevyNQ5Ik7tgbbMlzjpARM0Sppg5TInmT9fD8jrtRGDA==",
-  "notas": "Portada de Pueblo de Navidad con los tres juegos en el catálogo.",
+  "version": "0.9.99",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.99.exe",
+  "sha256": "4c7c90dcadc68d0d5ce0aaee0855dac2df4f9aac4e823aa0d9bf613f0709ecbe",
+  "firma": "c4UlIfRvIwKjq5d+UFRs3sB/99+lNoJShqkPUNjVJ4BWPbdRP+RHmDc8s++Hb/Me4af8CatJa2qUeOfXqXPIAw==",
+  "notas": "Portada nueva de La Furia del Kraken (antes Batalla Pirata) en el catálogo.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.98-mac",
-    "sha256": "20f08d6ae8d83cb9a4aa90c56f63455ec4aade894a8c916661f081f4512dfd5e",
-    "firma": "2afOvKODG7yE3KI/0bHrPa7PzmkgFpaFCGN4GUMSDH4xUCqfQzutVVDEzhhQ7/9is/nmW2pndTED4NeKwfADBA=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.99-mac",
+    "sha256": "a39a6dbfd192f4ea4b29e073d3ba5a33ddb4876002d266a35be63ebff8e53f78",
+    "firma": "wBfcN1hjxLezBp4rBnRd6+89ej6U4qYuJ7Bs15h+DjGxAI5Nv5i8hCgS9NVPFlDohZ88ZX06WeIMwwH6d09yCQ=="
   }
 }
