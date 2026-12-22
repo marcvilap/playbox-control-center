@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "10.1",
-      "code": 92,
+      "version": "10.3",
+      "code": 94,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1.apk",
-        "sha256": "a95a3a513273e7c7c30c5c5ee1dcc278ef09e7204a3640169de0bf3d5032c1db",
-        "tam": 362435371,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3.apk",
+        "sha256": "7bf58b8b64b074e327c32296488263849149106b1ee79de43e60892799294314",
+        "tam": 365076138,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1-PC.zip",
-        "sha256": "1147c9bb9c0b3fa6e570f9201fd03c25677a5bc27f3bebaa1209ad2e6a4ed847",
-        "tam": 321158070,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3-PC.zip",
+        "sha256": "1004a564a38d46318d379c28549e1175dafdb6dd75c47d81edd1c47403dc9b0f",
+        "tam": 324385833,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3-PC.zip.parte03"
         ]
       },
-      "notas": "Siempre se ve a los compañeros: su silueta en los fundidos a negro, borde de color en la niebla y a oscuras, y a su altura de verdad. Avisos con fondo que no se pisan. El golpe ya no tapa la vista. Si una gafa se corta y vuelve, ve los mismos zombis que los demás y sigue con sus puntos. Y todo lo de la 10.0: escena final en helicóptero, corto en el cine, montacargas y teatro nuevos y azotea más ligera.",
+      "notas": "Seis escenas para elegir desde PlayBox, y las gafas entran siempre en la elegida. El teatro se puede pasar solo. Fantasmas nuevos y más fáciles de llevar al baúl. Música, disparos y recarga nuevos. Máquinas del vestíbulo jugables, montacargas y aseos nuevos.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -70,15 +70,19 @@
             "nombre": "Empieza en",
             "valores": [
               "1",
+              "5",
               "2",
-              "3",
-              "4"
+              "6",
+              "4",
+              "3"
             ],
             "etiquetas": [
               "1 · Calle",
-              "2 · Cine",
-              "3 · Huida",
-              "4 · Teatro (prueba)"
+              "2 · Vestíbulo",
+              "3 · Cine",
+              "4 · Montacargas",
+              "5 · Fantasmas",
+              "6 · Huida"
             ],
             "defecto": "1"
           },
@@ -138,7 +142,7 @@
           }
         ]
       },
-      "firma": "NuYdz5sf87AkqX6AWOuyO5z8RqVuzuXhqP6D0VhD54IE8OZBmgGS2dPrt3VY+U56t9hrCrGFsS3jZbl4GsV2BA=="
+      "firma": "ZPTIGcoiMJ7wysm1LkgCxCdVQNfEl1zWvG30MLJ3GQb6P0qiFHM3FO8+kjMgjhGnnyRcAnlu74ilygT9CqOrCg=="
     },
     {
       "id": "piratas",
