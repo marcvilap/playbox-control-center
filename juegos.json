@@ -846,26 +846,26 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.5",
-      "code": 5,
+      "version": "0.6",
+      "code": 6,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.5/Peluqueria-0.5.apk",
-        "sha256": "907c823f1763eb8602a8fdca663aa6fd441d720946eadfc1f36137a1699903c2",
-        "tam": 98457964,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.6/Peluqueria-0.6.apk",
+        "sha256": "caf13711a3eb557c785d72e29a239c2d84c8d164530c778118c96d0a5c64c9e3",
+        "tam": 98628637,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.5/Peluqueria-0.5.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.5/Peluqueria-0.5.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.6/Peluqueria-0.6.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.6/Peluqueria-0.6.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.5/Peluqueria-0.5-PC.zip",
-        "sha256": "8767342fdaf2181e90f6badffb54cfd943497c29134ca8288445b0686513412a",
-        "tam": 55649506,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.6/Peluqueria-0.6-PC.zip",
+        "sha256": "d4b23a3d628f344da98d0f3f4efc2af55f558ef0a7ec3f813f9169eab3047ea1",
+        "tam": 55818986,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.5/Peluqueria-0.5-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.6/Peluqueria-0.6-PC.zip.parte00"
         ]
       },
-      "notas": "Manos de verdad, con dedos que cogen cada herramienta a su manera. Olivia TV: una tele moderna con vídeo, marcador en directo y el resultado de cada clienta. Mensajes flotantes nuevos, premios con estrellas y compañeros con brazos.",
+      "notas": "Momento alfombra roja: al acabar bajan las luces, un foco busca a la clienta, saltan los flashes y su foto sale en la tele como portada de revista. Si está encantada, se va por la alfombra roja.",
       "juego": {
         "id": "peluqueria",
         "nombre": "El Salón de Olivia",
@@ -939,7 +939,7 @@
           }
         ]
       },
-      "firma": "ljBzICjJNgOfd9C0PsfWTrR0FWlIvgU9/wzQ0vE4mI2h7M75t7fMKJ1h1ZLPzN07PfSSrg6n3bs1gW3X5gdHAw=="
+      "firma": "sw61WXaz9MPyKwTFcY7Q+GpY/xdvf4/6RMqASSk+IkCO/9FHpasff2gRSNtJ9WEz0kfsVJfJSUBzAMZYpMbNAA=="
     }
   ]
 }
