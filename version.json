@@ -1,12 +1,12 @@
 {
-  "version": "0.9.99",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.99.exe",
-  "sha256": "4c7c90dcadc68d0d5ce0aaee0855dac2df4f9aac4e823aa0d9bf613f0709ecbe",
-  "firma": "c4UlIfRvIwKjq5d+UFRs3sB/99+lNoJShqkPUNjVJ4BWPbdRP+RHmDc8s++Hb/Me4af8CatJa2qUeOfXqXPIAw==",
-  "notas": "Portada nueva de La Furia del Kraken (antes Batalla Pirata) en el catálogo.",
+  "version": "0.9.100",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.100.exe",
+  "sha256": "a429334ebec80633fca8eef2fbae112ffb03b943fdc82898fe2ce85c7b5fbcb4",
+  "firma": "ZbtOznHAlebTVX0wr9/ya5BrloEot8wNtB7hxKSidiUy1Z973tPgRhrIYqltgSBWC+JQF4RLMVJl9B4xUJ/3DA==",
+  "notas": "Los juegos entran en la partida también con la wifi lenta: PlayBox avisa a la gafa. Si una gafa no entra, lo dice. Barra con lo que se está jugando y botón de parar en todas las pantallas. Portada del Salón de Peinados.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.99-mac",
-    "sha256": "a39a6dbfd192f4ea4b29e073d3ba5a33ddb4876002d266a35be63ebff8e53f78",
-    "firma": "wBfcN1hjxLezBp4rBnRd6+89ej6U4qYuJ7Bs15h+DjGxAI5Nv5i8hCgS9NVPFlDohZ88ZX06WeIMwwH6d09yCQ=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.100-mac",
+    "sha256": "a84f417593fcade0533d71a51de555676bef945f494aea2797c6ea68f17d80b6",
+    "firma": "g3lD90uE3H8cpz+Aq/X/gfRR8B6nJTLYyhVeucsE8Us56K1RgarbYOQk0PGYrPlretE+0JkmTQHEe/SYYBTzBQ=="
   }
 }

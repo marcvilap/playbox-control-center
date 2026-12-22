@@ -142,28 +142,28 @@
     },
     {
       "id": "piratas",
-      "version": "2.3",
-      "code": 13,
+      "version": "2.4",
+      "code": 14,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.3/LaFuriaDelKraken-2.3.apk",
-        "sha256": "3450e2148d79a7a4e66501bf93cfdb102936cc8d961d2e948b797f519d082291",
-        "tam": 209053496,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.4/LaFuriaDelKraken-2.4.apk",
+        "sha256": "3a3c59a02951f3f8845a765e4257d1b0ee004d2d5051bc5392b61ca3257732c4",
+        "tam": 212106612,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.3/LaFuriaDelKraken-2.3.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.3/LaFuriaDelKraken-2.3.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.3/LaFuriaDelKraken-2.3.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.4/LaFuriaDelKraken-2.4.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.4/LaFuriaDelKraken-2.4.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.4/LaFuriaDelKraken-2.4.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.3/LaFuriaDelKraken-2.3-PC.zip",
-        "sha256": "09fdb9edd924e8de6426680e53ec9008170773e1cc805f1d1848fd0cc157cc77",
-        "tam": 165563940,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.4/LaFuriaDelKraken-2.4-PC.zip",
+        "sha256": "f521b186cf2618c052b4c70463793225d2402c3da66cc142a4e29d20c30ddac7",
+        "tam": 169061816,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.3/LaFuriaDelKraken-2.3-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.3/LaFuriaDelKraken-2.3-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.4/LaFuriaDelKraken-2.4-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.4/LaFuriaDelKraken-2.4-PC.zip.parte01"
         ]
       },
-      "notas": "Mecha en los cañones, catapulta, foso del tiburón, tridente tras la puerta roja, arco a dos manos, ascensor con vistas, esqueletos y hundimiento nuevo",
+      "notas": "Entra en la partida también con la wifi lenta. Mano con guante, madera nueva, tentáculos que caen de verdad y no tapan al kraken, poleas en el montacargas, tridente y arma especial mejor explicados, catapulta que gira más",
       "juego": {
         "id": "piratas",
         "nombre": "La Furia del Kraken",
@@ -324,7 +324,7 @@
           }
         ]
       },
-      "firma": "KRfCULtwG557LB66Xxe6swfPkO0cv1Z2cIQnarf9h+gnSUj+72DW+8HBmlG5HsVNK3PrXOr9zatZAVPvHBvrAw=="
+      "firma": "21zQ6NwbO5nddEQlRCvsjtZIxbbKznMXEl8uQKA9UP7rVFs1v8NWXBzXfDAbQVU1lYEy/TK6T3gaVcxOoOSWBw=="
     },
     {
       "id": "micromacro",
@@ -650,28 +650,28 @@
     },
     {
       "id": "lagohelado",
-      "version": "1.5.9",
-      "code": 24,
+      "version": "1.5.10",
+      "code": 25,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9.apk",
-        "sha256": "c927f2e734b69ebe543b14ff84fc55b96df180610cfa8090c8e4b3659cfa3632",
-        "tam": 222752342,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.10/PuebloNavidad-1.5.10.apk",
+        "sha256": "f7eccc38d6ddb6c34288e372b25e9b24dfc75c75a617c730f44b93ab72546a20",
+        "tam": 222756830,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.10/PuebloNavidad-1.5.10.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.10/PuebloNavidad-1.5.10.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.10/PuebloNavidad-1.5.10.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-PC.zip",
-        "sha256": "958f4b4d1a2ad3c0b2c8e36b2551f2bc4f342e2671150843af877e35573fd468",
-        "tam": 179506361,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.10/PuebloNavidad-1.5.10-PC.zip",
+        "sha256": "56d22bfc49acf32d8df98102bfabc3a918414bba4d3ba6ed2748e359fdfa2b0e",
+        "tam": 179451238,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.10/PuebloNavidad-1.5.10-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.10/PuebloNavidad-1.5.10-PC.zip.parte01"
         ]
       },
-      "notas": "Muros de Hielo: dos figuras nuevas en equipo (la escalera y la corona), muro doble también en equipo y el tiempo que queda a la vista. Cascabel dorado que brilla. Opciones para hacer cada juego corto, normal o largo",
+      "notas": "Arreglado: ya no se queda en «Buscando la sala». Entra en la partida también con la wifi lenta. Y lo de la 1.5.9: figuras nuevas en equipo en los Muros de Hielo y opciones para hacer cada juego más corto o más largo",
       "juego": {
         "id": "lagohelado",
         "nombre": "Pueblo de Navidad",
@@ -831,40 +831,40 @@
           }
         ]
       },
-      "firma": "+V2HdQ9cRVPNWCisI9/XK5QdoHdNqd/Gobw0lB4gKF00agr5Pyq+9BfuFrG8rCwmi1sHJ4pcAqd4ZlfAO7/zCQ==",
+      "firma": "m0Rk4ZqNZBhpWLOF8B4bZgccIR052GVGdZtYx6F9dORdFx1BlEW4BF7funp/SyMWA/PFQ87G6ncY5o/w51vtBA==",
       "mac": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-Mac.zip",
-        "sha256": "ab2814ce6f10003cdd60c048c498a4973f7b2b5dd1c9407b014b56f74475204a",
-        "tam": 209484723,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.10/PuebloNavidad-1.5.10-Mac.zip",
+        "sha256": "8f61878cf33db1e57783275cdaff99099e472b917a40a4079dbef8beec2092a6",
+        "tam": 209488743,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-Mac.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-Mac.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-Mac.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.10/PuebloNavidad-1.5.10-Mac.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.10/PuebloNavidad-1.5.10-Mac.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.10/PuebloNavidad-1.5.10-Mac.zip.parte02"
         ]
       },
-      "firma_mac": "FKrD7LeykA2ilxy3IeDNO8T4jPSLXziBKIInMqZ+pYVhmPnkFQ96SBbkRoKxh/XAPYqOL+7w5cGZLZtagWjBCQ=="
+      "firma_mac": "bG25HAMCBhMQ9NMIrNEiCjmQLQSWDAlLIzDmwwR4CdL8xlhxH4rxkoTYlnm4K7ES4Ma8ZNBQfzrki949K53fBA=="
     },
     {
       "id": "peluqueria",
-      "version": "0.1",
-      "code": 1,
+      "version": "0.2",
+      "code": 2,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.1/SalonDePeinados-0.1.apk",
-        "sha256": "532460ebf55a6478fe2f607b16d187a658d76c26f14d09d7c95d6181eda69e0f",
-        "tam": 81560301,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.2/SalonDePeinados-0.2.apk",
+        "sha256": "b2301a06ccb0b4257060c0b5a5c983462294758d5be5b53c809b3199a7a65919",
+        "tam": 81564349,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.1/SalonDePeinados-0.1.apk.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.2/SalonDePeinados-0.2.apk.parte00"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.1/SalonDePeinados-0.1-PC.zip",
-        "sha256": "3bd1a1ef69372717f415184182542ed806b8c73042d21ae89feec9d8303a4c90",
-        "tam": 38751967,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.2/SalonDePeinados-0.2-PC.zip",
+        "sha256": "682004be707b2a6f79f00868a5d4f9c5d6619293847d8e4e53557eaaf504c78b",
+        "tam": 38949929,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.1/SalonDePeinados-0.1-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.2/SalonDePeinados-0.2-PC.zip.parte00"
         ]
       },
-      "notas": "Peluquería en equipo, de 1 a 8 jugadores: entra la clienta, le haces lo que pide, se mira en el espejo y vota",
+      "notas": "Las tijeras cortan donde las pones, también en la cabeza. Un aro enseña dónde va la coleta y cada herramienta dice cómo se usa. Entra en la partida también con la wifi lenta",
       "juego": {
         "id": "peluqueria",
         "nombre": "Salón de Peinados",
@@ -938,7 +938,7 @@
           }
         ]
       },
-      "firma": "yrj5EdzU+TZ5bN6Tvkj0UcAKX/sQrH7lumg59z8s1i0U92B3i2NCfzuG0DEkb17t2JNsPpBmOyQrBbn6vnZUDg=="
+      "firma": "CXIWxRPVLbvGlU4PaPPVnC26e8gOQqPOdOuOyOa57eHVnBXgi7BQB0ilCDRWT/v6E+TZEucPceFWwjwGxIx3DQ=="
     }
   ]
 }
