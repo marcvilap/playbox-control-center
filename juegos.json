@@ -846,28 +846,28 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.3",
-      "code": 3,
+      "version": "0.4",
+      "code": 4,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.3/Peluqueria-0.3.apk",
-        "sha256": "587bd6a4664044baa67df0f1643b6cf7474a4543835899f7ac60f326bfa4032a",
-        "tam": 81574368,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.4/Peluqueria-0.4.apk",
+        "sha256": "a7a5539cdaccf7c78322f9e485fff360a514ce6f9287a5336cb3d59d78eaad15",
+        "tam": 88128955,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.3/Peluqueria-0.3.apk.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.4/Peluqueria-0.4.apk.parte00"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.3/Peluqueria-0.3-PC.zip",
-        "sha256": "a19d76f085e76f96912338efcf3d66bd27f0f7c050a1dece7aa60e6f262e7c87",
-        "tam": 38959293,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.4/Peluqueria-0.4-PC.zip",
+        "sha256": "d5b8363bb33dfd6d0943b2cfc83e181d245ca3d65fc08a7a9232aad2aa5238c2",
+        "tam": 45329396,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.3/Peluqueria-0.3-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.4/Peluqueria-0.4-PC.zip.parte00"
         ]
       },
-      "notas": "Más fácil: apunta a la clienta, aprieta el gatillo y va sola a su sitio; del lavacabezas pasa sola al espejo. Las tijeras cortan donde tocan, con una línea de luz que marca por dónde, y los mechones caen al suelo.",
+      "notas": "Ahora es El Salón de Olivia: salón mucho más realista, espejos de verdad donde también te ves tú, clientas nuevas y alegres que hablan, la voz de Olivia que explica qué toca, una radio con cinco canciones y encargos con dibujos.",
       "juego": {
         "id": "peluqueria",
-        "nombre": "Salón de Peinados",
+        "nombre": "El Salón de Olivia",
         "paquete": "es.playbox.peluqueria",
         "prefijo": "SP",
         "exePC": "Peluqueria.exe",
@@ -938,7 +938,7 @@
           }
         ]
       },
-      "firma": "WKfMLrgmhNqMOGFhi0kQFw4eV3JXXzNRgL6AymgR+j1rQUpOP92KXGSlnfQoVc2bMF/HIPhdT7rm+O7eyySTDQ=="
+      "firma": "AYzJf/KIa4chPVokXYUjU0r1fUS0b/y0zPwejhqhEqxoMn29SAohGlKKHkWLA1bt4VK+y/SXgCV2CZfYL+49DQ=="
     }
   ]
 }
