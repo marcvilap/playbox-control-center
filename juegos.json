@@ -142,26 +142,28 @@
     },
     {
       "id": "piratas",
-      "version": "1.1",
-      "code": 9,
+      "version": "2.0",
+      "code": 10,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.1/LaFuriaDelKraken-1.1.apk",
-        "sha256": "3938e659402d3eeb683e2d1c0c8d93dc227c49b7d5212c4ffec27275dcd2d750",
-        "tam": 105314094,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.0/LaFuriaDelKraken-2.0.apk",
+        "sha256": "e6bdefd6dfdba0f714b9bb8b114470fe3afb1d8ecd6cb9414c779d7428062541",
+        "tam": 195761144,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.1/LaFuriaDelKraken-1.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.1/LaFuriaDelKraken-1.1.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.0/LaFuriaDelKraken-2.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.0/LaFuriaDelKraken-2.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.0/LaFuriaDelKraken-2.0.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.1/Piratas-1.1-PC.zip",
-        "sha256": "65782673d6235e314c2dca80f525b1588821aa90e1f08efe66ccad423585fdaa",
-        "tam": 62620700,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.0/LaFuriaDelKraken-2.0-PC.zip",
+        "sha256": "4b082bd43cdf15ac8ab7db5258557b612a2159e1b73335a8dca268997213db72",
+        "tam": 152311125,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/1.1/Piratas-1.1-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.0/LaFuriaDelKraken-2.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.0/LaFuriaDelKraken-2.0-PC.zip.parte01"
         ]
       },
-      "notas": "Tarjetas con dibujos que explican cada arma y cada tarea, una mano que enseña el gesto, el arco se dispara también con una sola mano, arco y ballesta dan a todo lo que vuela, puntería corregida y el kraken se puede enfadar contra el otro barco.",
+      "notas": "Todo nuevo: seis piratas, animales, kraken, cañones y armas esculpidos de cero; el capitán habla y explica el juego. Tres asaltos al mejor (calma, tormenta y kraken; el último vale doble), andanada de tres cañones, palos y camarotes que se rompen, órdenes del capitán, kraken aliado, timón para esquivar, cubo de agua, relevo a mitad de partida y una medalla para cada jugador. Las armas llegan poco a poco. Arreglada la tarjeta de los cañones que salía en gris.",
       "juego": {
         "id": "piratas",
         "nombre": "La Furia del Kraken",
@@ -252,6 +254,45 @@
             "defecto": "si"
           },
           {
+            "clave": "asaltos",
+            "nombre": "Al mejor de tres asaltos",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No, seguida"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "fases",
+            "nombre": "Armas poco a poco",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "Todas desde el principio"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "ordenes",
+            "nombre": "Órdenes del capitán",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
             "clave": "escenario",
             "nombre": "Escenario",
             "valores": [
@@ -283,7 +324,7 @@
           }
         ]
       },
-      "firma": "kKu7+QTU4WBWoHjkvzDWpdV4WnxovJp9/3v3y9+O6r1CeQvAjRdHOO7xYnqhcb97T1VkDm/sMfIPKfev2ZJsAw=="
+      "firma": "nTv4J8hJUzPQy2eeE8VBuSU0tW53OcgjPrGF3OIypyB7v8JYZnIC7wu/Ll8flthHOoK3+yPv8xdzRM0MPRUTDw=="
     },
     {
       "id": "micromacro",
