@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "10.0",
-      "code": 91,
+      "version": "10.1",
+      "code": 92,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0.apk",
-        "sha256": "be7e9c106571043b2837bc4a612769ead97bc55e36db9d1d4aa500cd98135f15",
-        "tam": 362425031,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1.apk",
+        "sha256": "a95a3a513273e7c7c30c5c5ee1dcc278ef09e7204a3640169de0bf3d5032c1db",
+        "tam": 362435371,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0-PC.zip",
-        "sha256": "4cca118a191efcdb9b22bb7bffab3858fe69de358250b415a8eef09f2d8cb988",
-        "tam": 321146923,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1-PC.zip",
+        "sha256": "1147c9bb9c0b3fa6e570f9201fd03c25677a5bc27f3bebaa1209ad2e6a4ed847",
+        "tam": 321158070,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.1/ZonaCero-10.1-PC.zip.parte03"
         ]
       },
-      "notas": "Escena final nueva: el helicóptero sobrevuela la ciudad, los zombis se quedan viendo la película y la Torre Rex escribe los nombres del equipo. Corto propio en la pantalla del cine, montacargas y teatro nuevos, zombis más verdes, avisos de uno en uno, barras en vez de porcentajes. Azotea un 25 % más ligera. Arreglado: en el vestíbulo ya nadie se queda atascado y, si una gafa se reconecta, sus disparos vuelven a contar.",
+      "notas": "Siempre se ve a los compañeros: su silueta en los fundidos a negro, borde de color en la niebla y a oscuras, y a su altura de verdad. Avisos con fondo que no se pisan. El golpe ya no tapa la vista. Si una gafa se corta y vuelve, ve los mismos zombis que los demás y sigue con sus puntos. Y todo lo de la 10.0: escena final en helicóptero, corto en el cine, montacargas y teatro nuevos y azotea más ligera.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -138,7 +138,7 @@
           }
         ]
       },
-      "firma": "tT+l6lEqpBrYsAD00Ae0fBcE6ErMk6vJeJ0c9fQeBprfnbAlnfUutn+4EhHmaEHBwr0EmCY1lU0Cyh6oTuoKCA=="
+      "firma": "NuYdz5sf87AkqX6AWOuyO5z8RqVuzuXhqP6D0VhD54IE8OZBmgGS2dPrt3VY+U56t9hrCrGFsS3jZbl4GsV2BA=="
     },
     {
       "id": "piratas",
