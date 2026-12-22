@@ -851,26 +851,26 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.8",
-      "code": 8,
+      "version": "0.9",
+      "code": 9,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.8/Peluqueria-0.8.apk",
-        "sha256": "8550c7a1d33b8220d0cd339df7905fc3b0a7e3857b72146e6eeb01f9acf3b6b4",
-        "tam": 107673563,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.9/Peluqueria-0.9.apk",
+        "sha256": "57452a5c4a1ccd5e6b70e6fa0a1d80ee379b3936a34ecf8e70fd958a73dc6a2a",
+        "tam": 110240374,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.8/Peluqueria-0.8.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.8/Peluqueria-0.8.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.9/Peluqueria-0.9.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.9/Peluqueria-0.9.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.8/Peluqueria-0.8-PC.zip",
-        "sha256": "e26088f449e63684106bc7e91efa817094d699a296ee4755ce1cb1d71a198b3a",
-        "tam": 64821565,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.9/Peluqueria-0.9-PC.zip",
+        "sha256": "591dd4a0c73befe02d41e9cb9b52b93e2f3ff655f5882c6c2b9dff7ed8aa02ab",
+        "tam": 67217419,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.8/Peluqueria-0.8-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.9/Peluqueria-0.9-PC.zip.parte00"
         ]
       },
-      "notas": "Teletransporte con el joystick cuando juega una sola persona (para probar espacios grandes) y claraboya al cielo sobre el lavacabezas",
+      "notas": "Prueba de caras: elige entre seis estilos (A a F) dentro del juego",
       "juego": {
         "id": "peluqueria",
         "nombre": "Olivia Style",
@@ -941,10 +941,23 @@
               "8 x 8 m"
             ],
             "defecto": "auto"
+          },
+          {
+            "clave": "caras",
+            "nombre": "Prueba de caras",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
           }
         ]
       },
-      "firma": "1MSWoLYAlu12VxeszZd1G5WzCEbA9H9w3WTbs/VoKdX30cbMiGltyPfw0KbwDXc8WFZeibukqruoZWjxbaRwAw=="
+      "firma": "93gEdR7vRsPiTzpsFbLQwBPEgjWlibwmCAUT1/1hotrQ/pAVw7bKpGBTveKB99H/Yq5xcH8G5B4quG61jF3ICA=="
     },
     {
       "id": "doorsclosing",
