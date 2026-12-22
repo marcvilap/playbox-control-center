@@ -650,28 +650,28 @@
     },
     {
       "id": "lagohelado",
-      "version": "1.5.8",
-      "code": 23,
+      "version": "1.5.9",
+      "code": 24,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.8/PuebloNavidad-1.5.8.apk",
-        "sha256": "1696a4560b24200a9c97d2b2589a84c8f35ed7accbbc67227f6c4cb9fcc5befb",
-        "tam": 222650470,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9.apk",
+        "sha256": "c927f2e734b69ebe543b14ff84fc55b96df180610cfa8090c8e4b3659cfa3632",
+        "tam": 222752342,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.8/PuebloNavidad-1.5.8.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.8/PuebloNavidad-1.5.8.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.8/PuebloNavidad-1.5.8.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.8/PuebloNavidad-1.5.8-PC.zip",
-        "sha256": "12c6ad541690288a874389203419d9093b23f5971c28be6b1ba11a291c54cc78",
-        "tam": 179408109,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-PC.zip",
+        "sha256": "958f4b4d1a2ad3c0b2c8e36b2551f2bc4f342e2671150843af877e35573fd468",
+        "tam": 179506361,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.8/PuebloNavidad-1.5.8-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.8/PuebloNavidad-1.5.8-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-PC.zip.parte01"
         ]
       },
-      "notas": "Lago Helado: las bolas ya no dan a los niños, solo rompen el hielo. Muros de Hielo: siluetas nuevas de niño, muro naranja que vale doble y se nota mucho más si aciertas o fallas",
+      "notas": "Muros de Hielo: dos figuras nuevas en equipo (la escalera y la corona), muro doble también en equipo y el tiempo que queda a la vista. Cascabel dorado que brilla. Opciones para hacer cada juego corto, normal o largo",
       "juego": {
         "id": "lagohelado",
         "nombre": "Pueblo de Navidad",
@@ -723,6 +723,51 @@
               "30 minutos"
             ],
             "defecto": "15"
+          },
+          {
+            "clave": "t_lago",
+            "nombre": "Lago Helado",
+            "valores": [
+              "corto",
+              "normal",
+              "largo"
+            ],
+            "etiquetas": [
+              "Corto",
+              "Normal",
+              "Largo"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "t_tirachinas",
+            "nombre": "Tirachinas",
+            "valores": [
+              "corto",
+              "normal",
+              "largo"
+            ],
+            "etiquetas": [
+              "Corto",
+              "Normal",
+              "Largo"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "t_muros",
+            "nombre": "Muros de Hielo",
+            "valores": [
+              "corto",
+              "normal",
+              "largo"
+            ],
+            "etiquetas": [
+              "Corto",
+              "Normal",
+              "Largo"
+            ],
+            "defecto": "normal"
           },
           {
             "clave": "dificultad",
@@ -786,18 +831,18 @@
           }
         ]
       },
-      "firma": "97k50179WKSz0AxnfamnP1XFJCSvsD+XU2eWgwR71FQ6VfuO5xPzHsGHMwtwqygYCzCQNAl8GkuMgvIAoDu8Dw==",
+      "firma": "+V2HdQ9cRVPNWCisI9/XK5QdoHdNqd/Gobw0lB4gKF00agr5Pyq+9BfuFrG8rCwmi1sHJ4pcAqd4ZlfAO7/zCQ==",
       "mac": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.8/PuebloNavidad-1.5.8-Mac.zip",
-        "sha256": "6184a9d606e58cc092e288e790d5c6fe3dd948470077ae62923642f13419232b",
-        "tam": 209382587,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-Mac.zip",
+        "sha256": "ab2814ce6f10003cdd60c048c498a4973f7b2b5dd1c9407b014b56f74475204a",
+        "tam": 209484723,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.8/PuebloNavidad-1.5.8-Mac.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.8/PuebloNavidad-1.5.8-Mac.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.8/PuebloNavidad-1.5.8-Mac.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-Mac.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-Mac.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/lagohelado/1.5.9/PuebloNavidad-1.5.9-Mac.zip.parte02"
         ]
       },
-      "firma_mac": "S7KsCHoNjC/dYjrcxr5seXNikC0F/nsK4i7BI8w18x9Kb4FUjzKWs23DFWS6FLkxU7C0D9sclWPz0UgDpqgcBw=="
+      "firma_mac": "FKrD7LeykA2ilxy3IeDNO8T4jPSLXziBKIInMqZ+pYVhmPnkFQ96SBbkRoKxh/XAPYqOL+7w5cGZLZtagWjBCQ=="
     },
     {
       "id": "peluqueria",
