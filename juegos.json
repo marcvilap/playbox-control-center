@@ -851,29 +851,29 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.6",
-      "code": 6,
+      "version": "0.7",
+      "code": 7,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.6/Peluqueria-0.6.apk",
-        "sha256": "caf13711a3eb557c785d72e29a239c2d84c8d164530c778118c96d0a5c64c9e3",
-        "tam": 98628637,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.7/Peluqueria-0.7.apk",
+        "sha256": "39b6b0534e512d12f8dbd41eac29ab8d984ec4c531a72b6da80ebaf9f43f6d57",
+        "tam": 107671352,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.6/Peluqueria-0.6.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.6/Peluqueria-0.6.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.7/Peluqueria-0.7.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.7/Peluqueria-0.7.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.6/Peluqueria-0.6-PC.zip",
-        "sha256": "d4b23a3d628f344da98d0f3f4efc2af55f558ef0a7ec3f813f9169eab3047ea1",
-        "tam": 55818986,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.7/Peluqueria-0.7-PC.zip",
+        "sha256": "f293928af95d90f50a17938628f3d16351030dcb623bce92d4522b9562b2f052",
+        "tam": 64819406,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.6/Peluqueria-0.6-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.7/Peluqueria-0.7-PC.zip.parte00"
         ]
       },
-      "notas": "Momento alfombra roja: al acabar bajan las luces, un foco busca a la clienta, saltan los flashes y su foto sale en la tele como portada de revista. Si está encantada, se va por la alfombra roja.",
+      "notas": "Olivia Style: nombre y logo nuevos, puerta que se abre a la ciudad, sillones que giran, maquina de discos, rincon de cafe, ocho personajes para elegir, plantas, lamparas, productos y tele nuevos, y salto con el joystick para probar 8 x 8",
       "juego": {
         "id": "peluqueria",
-        "nombre": "El Salón de Olivia",
+        "nombre": "Olivia Style",
         "paquete": "es.playbox.peluqueria",
         "prefijo": "SP",
         "exePC": "Peluqueria.exe",
@@ -944,7 +944,7 @@
           }
         ]
       },
-      "firma": "sw61WXaz9MPyKwTFcY7Q+GpY/xdvf4/6RMqASSk+IkCO/9FHpasff2gRSNtJ9WEz0kfsVJfJSUBzAMZYpMbNAA=="
+      "firma": "MxuxWjqCEjo+K+5xcIKa43Tm4wmJHlUFeHTSA9aHGAI51uI7kIv5YMAeXJ0H4+Nn41Hoo/ldweWnu+xHEQoIBA=="
     },
     {
       "id": "doorsclosing",
