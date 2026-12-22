@@ -142,28 +142,28 @@
     },
     {
       "id": "piratas",
-      "version": "2.1",
-      "code": 11,
+      "version": "2.2",
+      "code": 12,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.1/LaFuriaDelKraken-2.1.apk",
-        "sha256": "0ebb80e6ad2af3456c1dc9d762633a876da0fc416cfc5491b81b2bf433ecccf1",
-        "tam": 195764933,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.2/LaFuriaDelKraken-2.2.apk",
+        "sha256": "8acd1246ca60b10aa805bb266315d0135ad60a074307c1d7b7e1a53329ba44bf",
+        "tam": 195765661,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.1/LaFuriaDelKraken-2.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.1/LaFuriaDelKraken-2.1.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.1/LaFuriaDelKraken-2.1.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.2/LaFuriaDelKraken-2.2.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.2/LaFuriaDelKraken-2.2.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.2/LaFuriaDelKraken-2.2.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.1/LaFuriaDelKraken-2.1-PC.zip",
-        "sha256": "e572b0ac79f9c26c6fb3c8d4aabc01ea62d289e0a47385b9c720315d06c88627",
-        "tam": 152314143,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.2/LaFuriaDelKraken-2.2-PC.zip",
+        "sha256": "c89a7886935c76cc28135be7b14a8058aaf7aaca55fb98d8b639dc91864ee45e",
+        "tam": 152314759,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.1/LaFuriaDelKraken-2.1-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.1/LaFuriaDelKraken-2.1-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.2/LaFuriaDelKraken-2.2-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.2/LaFuriaDelKraken-2.2-PC.zip.parte01"
         ]
       },
-      "notas": "La bomba de niebla ya no tapa la propia cubierta: siempre se ve a los compañeros. Consejos en el marcador, un solo capitán a bordo y menos astillas a la cara. El juego mide cómo va en cada gafa, lo apunta en PlayBox y quita adornos solo si no llega. Y todo lo de la 2.0: personajes y armas nuevos, tres asaltos, andanada, timón, cubo, órdenes del capitán y medallas.",
+      "notas": "Si una gafa se corta y vuelve a mitad de partida, sigue en su barco y con sus puntos (antes no podía hacer nada más). Quien llega tarde entra donde falta gente. La niebla ya no tapa la propia cubierta y hay consejos en el marcador. Y todo lo de la 2.0: personajes y armas nuevos, tres asaltos, andanada, timón, cubo, órdenes del capitán, kraken aliado y medallas.",
       "juego": {
         "id": "piratas",
         "nombre": "La Furia del Kraken",
@@ -324,7 +324,7 @@
           }
         ]
       },
-      "firma": "atdujWM0mBQJhfXYeqjTlHgMOOFeZIYhpC9HT6v16z85s1QA1SkSFpa1Uu+n3d+DeHkKJky3nfbA0ShXKusgDw=="
+      "firma": "iWIufK67Y/kasJ9Gdoj2C3ftee7B71V7VeXEFfrn+nKmxoJ54As0OFPHNlpgULrRRtoTJxJjlTFPFG3/S3OrAQ=="
     },
     {
       "id": "micromacro",
