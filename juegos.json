@@ -851,26 +851,26 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.7",
-      "code": 7,
+      "version": "0.8",
+      "code": 8,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.7/Peluqueria-0.7.apk",
-        "sha256": "39b6b0534e512d12f8dbd41eac29ab8d984ec4c531a72b6da80ebaf9f43f6d57",
-        "tam": 107671352,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.8/Peluqueria-0.8.apk",
+        "sha256": "8550c7a1d33b8220d0cd339df7905fc3b0a7e3857b72146e6eeb01f9acf3b6b4",
+        "tam": 107673563,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.7/Peluqueria-0.7.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.7/Peluqueria-0.7.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.8/Peluqueria-0.8.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.8/Peluqueria-0.8.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.7/Peluqueria-0.7-PC.zip",
-        "sha256": "f293928af95d90f50a17938628f3d16351030dcb623bce92d4522b9562b2f052",
-        "tam": 64819406,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.8/Peluqueria-0.8-PC.zip",
+        "sha256": "e26088f449e63684106bc7e91efa817094d699a296ee4755ce1cb1d71a198b3a",
+        "tam": 64821565,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.7/Peluqueria-0.7-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.8/Peluqueria-0.8-PC.zip.parte00"
         ]
       },
-      "notas": "Olivia Style: nombre y logo nuevos, puerta que se abre a la ciudad, sillones que giran, maquina de discos, rincon de cafe, ocho personajes para elegir, plantas, lamparas, productos y tele nuevos, y salto con el joystick para probar 8 x 8",
+      "notas": "Teletransporte con el joystick cuando juega una sola persona (para probar espacios grandes) y claraboya al cielo sobre el lavacabezas",
       "juego": {
         "id": "peluqueria",
         "nombre": "Olivia Style",
@@ -944,7 +944,7 @@
           }
         ]
       },
-      "firma": "MxuxWjqCEjo+K+5xcIKa43Tm4wmJHlUFeHTSA9aHGAI51uI7kIv5YMAeXJ0H4+Nn41Hoo/ldweWnu+xHEQoIBA=="
+      "firma": "1MSWoLYAlu12VxeszZd1G5WzCEbA9H9w3WTbs/VoKdX30cbMiGltyPfw0KbwDXc8WFZeibukqruoZWjxbaRwAw=="
     },
     {
       "id": "doorsclosing",
