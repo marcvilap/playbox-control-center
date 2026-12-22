@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "9.9",
-      "code": 90,
+      "version": "10.0",
+      "code": 91,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9.apk",
-        "sha256": "c9a3bd6855c848ec2cd0d8989ce1111c64b20a02eafc93827fbbe78a63400ef6",
-        "tam": 350823465,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0.apk",
+        "sha256": "be7e9c106571043b2837bc4a612769ead97bc55e36db9d1d4aa500cd98135f15",
+        "tam": 362425031,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9-PC.zip",
-        "sha256": "74eb2ed07c7a2bce45021bfb409b3088b18ea692c4bb2868c7fab8159c647b9d",
-        "tam": 309609149,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0-PC.zip",
+        "sha256": "4cca118a191efcdb9b22bb7bffab3858fe69de358250b415a8eef09f2d8cb988",
+        "tam": 321146923,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/9.9/ZonaCero-9.9-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.0/ZonaCero-10.0-PC.zip.parte03"
         ]
       },
-      "notas": "Ciudad más variada (colores, torres escalonadas y de cristal, más tráfico y autobuses). Arnés nuevo: cógelo, se abre, póntelo en el pecho (clic y holograma). Subida con tirón. Cabina detallada con piloto y copilota. Película de verdad en la pantalla del final. Al acabar: «Gracias por jugar» y el juego se cierra.",
+      "notas": "Escena final nueva: el helicóptero sobrevuela la ciudad, los zombis se quedan viendo la película y la Torre Rex escribe los nombres del equipo. Corto propio en la pantalla del cine, montacargas y teatro nuevos, zombis más verdes, avisos de uno en uno, barras en vez de porcentajes. Azotea un 25 % más ligera. Arreglado: en el vestíbulo ya nadie se queda atascado y, si una gafa se reconecta, sus disparos vuelven a contar.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -138,7 +138,7 @@
           }
         ]
       },
-      "firma": "2IMLdDIVJ2dCOHXvpnCYV+7KsSGDiLjK8jVXHvwWlArmltFRgK9z7+RcVyR1I6c90qOmW3VrQgo0Zwl80GKtAQ=="
+      "firma": "tT+l6lEqpBrYsAD00Ae0fBcE6ErMk6vJeJ0c9fQeBprfnbAlnfUutn+4EhHmaEHBwr0EmCY1lU0Cyh6oTuoKCA=="
     },
     {
       "id": "piratas",
