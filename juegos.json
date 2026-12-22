@@ -846,25 +846,25 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.2",
-      "code": 2,
+      "version": "0.3",
+      "code": 3,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.2/SalonDePeinados-0.2.apk",
-        "sha256": "b2301a06ccb0b4257060c0b5a5c983462294758d5be5b53c809b3199a7a65919",
-        "tam": 81564349,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.3/Peluqueria-0.3.apk",
+        "sha256": "587bd6a4664044baa67df0f1643b6cf7474a4543835899f7ac60f326bfa4032a",
+        "tam": 81574368,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.2/SalonDePeinados-0.2.apk.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.3/Peluqueria-0.3.apk.parte00"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.2/SalonDePeinados-0.2-PC.zip",
-        "sha256": "682004be707b2a6f79f00868a5d4f9c5d6619293847d8e4e53557eaaf504c78b",
-        "tam": 38949929,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.3/Peluqueria-0.3-PC.zip",
+        "sha256": "a19d76f085e76f96912338efcf3d66bd27f0f7c050a1dece7aa60e6f262e7c87",
+        "tam": 38959293,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.2/SalonDePeinados-0.2-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.3/Peluqueria-0.3-PC.zip.parte00"
         ]
       },
-      "notas": "Las tijeras cortan donde las pones, también en la cabeza. Un aro enseña dónde va la coleta y cada herramienta dice cómo se usa. Entra en la partida también con la wifi lenta",
+      "notas": "Más fácil: apunta a la clienta, aprieta el gatillo y va sola a su sitio; del lavacabezas pasa sola al espejo. Las tijeras cortan donde tocan, con una línea de luz que marca por dónde, y los mechones caen al suelo.",
       "juego": {
         "id": "peluqueria",
         "nombre": "Salón de Peinados",
@@ -938,7 +938,7 @@
           }
         ]
       },
-      "firma": "CXIWxRPVLbvGlU4PaPPVnC26e8gOQqPOdOuOyOa57eHVnBXgi7BQB0ilCDRWT/v6E+TZEucPceFWwjwGxIx3DQ=="
+      "firma": "WKfMLrgmhNqMOGFhi0kQFw4eV3JXXzNRgL6AymgR+j1rQUpOP92KXGSlnfQoVc2bMF/HIPhdT7rm+O7eyySTDQ=="
     }
   ]
 }
