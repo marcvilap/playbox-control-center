@@ -944,6 +944,116 @@
         ]
       },
       "firma": "sw61WXaz9MPyKwTFcY7Q+GpY/xdvf4/6RMqASSk+IkCO/9FHpasff2gRSNtJ9WEz0kfsVJfJSUBzAMZYpMbNAA=="
+    },
+    {
+      "id": "doorsclosing",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.1/DoorsClosing-0.1.apk",
+        "sha256": "7101e7a957344e03e436eed231e21ee0b240ebd34d34ef806c08023fbedb20a4",
+        "tam": 215536637,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.1/DoorsClosing-0.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.1/DoorsClosing-0.1.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.1/DoorsClosing-0.1.apk.parte02"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.1/DoorsClosing-0.1-PC.zip",
+        "sha256": "d859d979a0ac9e8a072fe101157de6d251b532d3abda281f8e96f99155299bfd",
+        "tam": 171161426,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.1/DoorsClosing-0.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.1/DoorsClosing-0.1-PC.zip.parte01"
+        ]
+      },
+      "notas": "Juego nuevo: robos planta a planta en un hotel de lujo, de 1 a 8 jugadores. Coge lo que puedas y vuelve al ascensor antes de que se cierre.",
+      "juego": {
+        "id": "doorsclosing",
+        "nombre": "Doors Closing",
+        "paquete": "es.playbox.doorsclosing",
+        "prefijo": "DC",
+        "exePC": "DoorsClosing.exe",
+        "opciones": [
+          {
+            "clave": "modo",
+            "nombre": "Modo de juego",
+            "valores": [
+              "todos",
+              "equipos"
+            ],
+            "etiquetas": [
+              "Todos contra todos",
+              "Por equipos"
+            ],
+            "defecto": "todos"
+          },
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "10",
+              "15",
+              "18"
+            ],
+            "etiquetas": [
+              "10 min",
+              "15 min",
+              "18 min"
+            ],
+            "defecto": "18"
+          },
+          {
+            "clave": "dificultad",
+            "nombre": "Dificultad",
+            "valores": [
+              "facil",
+              "normal",
+              "dificil"
+            ],
+            "etiquetas": [
+              "Fácil",
+              "Normal",
+              "Difícil"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "ninos",
+            "nombre": "Modo Niños",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio de juego",
+            "valores": [
+              "auto",
+              "3x3",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "3 x 3 m",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          }
+        ]
+      },
+      "firma": "tjbp2bvQnh/XsO3PNR02t18NDM2+MyF3d+qP1c0TXIZR+qAHqycS3uJkZDaWmVVguRN7NzSPlBfLisEXE5QfBQ=="
     }
   ]
 }
