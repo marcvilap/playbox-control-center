@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "10.3",
-      "code": 94,
+      "version": "10.4",
+      "code": 95,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3.apk",
-        "sha256": "7bf58b8b64b074e327c32296488263849149106b1ee79de43e60892799294314",
-        "tam": 365076138,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4.apk",
+        "sha256": "93ba8847fd3fb4f2ecce3ac5a09126430637300ea508c6c06391ae5dbcc5e5af",
+        "tam": 366209384,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3-PC.zip",
-        "sha256": "1004a564a38d46318d379c28549e1175dafdb6dd75c47d81edd1c47403dc9b0f",
-        "tam": 324385833,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4-PC.zip",
+        "sha256": "03b97433a2178eef2679c2d9c83ebbb2ab580f1b2ac939ba47fec3cc34f133b0",
+        "tam": 325520045,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.3/ZonaCero-10.3-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4-PC.zip.parte03"
         ]
       },
-      "notas": "Seis escenas para elegir desde PlayBox, y las gafas entran siempre en la elegida. El teatro se puede pasar solo. Fantasmas nuevos y más fáciles de llevar al baúl. Música, disparos y recarga nuevos. Máquinas del vestíbulo jugables, montacargas y aseos nuevos.",
+      "notas": "Helicóptero por dentro y arnés nuevos, ciudad con más detalle, nubes y palomas reales, fantasma grande más difícil, peluches y recreativa que funcionan, mano y extintor nuevos.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -142,7 +142,7 @@
           }
         ]
       },
-      "firma": "ZPTIGcoiMJ7wysm1LkgCxCdVQNfEl1zWvG30MLJ3GQb6P0qiFHM3FO8+kjMgjhGnnyRcAnlu74ilygT9CqOrCg=="
+      "firma": "c2XZXxn96P7FOd0ZG7jh+N8vvAn5KltjU1+lPs6hZj9Ax5XNfBCT2Mm/Ns1OTtY1hjmJth1D1uS94TIRdwKFCQ=="
     },
     {
       "id": "piratas",
