@@ -146,28 +146,28 @@
     },
     {
       "id": "piratas",
-      "version": "2.8",
-      "code": 18,
+      "version": "2.9",
+      "code": 19,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.8/LaFuriaDelKraken-2.8.apk",
-        "sha256": "d1b9865f1d364a1d04272e2e9caea671a9dc9d930d5a6fd3ea37175fe764b4fa",
-        "tam": 219628879,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.9/LaFuriaDelKraken-2.9.apk",
+        "sha256": "a74bd8a990322bd371b86333e5a0f1a41180406c4882fc6de0fbd3b4afb623a5",
+        "tam": 221206575,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.8/LaFuriaDelKraken-2.8.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.8/LaFuriaDelKraken-2.8.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.8/LaFuriaDelKraken-2.8.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.9/LaFuriaDelKraken-2.9.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.9/LaFuriaDelKraken-2.9.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.9/LaFuriaDelKraken-2.9.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.8/kraken-2.8-PC.zip",
-        "sha256": "96a4aad750fe5db03e1b89b7127377fa8305ab73bd022ecd73d1e188ab848f6f",
-        "tam": 176191445,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.9/kraken-2.9-PC.zip",
+        "sha256": "315b5cde2bea477feb6e390a34b8e7dc81a4caf909b59330b91741829b37c68c",
+        "tam": 177767774,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.8/kraken-2.8-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.8/kraken-2.8-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.9/kraken-2.9-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.9/kraken-2.9-PC.zip.parte01"
         ]
       },
-      "notas": "Si te sales del barco, la pantalla se queda en negro y te lleva a un punto verde. Opción nueva «Equipos: al azar», con sorteo y un sitio para cada uno. Arreglado: jugando varios con gafas, todos salían en el equipo rojo.",
+      "notas": "El kraken de tu equipo brilla por dentro y dura 35 segundos. La bodega sigue y sigue detrás de la reja. Fiesta para el equipo que gana, con música y cohetes. Balas redondas otra vez y la catapulta ya no se traga la bala al pasar.",
       "juego": {
         "id": "piratas",
         "nombre": "La Furia del Kraken",
@@ -341,7 +341,7 @@
           }
         ]
       },
-      "firma": "q8DqCCm9JvNIfyWwNnaRqz/VTMwUTyIXH6o+zvd6rlagd0KSLUeVssczGBQNSxTOLMAicnSDwmur3NhreDZ7CQ=="
+      "firma": "udMYqeiumASlvZbOu6rX/4bgL66VYZy/fTQYXcl9MmCw4Fk2u/cF3s4YVzbf7Yo1PYQHKdlghvQM7OED1XiQCQ=="
     },
     {
       "id": "micromacro",
