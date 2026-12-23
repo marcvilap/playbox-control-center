@@ -864,26 +864,26 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.11",
-      "code": 11,
+      "version": "0.12",
+      "code": 12,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.11/Peluqueria-0.11.apk",
-        "sha256": "5732d4a7cbc25bd1b35beb25b5f0f72dc6dd5a8a86612ae0906730a5f35be1d9",
-        "tam": 115631067,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.12/Peluqueria-0.12.apk",
+        "sha256": "75f8bcfa3b5e0bf3c217ff0e8546ba71ce051de61f3a6480e26e919360c6e9e4",
+        "tam": 117173894,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.11/Peluqueria-0.11.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.11/Peluqueria-0.11.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.12/Peluqueria-0.12.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.12/Peluqueria-0.12.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.11/Peluqueria-0.11-PC.zip",
-        "sha256": "1985c919cdb5fdd862e17a6b476e97d0c0d0d8ae7c3a733ec909f77fe332de39",
-        "tam": 72782176,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.12/Peluqueria-0.12-PC.zip",
+        "sha256": "8121ffd5ecff1e65d757b5f575720756ea19a916538ee35fca1e2465a97b3126",
+        "tam": 74171463,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.11/Peluqueria-0.11-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.12/Peluqueria-0.12-PC.zip.parte00"
         ]
       },
-      "notas": "Prueba de cuerpos y pelo: seis de cada, se cambian dentro del juego. Cuerpos humanos de una pieza y pelo con hebras.",
+      "notas": "Final con reseñas y fotos, pulsador de verdad, café por pasos, pastelitos, maquillaje y perfume, chicos a los que rapar, familias que esperan, pecera, pizarra y revistas.",
       "juego": {
         "id": "peluqueria",
         "nombre": "Olivia Style",
@@ -970,7 +970,7 @@
           }
         ]
       },
-      "firma": "xy1kGRP59XFrpkCb3ZmOtY3Od+VIy6qnHr47Inl4ct46HEK8wGYeTLJIqkKZwu93BkmEtATYnTlcsd23D0/nCw=="
+      "firma": "wTM7ZqvrS7xwjIvQuhVLJLWSCCGiJN+VUC68IDlXyp4m7a1ipde2oEyriyRdtpThGIzRjgryyp+EyA++aoV1BQ=="
     },
     {
       "id": "doorsclosing",
