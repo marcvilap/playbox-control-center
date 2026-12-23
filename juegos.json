@@ -851,26 +851,26 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.9",
-      "code": 9,
+      "version": "0.10",
+      "code": 10,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.9/Peluqueria-0.9.apk",
-        "sha256": "57452a5c4a1ccd5e6b70e6fa0a1d80ee379b3936a34ecf8e70fd958a73dc6a2a",
-        "tam": 110240374,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.10/Peluqueria-0.10.apk",
+        "sha256": "e888d38b498d0cd8b8991ae4c0f64dd2aa7e1d2c08313f14b22a245c1d667ea1",
+        "tam": 111652120,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.9/Peluqueria-0.9.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.9/Peluqueria-0.9.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.10/Peluqueria-0.10.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.10/Peluqueria-0.10.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.9/Peluqueria-0.9-PC.zip",
-        "sha256": "591dd4a0c73befe02d41e9cb9b52b93e2f3ff655f5882c6c2b9dff7ed8aa02ab",
-        "tam": 67217419,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.10/Peluqueria-0.10-PC.zip",
+        "sha256": "719af4564d3034db1602387263df14904f9eebfd19479ebfcea4ab332e57d727",
+        "tam": 68811234,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.9/Peluqueria-0.9-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.10/Peluqueria-0.10-PC.zip.parte00"
         ]
       },
-      "notas": "Prueba de caras: elige entre seis estilos (A a F) dentro del juego",
+      "notas": "Caras semirrealistas: 16 rostros humanos con gestos y ojos que te miran, y pelo mas fino",
       "juego": {
         "id": "peluqueria",
         "nombre": "Olivia Style",
@@ -941,23 +941,10 @@
               "8 x 8 m"
             ],
             "defecto": "auto"
-          },
-          {
-            "clave": "caras",
-            "nombre": "Prueba de caras",
-            "valores": [
-              "si",
-              "no"
-            ],
-            "etiquetas": [
-              "Sí",
-              "No"
-            ],
-            "defecto": "si"
           }
         ]
       },
-      "firma": "93gEdR7vRsPiTzpsFbLQwBPEgjWlibwmCAUT1/1hotrQ/pAVw7bKpGBTveKB99H/Yq5xcH8G5B4quG61jF3ICA=="
+      "firma": "E4hHouebQsNgON3GppbdkluhEK9LQUP6zN5UryHQ0cUVp+YA6OIES3xjjNAOmN46sDIOn8EpbmeenNOd+zzLCA=="
     },
     {
       "id": "doorsclosing",
