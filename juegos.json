@@ -864,26 +864,26 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.12",
-      "code": 12,
+      "version": "0.13",
+      "code": 13,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.12/Peluqueria-0.12.apk",
-        "sha256": "75f8bcfa3b5e0bf3c217ff0e8546ba71ce051de61f3a6480e26e919360c6e9e4",
-        "tam": 117173894,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.13/Peluqueria-0.13.apk",
+        "sha256": "1cdb9c8778e5709e028fd99164178b60bb14de959b87f859fdbc9b2537917f82",
+        "tam": 117957605,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.12/Peluqueria-0.12.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.12/Peluqueria-0.12.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.13/Peluqueria-0.13.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.13/Peluqueria-0.13.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.12/Peluqueria-0.12-PC.zip",
-        "sha256": "8121ffd5ecff1e65d757b5f575720756ea19a916538ee35fca1e2465a97b3126",
-        "tam": 74171463,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.13/Peluqueria-0.13-PC.zip",
+        "sha256": "a581e6acfec2102fd29072286f74a7df01e16cf3ddaafcc55d33a6cfc3a73016",
+        "tam": 74934033,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.12/Peluqueria-0.12-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.13/Peluqueria-0.13-PC.zip.parte00"
         ]
       },
-      "notas": "Final con reseñas y fotos, pulsador de verdad, café por pasos, pastelitos, maquillaje y perfume, chicos a los que rapar, familias que esperan, pecera, pizarra y revistas.",
+      "notas": "Cuerpos con proporciones naturales, pelo fino y nítido (con A se cambia al de antes), cada herramienta se coge como en la vida real, el café se bebe de verdad, revista nueva, carteles siempre delante, y espejo y corte corregidos",
       "juego": {
         "id": "peluqueria",
         "nombre": "Olivia Style",
@@ -956,21 +956,21 @@
             "defecto": "auto"
           },
           {
-            "clave": "prueba",
-            "nombre": "Prueba de cuerpos y pelo",
+            "clave": "pelo",
+            "nombre": "Pelo",
             "valores": [
-              "si",
-              "no"
+              "sedoso",
+              "antes"
             ],
             "etiquetas": [
-              "Sí",
-              "No"
+              "Fino y sedoso",
+              "El de antes"
             ],
-            "defecto": "si"
+            "defecto": "sedoso"
           }
         ]
       },
-      "firma": "wTM7ZqvrS7xwjIvQuhVLJLWSCCGiJN+VUC68IDlXyp4m7a1ipde2oEyriyRdtpThGIzRjgryyp+EyA++aoV1BQ=="
+      "firma": "C2iyMzy3tl4f38pLQCtDz6JegXVgXJfUOzUsN4HP8SCp8IDXj4xWgPCK9BiEoCa9+vdMF/ldX7C3tETzSKMWAw=="
     },
     {
       "id": "doorsclosing",
