@@ -864,26 +864,26 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.10",
-      "code": 10,
+      "version": "0.11",
+      "code": 11,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.10/Peluqueria-0.10.apk",
-        "sha256": "e888d38b498d0cd8b8991ae4c0f64dd2aa7e1d2c08313f14b22a245c1d667ea1",
-        "tam": 111652120,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.11/Peluqueria-0.11.apk",
+        "sha256": "5732d4a7cbc25bd1b35beb25b5f0f72dc6dd5a8a86612ae0906730a5f35be1d9",
+        "tam": 115631067,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.10/Peluqueria-0.10.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.10/Peluqueria-0.10.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.11/Peluqueria-0.11.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.11/Peluqueria-0.11.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.10/Peluqueria-0.10-PC.zip",
-        "sha256": "719af4564d3034db1602387263df14904f9eebfd19479ebfcea4ab332e57d727",
-        "tam": 68811234,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.11/Peluqueria-0.11-PC.zip",
+        "sha256": "1985c919cdb5fdd862e17a6b476e97d0c0d0d8ae7c3a733ec909f77fe332de39",
+        "tam": 72782176,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.10/Peluqueria-0.10-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.11/Peluqueria-0.11-PC.zip.parte00"
         ]
       },
-      "notas": "Caras semirrealistas: 16 rostros humanos con gestos y ojos que te miran, y pelo mas fino",
+      "notas": "Prueba de cuerpos y pelo: seis de cada, se cambian dentro del juego. Cuerpos humanos de una pieza y pelo con hebras.",
       "juego": {
         "id": "peluqueria",
         "nombre": "Olivia Style",
@@ -954,10 +954,23 @@
               "8 x 8 m"
             ],
             "defecto": "auto"
+          },
+          {
+            "clave": "prueba",
+            "nombre": "Prueba de cuerpos y pelo",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
           }
         ]
       },
-      "firma": "E4hHouebQsNgON3GppbdkluhEK9LQUP6zN5UryHQ0cUVp+YA6OIES3xjjNAOmN46sDIOn8EpbmeenNOd+zzLCA=="
+      "firma": "xy1kGRP59XFrpkCb3ZmOtY3Od+VIy6qnHr47Inl4ct46HEK8wGYeTLJIqkKZwu93BkmEtATYnTlcsd23D0/nCw=="
     },
     {
       "id": "doorsclosing",
