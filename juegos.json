@@ -1081,6 +1081,70 @@
         ]
       },
       "firma": "smPcbmQluVtGj4Hcv8ajN7D0hScgNyqYtF9NdxDbo7De/Xw9e0jkBRWJqMawKqjr5ZSq+1Phva2lua0LAHulAA=="
+    },
+    {
+      "id": "feria",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.1/Feria-0.1.apk",
+        "sha256": "92ba3973f45de77444c88be37d7aa0e13fe65d51b74d97a16072939ad06b3531",
+        "tam": 81986525,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.1/Feria-0.1.apk.parte00"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.1/Feria-0.1-PC.zip",
+        "sha256": "ae8673ffce04310479bdd5da967e8c5d757a161f2f5130d3acfb88d2ad1673e6",
+        "tam": 40204210,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.1/Feria-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "La sala de espera de PlayBox: una feria de noche con ocho casetas para jugar mientras se espera.",
+      "juego": {
+        "id": "feria",
+        "nombre": "La Feria",
+        "paquete": "es.playbox.feria",
+        "prefijo": "FE",
+        "exePC": "Feria.exe",
+        "opciones": [
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "3x3",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "3 x 3 m",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "casetas",
+            "nombre": "Casetas (si la sala es pequeña caben 4)",
+            "valores": [
+              "primeras",
+              "segundas"
+            ],
+            "etiquetas": [
+              "Canasta, latas, patitos y martillo",
+              "Corchos, aros, rana y ruleta"
+            ],
+            "defecto": "primeras"
+          }
+        ]
+      },
+      "firma": "yDXx2XZOL3F38PVuO8W9OsbZTto9Kq3O91h1HM54RSERVu1zwIpPUd5cRn7tDY2gUnzOqPrZfkFCTpd5KLfiDg=="
     }
   ]
 }
