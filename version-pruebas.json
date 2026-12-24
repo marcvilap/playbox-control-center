@@ -1,12 +1,12 @@
 {
   "version": "0.9.104",
   "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.104.exe",
-  "sha256": "31c5da6ef18cdd8f214cdd1c9091ed86df96349fecd32577dd4baf8e8f6f8e3d",
-  "firma": "Wa3ylxOox8iO1KzoLzOZan1scL0p/jAGX422TzH/IdfJR+6PN5G5/qhb2GLvFHNnHbjEsnuyN8pDd3lhhraWDA==",
-  "notas": "Carátulas nuevas de Olivia Style y Gallina Loca en la lista de Juegos.",
+  "sha256": "c6f92824d82fc3d3597c42aae2615115e1d3dae7378241ca5862c90f34e234be",
+  "firma": "xI+Eq3lFTYG9DDTEElGTZqhXlfzYCsYL+UrKoI3LM4thr1bFWxyXB/fOo7KjpRsujuQqY9VtKwxXQGaUv31wDw==",
+  "notas": "Carátulas nuevas de Doors Closing y Gallina Loca.",
   "mac": {
     "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.104-mac",
-    "sha256": "cb88e641596a361bdae9a873a689cac49eb8a084acd81edd3d38d04b3c896116",
-    "firma": "pDY57J8L2XNsT2hxcpyx3Pl/ZMFgJbu3XNqik04KzYzigBswKMrbXh+pVXMj42KP8yb+1TpenLvxEsaB16ENAw=="
+    "sha256": "230129c22cdeacbd6697df00aea52a2fffd03d8110636a88e52cf2691e666a0d",
+    "firma": "LeXOPyDdKq5UsDcarGi9E0AtIgP5uit4TBL2hup1zSQ42/wzEPsJnjzIAzTQKeyHvr5S26CzI/KX+SZetXxLAw=="
   }
 }
