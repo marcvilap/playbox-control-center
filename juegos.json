@@ -1115,27 +1115,27 @@
     },
     {
       "id": "feria",
-      "version": "0.2",
-      "code": 2,
+      "version": "0.4",
+      "code": 4,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.2/Feria-0.2.apk",
-        "sha256": "1611aa8412a71f79dc635207a9bf5701c7f71c52be6afc362c055b750a4a619a",
-        "tam": 179018434,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.4/Feria-0.4.apk",
+        "sha256": "613955f1f711d4cf8e110cce66e693255ed0e5c0f6fcc0a8c02c15e511348ae2",
+        "tam": 182624041,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.2/Feria-0.2.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.2/Feria-0.2.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.4/Feria-0.4.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.4/Feria-0.4.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.2/Feria-0.2-PC.zip",
-        "sha256": "ca08e15695371c908287762f5c32c3e7f60660d37f59e136015cc5d1301b643f",
-        "tam": 138536096,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.4/Feria-0.4-PC.zip",
+        "sha256": "f1a5032486a13c9ad36accde2e0d4d542a4fb65ee34a468821dadf74c3cccbd4",
+        "tam": 140975616,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.2/Feria-0.2-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.2/Feria-0.2-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.4/Feria-0.4-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.4/Feria-0.4-PC.zip.parte01"
         ]
       },
-      "notas": "Feria nueva con mucho más detalle, cielo, atracciones y música. Premios: peluches gigantes, sombreros divertidos y un espejo para verse.",
+      "notas": "Jugador nuevo con el estilo de la carátula (el mexicano) y Nico, un compañero de mentira que juega contigo cuando estás solo. Teletransporte con el joystick en salas pequeñas.",
       "juego": {
         "id": "feria",
         "nombre": "La Feria",
@@ -1174,10 +1174,40 @@
               "Corchos, aros, rana y ruleta"
             ],
             "defecto": "primeras"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "compa",
+            "nombre": "Compañero de mentira (Nico, el mexicano)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Si juega uno solo",
+              "Siempre",
+              "No"
+            ],
+            "defecto": "auto"
           }
         ]
       },
-      "firma": "hBcnZQSeeDhOWZvtDDbQhlEp4BDvTE2nv1wLOpP0TeYQ8PRb1FOcMTQwvFdsXKtLjTd63phlJKAvFFPR9hPjCg=="
+      "firma": "cAOQ0ZKEzzAHOWO6nkUIVWZhmV70ZVpn4pSra51cbiyqhY9LBKWvo4OBxWRgi7bzcmVj0iHkphwj1gKSZmEYCw=="
     },
     {
       "id": "gallina",
