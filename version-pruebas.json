@@ -1,12 +1,12 @@
 {
-  "version": "0.9.102",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.102.exe",
-  "sha256": "863832da730b06697b7faffb43a292683430a1cdc3ab45ba048961e78f579633",
-  "firma": "B9Se9oxGkqcHydpx43xyKkB3UKlfUegw2HjgGAgCBWxmmiMTF39UwQGA6BK7GPMgW5AhUO7tV6ookrLMhsZqDg==",
-  "notas": "Sala de espera: con el botón «Activar» de Juegos, las gafas libres entran solas en La Feria hasta que lanzas un juego. Etiqueta «Fase de pruebas» en las portadas y portadas nuevas.",
+  "version": "0.9.103",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.103.exe",
+  "sha256": "a94fe2310a3d2e490ca606dd3cf4dcd2b59d9e896dc28efda97e8ff10d6d7755",
+  "firma": "4TDE45JmA+os4izaHmxzxs+9Jk+p+HHerGMZuAdYeUzSGre2000lMZrAsrXn8OkexhjWiVOLuTJBZtRZRW6VCA==",
+  "notas": "Las actualizaciones de los juegos se ven en la lista de Juegos sin entrar en cada uno, con su botón para ponerlas. Carátulas nuevas de Zona Cero y La Feria.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.102-mac",
-    "sha256": "e4beba0463b10e467c4882dad2035079c56ac4eb4f61682609162cd3e290cd94",
-    "firma": "0JoDtVVFkkXqO4ZJ0kf5C3HaH0TNeBMWLrr+ndQizsjulBhv28NQMEdPdzCgXBkfWJwKCrW5MAciJD97mCu9Dw=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.103-mac",
+    "sha256": "b77356cd44c543c8656240f715ab7ae135500b90bbc755874d8e922a1243ab47",
+    "firma": "SabI4pyNEGH+O4sgofpOyx7MtjeG7Tz0wPr4gztVHUOt9LuWohZaKWEnN7wvVKgFH5/J0/JRr+9V94y2q4UzCA=="
   }
 }
