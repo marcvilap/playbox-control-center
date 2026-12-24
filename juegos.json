@@ -163,29 +163,29 @@
     },
     {
       "id": "piratas",
-      "version": "2.13",
-      "code": 23,
+      "version": "2.14",
+      "code": 24,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.13/LaFuriaDelKraken-2.13.apk",
-        "sha256": "09278d36f0b94d761f11a7a3c1b904d44e282ee1883a893a8fa3e20530ae49b0",
-        "tam": 246677857,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/LaFuriaDelKraken-2.14.apk",
+        "sha256": "998dd060c37b0ad5185ef246efa06c8dbfdb1cc785be7cb1db548b448f13a005",
+        "tam": 247090273,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.13/LaFuriaDelKraken-2.13.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.13/LaFuriaDelKraken-2.13.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.13/LaFuriaDelKraken-2.13.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/LaFuriaDelKraken-2.14.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/LaFuriaDelKraken-2.14.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/LaFuriaDelKraken-2.14.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.13/kraken-2.13-PC.zip",
-        "sha256": "c0bb0aa89ca2917f7e40752a5a99bbe5ed32f53e04d35017e9a3f48de4921768",
-        "tam": 203331935,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/kraken-2.14-PC.zip",
+        "sha256": "5289c0c7e8db8e008b6730483811fc433cee62b04ac4cdde7cab7e7b8ed392f9",
+        "tam": 203720825,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.13/kraken-2.13-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.13/kraken-2.13-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.13/kraken-2.13-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/kraken-2.14-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/kraken-2.14-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/kraken-2.14-PC.zip.parte02"
         ]
       },
-      "notas": "Los animales del mar no atraviesan nada, los tumbados salen volando, catapulta maciza, explicación al empezar y una zona para cada equipo",
+      "notas": "Nombres que se leen desde el otro barco, salvavidas para rescatar al compañero que cae al agua y el capitán ayuda a quien se pierde.",
       "juego": {
         "id": "piratas",
         "nombre": "La Furia del Kraken",
@@ -372,7 +372,7 @@
           }
         ]
       },
-      "firma": "vHQMaf+ocwfEBCY6HOkTrNDmMag+GIc2SX3h2tu1QH2xVNEhO3bvnP35FC4Ej2UkJFHw2RlU9Rh7tsI6SJwwAg=="
+      "firma": "orZ54qET9ya4F1v6eiKGdsVzcDfG3DOkPYX5BXQawGJN+oGm7x/XxaLpIJeXroDmqjTcrlEnHCJ10dT+zX6rAA=="
     },
     {
       "id": "micromacro",
