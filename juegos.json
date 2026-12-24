@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "10.4",
-      "code": 95,
+      "version": "10.6",
+      "code": 97,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4.apk",
-        "sha256": "93ba8847fd3fb4f2ecce3ac5a09126430637300ea508c6c06391ae5dbcc5e5af",
-        "tam": 366209384,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.6/ZonaCero-10.6.apk",
+        "sha256": "084b8d333e1b135a7d20b02d701efd7e5a8f5b96be4a0cd0ae052d2eaa1698e3",
+        "tam": 368201141,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.6/ZonaCero-10.6.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.6/ZonaCero-10.6.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.6/ZonaCero-10.6.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.6/ZonaCero-10.6.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4-PC.zip",
-        "sha256": "03b97433a2178eef2679c2d9c83ebbb2ab580f1b2ac939ba47fec3cc34f133b0",
-        "tam": 325520045,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.6/ZonaCero-10.6-PC.zip",
+        "sha256": "699d513c6f90d6676a57c3d0f6ab90118ee8447d0da5b9b0c9459f605611a1fb",
+        "tam": 327497944,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.4/ZonaCero-10.4-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.6/ZonaCero-10.6-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.6/ZonaCero-10.6-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.6/ZonaCero-10.6-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.6/ZonaCero-10.6-PC.zip.parte03"
         ]
       },
-      "notas": "Helicóptero por dentro y arnés nuevos, ciudad con más detalle, nubes y palomas reales, fantasma grande más difícil, peluches y recreativa que funcionan, mano y extintor nuevos.",
+      "notas": "Policías zombis nuevos en la primera escena: cinco acabados numerados para elegir, detrás de ti al empezar. Cine con proyectores nuevos.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -139,10 +139,29 @@
               "No (probar la lógica)"
             ],
             "defecto": "si"
+          },
+          {
+            "clave": "policias",
+            "nombre": "Policías zombis (prueba)",
+            "valores": [
+              "versiones",
+              "1",
+              "8",
+              "15",
+              "0"
+            ],
+            "etiquetas": [
+              "Versiones 1 a 5",
+              "Uno",
+              "Ocho",
+              "Quince",
+              "Ninguno"
+            ],
+            "defecto": "versiones"
           }
         ]
       },
-      "firma": "c2XZXxn96P7FOd0ZG7jh+N8vvAn5KltjU1+lPs6hZj9Ax5XNfBCT2Mm/Ns1OTtY1hjmJth1D1uS94TIRdwKFCQ=="
+      "firma": "GtUbaIx0+EaWCOAKEha17pOeDONvuHZVozigbsqURkl1dJ/1+V65Ay2mywB+xv/QT69hRmzUZedSXVUYuxw3Ag=="
     },
     {
       "id": "piratas",
