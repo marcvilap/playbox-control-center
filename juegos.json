@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "10.7",
-      "code": 98,
+      "version": "10.8",
+      "code": 99,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.7/ZonaCero-10.7.apk",
-        "sha256": "149fa0a44159e1994d0a86823354e813636f9295b5f57aa554363d82dd78b3d3",
-        "tam": 368424090,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.8/ZonaCero-10.8.apk",
+        "sha256": "eb226aba3dd5853914698df2e8560fb5650e89c0688ae13dbe5515f17f88892f",
+        "tam": 368422406,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.7/ZonaCero-10.7.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.7/ZonaCero-10.7.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.7/ZonaCero-10.7.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.7/ZonaCero-10.7.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.8/ZonaCero-10.8.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.8/ZonaCero-10.8.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.8/ZonaCero-10.8.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.8/ZonaCero-10.8.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.7/ZonaCero-10.7-PC.zip",
-        "sha256": "f423f25f260d8f4c2eb8ab2c87c54f2acf1b6de08852ac45515f0b61e722ed03",
-        "tam": 327714223,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.8/ZonaCero-10.8-PC.zip",
+        "sha256": "8e68449ec4055c7aba18059123ca04a2d9a70e2676f33dbb757d4da1c57d15cb",
+        "tam": 327712167,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.7/ZonaCero-10.7-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.7/ZonaCero-10.7-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.7/ZonaCero-10.7-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.7/ZonaCero-10.7-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.8/ZonaCero-10.8-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.8/ZonaCero-10.8-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.8/ZonaCero-10.8-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.8/ZonaCero-10.8-PC.zip.parte03"
         ]
       },
-      "notas": "El policía zombi, delante nada más empezar: se le puede disparar, suelta moco, le explota la cabeza y se hace humo.",
+      "notas": "Ya no sale la X al acertar un tiro.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -159,7 +159,7 @@
           }
         ]
       },
-      "firma": "yYsZtXSmsZ9atC8u9CFX+pTWWcpeI1WhKvHcbw95uLrWTAPZCimgF15X4HKFJisIQ7tA365ae8ylE/CTsDRUBQ=="
+      "firma": "+Z4n9+jNM8XjlqCwTl9ZR4hPeRksxsrGZX/UoP0dr9+kk1LgaEKkZtDIztHk+YdQEAgglSt0DG8Jckq/A4+dDw=="
     },
     {
       "id": "piratas",
