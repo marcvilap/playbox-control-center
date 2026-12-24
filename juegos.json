@@ -1180,6 +1180,112 @@
         ]
       },
       "firma": "hBcnZQSeeDhOWZvtDDbQhlEp4BDvTE2nv1wLOpP0TeYQ8PRb1FOcMTQwvFdsXKtLjTd63phlJKAvFFPR9hPjCg=="
+    },
+    {
+      "id": "gallina",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.1/Gallina-0.1.apk",
+        "sha256": "f5a8c1b9328ba7d71c83dd9ff7249cc18983e88e2872d3792e8a5870ce1f87cb",
+        "tam": 109362126,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.1/Gallina-0.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.1/Gallina-0.1.apk.parte01"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.1/Gallina-0.1-PC.zip",
+        "sha256": "0cbfaf97a3cac77fa1bdc7db3dbb2d313f0e00c0617f642f68c32c308fe440f9",
+        "tam": 66784832,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.1/Gallina-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Juego nuevo: dos equipos, una gallina gigante que pone huevos, bichos blanditos que nacen al estrujarlos y una mano de goma para robarlos. De 1 a 8 jugadores.",
+      "juego": {
+        "id": "gallina",
+        "nombre": "Gallina Loca",
+        "paquete": "es.playbox.gallina",
+        "prefijo": "GL",
+        "exePC": "Gallina.exe",
+        "opciones": [
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "8",
+              "12",
+              "15"
+            ],
+            "etiquetas": [
+              "8 min",
+              "12 min",
+              "15 min"
+            ],
+            "defecto": "15"
+          },
+          {
+            "clave": "ninos",
+            "nombre": "Modo niños (los huevos no se rompen y se apunta más fácil)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          },
+          {
+            "clave": "zurdo",
+            "nombre": "Mano que roba",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "Derecha",
+              "Izquierda"
+            ],
+            "defecto": "no"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          }
+        ]
+      },
+      "firma": "oKhKgAxKkRwTbugcMmR9MPKBB0g22z+l9to1On/S/1oacTfjOMFDKS90S6Qm+qB36hOUr7sEPV5Mt5bzqLn1Aw=="
     }
   ]
 }
