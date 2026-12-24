@@ -1005,28 +1005,28 @@
     },
     {
       "id": "doorsclosing",
-      "version": "0.4",
-      "code": 4,
+      "version": "0.5",
+      "code": 5,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.4/DoorsClosing-0.4.apk",
-        "sha256": "56ccbc6f196e9b514d3422ad9959b5f340836ad4a120667c4f7aaeb5ac90e71f",
-        "tam": 216652227,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.5/DoorsClosing-0.5.apk",
+        "sha256": "3640de69230e451ffad7aeaec90462c450d0bfcd233b9f2e7de9661329e852cd",
+        "tam": 230148978,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.4/DoorsClosing-0.4.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.4/DoorsClosing-0.4.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.4/DoorsClosing-0.4.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.5/DoorsClosing-0.5.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.5/DoorsClosing-0.5.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.5/DoorsClosing-0.5.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.4/DoorsClosing-0.4-PC.zip",
-        "sha256": "8f2b8c26f677b5535faf487be76c659258683d941c8f22691db7919659746a5b",
-        "tam": 172291567,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.5/DoorsClosing-0.5-PC.zip",
+        "sha256": "4a7a250b64fa91ffbbec05af834b3d302dd8a20de3d9024aeaca6c25df3ef0b1",
+        "tam": 185598688,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.4/DoorsClosing-0.4-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.4/DoorsClosing-0.4-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.5/DoorsClosing-0.5-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.5/DoorsClosing-0.5-PC.zip.parte01"
         ]
       },
-      "notas": "Primera planta nueva: la galería, a oscuras y con la luz del ascensor, que se va cerrando con las puertas. Ascensor dorado nuevo y estatuas de mármol del dueño.",
+      "notas": "La galería, con todo el detalle: cuadros con marco y lámpara, ventanal con la ciudad de noche, lámpara de araña, zócalo de caoba y suelo de mármol. Ascensor de roble con dial de plantas. Los ladrones parpadean.",
       "juego": {
         "id": "doorsclosing",
         "nombre": "Doors Closing",
@@ -1111,7 +1111,7 @@
           }
         ]
       },
-      "firma": "1WqBXvIPYLe4202nkag0QLp2ZP61brk65CmVof3WZS42q3OfBS7wCcIOvKQN/watvZHDLzpiCmdMA/EQOT3vDg=="
+      "firma": "sm9bKVqkpyuqHl3ZX3FLoDIYinWNQOwWQMMl1mayKAZ43sY9ORDsaE8ZniY28P6UBEDScCATYDlqdEiBdyk1BQ=="
     },
     {
       "id": "feria",
