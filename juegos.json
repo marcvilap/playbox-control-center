@@ -895,26 +895,26 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.14",
-      "code": 14,
+      "version": "0.15",
+      "code": 15,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.14/Peluqueria-0.14.apk",
-        "sha256": "82c35c46a4b5619cc70983aa89b134ba89b0103ff7eae2969c38beba1eca5b2b",
-        "tam": 117974324,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.15/Peluqueria-0.15.apk",
+        "sha256": "83f673df575032dd73eea1a63ff70c37ca70fdab2f38a3ef707ee5cef22a3714",
+        "tam": 118097690,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.14/Peluqueria-0.14.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.14/Peluqueria-0.14.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.15/Peluqueria-0.15.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.15/Peluqueria-0.15.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.14/Peluqueria-0.14-PC.zip",
-        "sha256": "58afee448a7c6581db09d92c62509acaa3dc218a5508c46c843cdeb367b83be4",
-        "tam": 74956999,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.15/Peluqueria-0.15-PC.zip",
+        "sha256": "1034c362c3f471c91d389710152bf08e74cb60332f7b2cd09d59af4a95e51648",
+        "tam": 75077636,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.14/Peluqueria-0.14-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.15/Peluqueria-0.15-PC.zip.parte00"
         ]
       },
-      "notas": "Cada herramienta se coge de verdad, cuello bien unido, bata que deja los brazos por fuera, café cogido por el asa, sofá con los pies en el suelo, la pica se llena al lavar y las páginas pasan bien",
+      "notas": "Hora punta al final, con más gente, música más rápida y propina extra. Clientes con carácter: la que no para, el dormilón, el niño que se escapa y la indecisa. Trasquilones que se tapan con un lazo y tintes que se mezclan. Va más fluido.",
       "juego": {
         "id": "peluqueria",
         "nombre": "Olivia Style",
@@ -1001,7 +1001,7 @@
           }
         ]
       },
-      "firma": "GUREO8MpCKc9ErAsv7HphNUBxwyFzgWJAlr+pj9naJgOi7UP+SXMiDCWEGy87Jur5YMDNVf+7NBu7AFFI4KzDw=="
+      "firma": "HFB2iuIbm3bx2V7VtN31NtYCk00wv/mzRE/bLk0LzOj/o/wPTURTpXJHiuhBfuVs8tNEkoAlTPQ5ciTrZ7OWDQ=="
     },
     {
       "id": "doorsclosing",
