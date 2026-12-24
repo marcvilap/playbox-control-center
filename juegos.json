@@ -1085,25 +1085,27 @@
     },
     {
       "id": "feria",
-      "version": "0.1",
-      "code": 1,
+      "version": "0.2",
+      "code": 2,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.1/Feria-0.1.apk",
-        "sha256": "92ba3973f45de77444c88be37d7aa0e13fe65d51b74d97a16072939ad06b3531",
-        "tam": 81986525,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.2/Feria-0.2.apk",
+        "sha256": "1611aa8412a71f79dc635207a9bf5701c7f71c52be6afc362c055b750a4a619a",
+        "tam": 179018434,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.1/Feria-0.1.apk.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.2/Feria-0.2.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.2/Feria-0.2.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.1/Feria-0.1-PC.zip",
-        "sha256": "ae8673ffce04310479bdd5da967e8c5d757a161f2f5130d3acfb88d2ad1673e6",
-        "tam": 40204210,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.2/Feria-0.2-PC.zip",
+        "sha256": "ca08e15695371c908287762f5c32c3e7f60660d37f59e136015cc5d1301b643f",
+        "tam": 138536096,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.1/Feria-0.1-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.2/Feria-0.2-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.2/Feria-0.2-PC.zip.parte01"
         ]
       },
-      "notas": "La sala de espera de PlayBox: una feria de noche con ocho casetas para jugar mientras se espera.",
+      "notas": "Feria nueva con mucho más detalle, cielo, atracciones y música. Premios: peluches gigantes, sombreros divertidos y un espejo para verse.",
       "juego": {
         "id": "feria",
         "nombre": "La Feria",
@@ -1145,7 +1147,7 @@
           }
         ]
       },
-      "firma": "yDXx2XZOL3F38PVuO8W9OsbZTto9Kq3O91h1HM54RSERVu1zwIpPUd5cRn7tDY2gUnzOqPrZfkFCTpd5KLfiDg=="
+      "firma": "hBcnZQSeeDhOWZvtDDbQhlEp4BDvTE2nv1wLOpP0TeYQ8PRb1FOcMTQwvFdsXKtLjTd63phlJKAvFFPR9hPjCg=="
     }
   ]
 }
