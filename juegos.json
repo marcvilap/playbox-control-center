@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "11.0",
-      "code": 101,
+      "version": "11.1",
+      "code": 102,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0.apk",
-        "sha256": "db435af5ae79eecc86e2705963338a4f75d56b723bf81a91b7bf3e872e11b33d",
-        "tam": 371494477,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1.apk",
+        "sha256": "d1f73fc24156c7012e16036ce6509e030ada5f1707636a5a0f84fbeef00e4c41",
+        "tam": 371512745,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0-PC.zip",
-        "sha256": "e9e1f5593472cfc59d06be3eb57243b557fa4000c20ff8ba8687cbfef26bc637",
-        "tam": 330504834,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1-PC.zip",
+        "sha256": "b4ae9bdd2914ec815f05f5f4472eefcfd15c8553ad6fed4844e63817de1369b4",
+        "tam": 330522328,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1-PC.zip.parte03"
         ]
       },
-      "notas": "Plaza nueva con el Cine Rex y la Zomburger, decorado nuevo en todo el juego, revólver corto con guante, y máquina de pedidos nueva con fotos y tique.",
+      "notas": "Atril provisional en la plaza para probar ocho luces (se quita en PlayBox con «Selector de luz»). La opción de policías ya llega al juego.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -156,10 +156,23 @@
               "Ninguno"
             ],
             "defecto": "1"
+          },
+          {
+            "clave": "luces",
+            "nombre": "Selector de luz (prueba)",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
           }
         ]
       },
-      "firma": "qbQFVj0Mznk27LvkWKwr6NJxB8uo7bC19CpoCgN654EvU1Ggfs385nNcCT9atdkbQ9p+B3asDmRi+oE+PGI7AQ=="
+      "firma": "/CjrLc61VrPGN5O9YvAezgj8Q2O/cY5gCyPGPpTMeRL/7mqWo6ArzeX93Hslcu9YPAUowFdZ/deMs+vLlNiHCw=="
     },
     {
       "id": "piratas",
