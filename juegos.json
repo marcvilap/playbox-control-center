@@ -2,32 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "11.3",
-      "code": 104,
+      "version": "11.4",
+      "code": 105,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3.apk",
-        "sha256": "27517f3f13550cf38b21535842ad0c8af28044cc14c7364bf6538c87e8026175",
-        "tam": 379058745,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4.apk",
+        "sha256": "19863b8f63bb3ae5d903c8770d57810f327b08733a8a2815b857f955cc057b72",
+        "tam": 374451200,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3.apk.parte03",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3.apk.parte04"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3-PC.zip",
-        "sha256": "ed4281255191a026febafee716f965e0582fb8d34ef9cb2088029d20fe4169a2",
-        "tam": 338065699,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4-PC.zip",
+        "sha256": "884742e233fc10730312de4231681fd82538fd620067904e4aa10ae622097afe",
+        "tam": 333457697,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4-PC.zip.parte03"
         ]
       },
-      "notas": "Solo suena la música (y las voces): los efectos están callados; vuelven con «Efectos de sonido». La música, más fuerte. Luna llena desde el principio, sin la niebla cerrada.",
+      "notas": "Audio de miedo sin música: ocho atmósferas para probar en el atril de la plaza (se quita en PlayBox con «Selector de atmósfera»). Los efectos siguen callados.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -160,7 +159,7 @@
           },
           {
             "clave": "musica",
-            "nombre": "Selector de música (prueba)",
+            "nombre": "Selector de atmósfera (prueba)",
             "valores": [
               "si",
               "no"
@@ -179,14 +178,14 @@
               "si"
             ],
             "etiquetas": [
-              "No (solo música)",
+              "No (solo atmósfera)",
               "Sí"
             ],
             "defecto": "no"
           }
         ]
       },
-      "firma": "nqUt1KUcCagqrOTVNNI+O8rx5yWvMPSylHU8kHFLhYp37LG4k7a32f2Jouo1bGcArnOLMwG146zi4txxmAclDQ=="
+      "firma": "YRLuU8BSeCFgxTTgcyjjbvuzWfvJ5Rdfoluh4aTwxaKgSZ7Fs37DW58b8L78PU6FI7tabVADqY6Nyj0jaFnwAQ=="
     },
     {
       "id": "piratas",
