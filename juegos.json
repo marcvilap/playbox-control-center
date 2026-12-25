@@ -1237,33 +1237,46 @@
     },
     {
       "id": "gallina",
-      "version": "0.1",
-      "code": 1,
+      "version": "0.2",
+      "code": 2,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.1/Gallina-0.1.apk",
-        "sha256": "f5a8c1b9328ba7d71c83dd9ff7249cc18983e88e2872d3792e8a5870ce1f87cb",
-        "tam": 109362126,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.2/Gallina-0.2.apk",
+        "sha256": "7a118cc7579bf240e88116fa4f21df4d8b4b82826ffcc7aac018f408583bd6ed",
+        "tam": 121316270,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.1/Gallina-0.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.1/Gallina-0.1.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.2/Gallina-0.2.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.2/Gallina-0.2.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.1/Gallina-0.1-PC.zip",
-        "sha256": "0cbfaf97a3cac77fa1bdc7db3dbb2d313f0e00c0617f642f68c32c308fe440f9",
-        "tam": 66784832,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.2/Gallina-0.2-PC.zip",
+        "sha256": "96c54ba83b7e6ae8785815d4cea0d58ff4f4d7844e20f9ec5de7b093ab5c5d61",
+        "tam": 78714538,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.1/Gallina-0.1-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.2/Gallina-0.2-PC.zip.parte00"
         ]
       },
-      "notas": "Juego nuevo: dos equipos, una gallina gigante que pone huevos, bichos blanditos que nacen al estrujarlos y una mano de goma para robarlos. De 1 a 8 jugadores.",
+      "notas": "Ahora se llama Crazy Pollo. Aventura nueva: vuelo en globo y laberinto con squishies antes de la granja. Gallina y paisaje nuevos, siempre de día, huevos más grandes, tarjetas de ayuda y voz que explica.",
       "juego": {
         "id": "gallina",
-        "nombre": "Gallina Loca",
+        "nombre": "Crazy Pollo",
         "paquete": "es.playbox.gallina",
         "prefijo": "GL",
         "exePC": "Gallina.exe",
         "opciones": [
+          {
+            "clave": "aventura",
+            "nombre": "Empezar con la aventura (globo y laberinto)",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
           {
             "clave": "duracion",
             "nombre": "Duración",
@@ -1339,7 +1352,7 @@
           }
         ]
       },
-      "firma": "oKhKgAxKkRwTbugcMmR9MPKBB0g22z+l9to1On/S/1oacTfjOMFDKS90S6Qm+qB36hOUr7sEPV5Mt5bzqLn1Aw=="
+      "firma": "czfDv9GcBE2RbNeingXQbp/YyJ0j/QN80quvKab9S2c3eKUnnrjaozF/Y4ssOdWHu47iTXQuX9fkejPf/sWuAQ=="
     }
   ]
 }
