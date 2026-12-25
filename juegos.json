@@ -1239,26 +1239,26 @@
     },
     {
       "id": "gallina",
-      "version": "0.2",
-      "code": 2,
+      "version": "0.4",
+      "code": 4,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.2/Gallina-0.2.apk",
-        "sha256": "7a118cc7579bf240e88116fa4f21df4d8b4b82826ffcc7aac018f408583bd6ed",
-        "tam": 121316270,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.4/Gallina-0.4.apk",
+        "sha256": "2973ac47934710b9b8e419d5af670165c42f710eac45917875e756780626d0f2",
+        "tam": 122500369,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.2/Gallina-0.2.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.2/Gallina-0.2.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.4/Gallina-0.4.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.4/Gallina-0.4.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.2/Gallina-0.2-PC.zip",
-        "sha256": "96c54ba83b7e6ae8785815d4cea0d58ff4f4d7844e20f9ec5de7b093ab5c5d61",
-        "tam": 78714538,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.4/Gallina-0.4-PC.zip",
+        "sha256": "82554b3c70c3ab6711d3c57bc9c1bff1fe41d7e1f1f73fa995f98bab491ffd20",
+        "tam": 79894302,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.2/Gallina-0.2-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.4/Gallina-0.4-PC.zip.parte00"
         ]
       },
-      "notas": "Ahora se llama Crazy Pollo. Aventura nueva: vuelo en globo y laberinto con squishies antes de la granja. Gallina y paisaje nuevos, siempre de día, huevos más grandes, tarjetas de ayuda y voz que explica.",
+      "notas": "Tobogán gigante de colores, laberinto hinchable, caída del globo con velocidad, peluche nuevo y gallina que grita. Arreglado: la gallina ya no se estira.",
       "juego": {
         "id": "gallina",
         "nombre": "Crazy Pollo",
@@ -1354,7 +1354,7 @@
           }
         ]
       },
-      "firma": "czfDv9GcBE2RbNeingXQbp/YyJ0j/QN80quvKab9S2c3eKUnnrjaozF/Y4ssOdWHu47iTXQuX9fkejPf/sWuAQ=="
+      "firma": "ch+VNQvCP4ojF3cB+scKmPh9Ti/h1Ath7Ol4Gcet52G/2TfXMLdF3ugIw0X3+E28uEIVtdSEMHb8ZlKL7zeuBQ=="
     }
   ]
 }
