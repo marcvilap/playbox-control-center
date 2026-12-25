@@ -1,12 +1,12 @@
 {
-  "version": "0.9.105",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.105.exe",
-  "sha256": "aad803e6656149f6fe08574f7b8c750df7ab8d78acfbc21d99570006830d7157",
-  "firma": "+nSRQ3GS/rbKtatRzdo6ToaTuKY17Gd0S5YO+5kp7KfkljT9Qsk3KJmHUwAALJkzwjKvKRnJ/IKZbdhcWLwJAA==",
-  "notas": "Carátulas nuevas de Doors Closing, Olivia Style y Gallina Loca en la lista de Juegos.",
+  "version": "0.9.106",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.106.exe",
+  "sha256": "a5eb2098d6af66942f15333e76a335213d540063e4963a6a3bdb57d43db20b98",
+  "firma": "Zy1RIgE/VBnW0VGOV7sCWrG7bSUlhWUGWzEIDMHuFURpLJJmru9JrXX1WJshK/Csg0Yine1u9BpbXvLK/DLACA==",
+  "notas": "Portada nueva de Crazy Pollo (antes Gallina Loca) en la lista de Juegos.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.105-mac",
-    "sha256": "4e2e2af4130284bec01c8b9f9280c5210d5a63f594627ef77b98038c2cdc3607",
-    "firma": "t/4Y3UdtHixRYVujAtDFpY0/FN3hxS0HlWZFIVNFOdkRIyWbK5S6h+xUch0hTSsafBbAYtv5xhLeLb0stJiRAw=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.106-mac",
+    "sha256": "5db47982540a81ab8f14418f8681b1d9062faa8bc55d80ba2ac369ecaa269738",
+    "firma": "iztNoXncbEKm+VgWGPMsCthnjvOfhIGk/fe7vCuEhR8XnbHCFfZLO4JYBdQjvl31vTF4c30Ishqba4bXw13nBg=="
   }
 }
