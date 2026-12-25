@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "11.4",
-      "code": 105,
+      "version": "11.5",
+      "code": 106,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4.apk",
-        "sha256": "19863b8f63bb3ae5d903c8770d57810f327b08733a8a2815b857f955cc057b72",
-        "tam": 374451200,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5.apk",
+        "sha256": "c81f009675782edbce5d2983099d6578ee06727d55510f7d1c809ad1f822f4da",
+        "tam": 374458182,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4-PC.zip",
-        "sha256": "884742e233fc10730312de4231681fd82538fd620067904e4aa10ae622097afe",
-        "tam": 333457697,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5-PC.zip",
+        "sha256": "c0e97b0f0451ce74b4c49db7cc0b899e31dc78043f64ea907eb8e06f5408d1fe",
+        "tam": 333460180,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.4/ZonaCero-11.4-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5-PC.zip.parte03"
         ]
       },
-      "notas": "Audio de miedo sin música: ocho atmósferas para probar en el atril de la plaza (se quita en PlayBox con «Selector de atmósfera»). Los efectos siguen callados.",
+      "notas": "Atril de pruebas en la plaza: seis alturas para los policías, que cambian al momento, y el sonido (casi silencio y sustos, ocho atmósferas o nada). Se empieza con 1,65 m y sustos.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -159,7 +159,7 @@
           },
           {
             "clave": "musica",
-            "nombre": "Selector de atmósfera (prueba)",
+            "nombre": "Atril de pruebas (altura y sonido)",
             "valores": [
               "si",
               "no"
@@ -169,23 +169,10 @@
               "No"
             ],
             "defecto": "si"
-          },
-          {
-            "clave": "efectos",
-            "nombre": "Efectos de sonido",
-            "valores": [
-              "no",
-              "si"
-            ],
-            "etiquetas": [
-              "No (solo atmósfera)",
-              "Sí"
-            ],
-            "defecto": "no"
           }
         ]
       },
-      "firma": "YRLuU8BSeCFgxTTgcyjjbvuzWfvJ5Rdfoluh4aTwxaKgSZ7Fs37DW58b8L78PU6FI7tabVADqY6Nyj0jaFnwAQ=="
+      "firma": "zT5W0e9G3KE35I0rsAhLEFVQYVMY2i/QLq517SnhMC3VORMFL0J88rSmB6enAiF79UjzAo6QNcI6xUiwjcenAA=="
     },
     {
       "id": "piratas",
