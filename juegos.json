@@ -1045,29 +1045,29 @@
     },
     {
       "id": "doorsclosing",
-      "version": "0.8",
-      "code": 8,
+      "version": "0.9",
+      "code": 9,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8.apk",
-        "sha256": "1e4ac1beea9c7f1978e66e484afd33081b20d75b5e5c3d21d18f90301d758399",
-        "tam": 233991821,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.9/DoorsClosing-0.9.apk",
+        "sha256": "d29834e0d76608be41b94eb55f9a5c8d9de177f482461f149b717978cfc87fc4",
+        "tam": 238996162,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.9/DoorsClosing-0.9.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.9/DoorsClosing-0.9.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.9/DoorsClosing-0.9.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8-PC.zip",
-        "sha256": "fe12c62a2d12cfdcf9bcd89b228aaa7ce97405c1230f7edc95b5c2cb1e9ff68f",
-        "tam": 189580409,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.9/DoorsClosing-0.9-PC.zip",
+        "sha256": "2421caf95596bf7926034096c4cd7e27f0f5dd38587bb51495cedc3c567f2fca",
+        "tam": 194564143,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.9/DoorsClosing-0.9-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.9/DoorsClosing-0.9-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.9/DoorsClosing-0.9-PC.zip.parte02"
         ]
       },
-      "notas": "La galería se llena de trucos: trece retos para abrir lo bueno, y botín suelto que vale poco. Ahora puedes robar el saco a otro si no te mira, y las estatuas avanzan cuando nadie las ve. Estrena personaje: La Duquesa.",
+      "notas": "Ascensor nuevo de gran hotel: terciopelo, vidrieras y bombillas que avisan cuando ya os podéis ir. La música acelera según se acaba el tiempo. Y si juegas solo, te acompañan ladrones al azar que roban, resuelven trucos y te meten la mano en el saco.",
       "juego": {
         "id": "doorsclosing",
         "nombre": "Doors Closing",
@@ -1162,10 +1162,25 @@
               "Sí, para probar en poco espacio"
             ],
             "defecto": "no"
+          },
+          {
+            "clave": "gente",
+            "nombre": "Gente al azar",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si juega uno",
+              "Sí, hasta llenar la sala",
+              "No"
+            ],
+            "defecto": "auto"
           }
         ]
       },
-      "firma": "GDtHgmj2bhz849u6sb0Mssnrf9h3TymRKOw4BgtZbWwNAxI/JcMAsNgRH3LGQJ5CmoFZA9+/B0tX+UrhFZv7AA=="
+      "firma": "ljlorjfHOyUw8/ZuU1mpSfp3Obg9YDk54Ylbx2GX+9eysROcVp43ufqq+5ynbFp+RhDxJX+UMs2C+/ryYMB3DQ=="
     },
     {
       "id": "feria",
