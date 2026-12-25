@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "10.9",
-      "code": 100,
+      "version": "11.0",
+      "code": 101,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.9/ZonaCero-10.9.apk",
-        "sha256": "1c0acedb04ecb5fd874e16bab55fdedc9218ca79dc719bf4dfb31d2aa7479688",
-        "tam": 368798329,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0.apk",
+        "sha256": "db435af5ae79eecc86e2705963338a4f75d56b723bf81a91b7bf3e872e11b33d",
+        "tam": 371494477,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.9/ZonaCero-10.9.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.9/ZonaCero-10.9.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.9/ZonaCero-10.9.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.9/ZonaCero-10.9.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.9/ZonaCero-10.9-PC.zip",
-        "sha256": "d91235c1e7809ef28aeb9a7e4bf037d59c4ed12087fa49e9b707fdd3ffc84f28",
-        "tam": 327408086,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0-PC.zip",
+        "sha256": "e9e1f5593472cfc59d06be3eb57243b557fa4000c20ff8ba8687cbfef26bc637",
+        "tam": 330504834,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.9/ZonaCero-10.9-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.9/ZonaCero-10.9-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.9/ZonaCero-10.9-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/10.9/ZonaCero-10.9-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.0/ZonaCero-11.0-PC.zip.parte03"
         ]
       },
-      "notas": "El cine de la portada ya está en el juego: es la entrada nueva. A oscuras al empezar, y se enciende por partes al arrancar el generador.",
+      "notas": "Plaza nueva con el Cine Rex y la Zomburger, decorado nuevo en todo el juego, revólver corto con guante, y máquina de pedidos nueva con fotos y tique.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -159,7 +159,7 @@
           }
         ]
       },
-      "firma": "IEYORtwDVWB5l16zDxpLrSTunIUueh6ZIjgrlPs5FQyOffuI2vZX875vLPhOvD0A/EKBFYMJlMcTtZtx5/5ZCA=="
+      "firma": "qbQFVj0Mznk27LvkWKwr6NJxB8uo7bC19CpoCgN654EvU1Ggfs385nNcCT9atdkbQ9p+B3asDmRi+oE+PGI7AQ=="
     },
     {
       "id": "piratas",
