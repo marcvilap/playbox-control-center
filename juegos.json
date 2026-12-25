@@ -2,32 +2,32 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "11.2",
-      "code": 103,
+      "version": "11.3",
+      "code": 104,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2.apk",
-        "sha256": "f0cc2a373174bf1e6d8dd491ee7a99fe3946d28ceabe3c93856dfd8865c8fb60",
-        "tam": 379056828,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3.apk",
+        "sha256": "27517f3f13550cf38b21535842ad0c8af28044cc14c7364bf6538c87e8026175",
+        "tam": 379058745,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2.apk.parte03",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2.apk.parte04"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3.apk.parte03",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3.apk.parte04"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2-PC.zip",
-        "sha256": "d1485ff6894b3635280d78c8ba461a4d19c103357b91eed238b4a6e0ca519b35",
-        "tam": 338065885,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3-PC.zip",
+        "sha256": "ed4281255191a026febafee716f965e0582fb8d34ef9cb2088029d20fe4169a2",
+        "tam": 338065699,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.3/ZonaCero-11.3-PC.zip.parte03"
         ]
       },
-      "notas": "Todos los zombis son ahora el policía, con sus muertes. Luz de luna llena fija. Atril provisional en la plaza para probar ocho músicas (se quita en PlayBox con «Selector de música»).",
+      "notas": "Solo suena la música (y las voces): los efectos están callados; vuelven con «Efectos de sonido». La música, más fuerte. Luna llena desde el principio, sin la niebla cerrada.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -170,10 +170,23 @@
               "No"
             ],
             "defecto": "si"
+          },
+          {
+            "clave": "efectos",
+            "nombre": "Efectos de sonido",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No (solo música)",
+              "Sí"
+            ],
+            "defecto": "no"
           }
         ]
       },
-      "firma": "8TJgssXp4sMbECulVgvfcSW/OujR48KrTK4Qj8fY1NJYzo+7kB9cpNP8qXt62VNID1ATELihtIw5wMRY/WmqDQ=="
+      "firma": "nqUt1KUcCagqrOTVNNI+O8rx5yWvMPSylHU8kHFLhYp37LG4k7a32f2Jouo1bGcArnOLMwG146zi4txxmAclDQ=="
     },
     {
       "id": "piratas",
