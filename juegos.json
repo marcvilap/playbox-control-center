@@ -2,31 +2,32 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "11.1",
-      "code": 102,
+      "version": "11.2",
+      "code": 103,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1.apk",
-        "sha256": "d1f73fc24156c7012e16036ce6509e030ada5f1707636a5a0f84fbeef00e4c41",
-        "tam": 371512745,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2.apk",
+        "sha256": "f0cc2a373174bf1e6d8dd491ee7a99fe3946d28ceabe3c93856dfd8865c8fb60",
+        "tam": 379056828,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2.apk.parte03",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2.apk.parte04"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1-PC.zip",
-        "sha256": "b4ae9bdd2914ec815f05f5f4472eefcfd15c8553ad6fed4844e63817de1369b4",
-        "tam": 330522328,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2-PC.zip",
+        "sha256": "d1485ff6894b3635280d78c8ba461a4d19c103357b91eed238b4a6e0ca519b35",
+        "tam": 338065885,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.1/ZonaCero-11.1-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.2/ZonaCero-11.2-PC.zip.parte03"
         ]
       },
-      "notas": "Atril provisional en la plaza para probar ocho luces (se quita en PlayBox con «Selector de luz»). La opción de policías ya llega al juego.",
+      "notas": "Todos los zombis son ahora el policía, con sus muertes. Luz de luna llena fija. Atril provisional en la plaza para probar ocho músicas (se quita en PlayBox con «Selector de música»).",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -158,8 +159,8 @@
             "defecto": "1"
           },
           {
-            "clave": "luces",
-            "nombre": "Selector de luz (prueba)",
+            "clave": "musica",
+            "nombre": "Selector de música (prueba)",
             "valores": [
               "si",
               "no"
@@ -172,7 +173,7 @@
           }
         ]
       },
-      "firma": "/CjrLc61VrPGN5O9YvAezgj8Q2O/cY5gCyPGPpTMeRL/7mqWo6ArzeX93Hslcu9YPAUowFdZ/deMs+vLlNiHCw=="
+      "firma": "8TJgssXp4sMbECulVgvfcSW/OujR48KrTK4Qj8fY1NJYzo+7kB9cpNP8qXt62VNID1ATELihtIw5wMRY/WmqDQ=="
     },
     {
       "id": "piratas",
