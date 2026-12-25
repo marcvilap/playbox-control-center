@@ -1018,28 +1018,29 @@
     },
     {
       "id": "doorsclosing",
-      "version": "0.7",
-      "code": 7,
+      "version": "0.8",
+      "code": 8,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.7/DoorsClosing-0.7.apk",
-        "sha256": "84de1a33692f92e879acc93d7a890c4c04f504a9a17d7fc2a970eb07f866503c",
-        "tam": 230163056,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8.apk",
+        "sha256": "1e4ac1beea9c7f1978e66e484afd33081b20d75b5e5c3d21d18f90301d758399",
+        "tam": 233991821,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.7/DoorsClosing-0.7.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.7/DoorsClosing-0.7.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.7/DoorsClosing-0.7.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.7/DoorsClosing-0.7-PC.zip",
-        "sha256": "c3864e2dc8d31730a68ed011284eb427eb0246df116f1eb2d803eb00a351a064",
-        "tam": 185614092,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8-PC.zip",
+        "sha256": "fe12c62a2d12cfdcf9bcd89b228aaa7ce97405c1230f7edc95b5c2cb1e9ff68f",
+        "tam": 189580409,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.7/DoorsClosing-0.7-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.7/DoorsClosing-0.7-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.8/DoorsClosing-0.8-PC.zip.parte02"
         ]
       },
-      "notas": "Teletransporte opcional, para probar la sala de 8 por 8 en poco espacio: joystick adelante para saltar y a los lados para girar. Sin gafas, con la tecla T. Viene apagado.",
+      "notas": "La galería se llena de trucos: trece retos para abrir lo bueno, y botín suelto que vale poco. Ahora puedes robar el saco a otro si no te mira, y las estatuas avanzan cuando nadie las ve. Estrena personaje: La Duquesa.",
       "juego": {
         "id": "doorsclosing",
         "nombre": "Doors Closing",
@@ -1137,7 +1138,7 @@
           }
         ]
       },
-      "firma": "owlBIy7XuxMZS4PX11gQxlwrThPK3v0O5ftirp026j1ZbMKscpPd4l6xRCfZDHq16tLs8LXn5uhmdeb3kqa1Dg=="
+      "firma": "GDtHgmj2bhz849u6sb0Mssnrf9h3TymRKOw4BgtZbWwNAxI/JcMAsNgRH3LGQJ5CmoFZA9+/B0tX+UrhFZv7AA=="
     },
     {
       "id": "feria",
