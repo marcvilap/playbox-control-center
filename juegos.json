@@ -1157,28 +1157,28 @@
     },
     {
       "id": "feria",
-      "version": "0.7",
-      "code": 7,
+      "version": "0.8",
+      "code": 8,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7.apk",
-        "sha256": "587c0d37fe573e7d7f16546bfcf9626933af1966d8397b687ed98207fc2111f9",
-        "tam": 196971041,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8.apk",
+        "sha256": "20dd7b1011b174eef7dd47ed739c581b94cc7d1fcc777c0ae2f069d6c840c23e",
+        "tam": 229308776,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7-PC.zip",
-        "sha256": "b4aa6dcbe0fb4e18b4f68d16d601df5c46d85425230800d2f6f6af3acbba2562",
-        "tam": 155308977,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8-PC.zip",
+        "sha256": "30c8e0d9d0ef23305ebdb89ba2beda019d90f27f4e9160772c69a9d17bb09f5b",
+        "tam": 187108329,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8-PC.zip.parte01"
         ]
       },
-      "notas": "La música ya suena; cielo de luna llena; el tablero de prueba queda solo para elegir la música",
+      "notas": "Diez atracciones nuevas: tartazos, camellos, pistolas de agua, topos, cable, globos, fotomatón, algodón, piñata y tren de la bruja. Desde aquí se elige cuáles salen",
       "juego": {
         "id": "feria",
         "nombre": "La Feria",
@@ -1204,19 +1204,6 @@
               "8 x 8 m"
             ],
             "defecto": "auto"
-          },
-          {
-            "clave": "casetas",
-            "nombre": "Casetas (si la sala es pequeña caben 4)",
-            "valores": [
-              "primeras",
-              "segundas"
-            ],
-            "etiquetas": [
-              "Canasta, latas, patitos y martillo",
-              "Corchos, aros, rana y ruleta"
-            ],
-            "defecto": "primeras"
           },
           {
             "clave": "teleport",
@@ -1260,10 +1247,257 @@
               "No"
             ],
             "defecto": "si"
+          },
+          {
+            "clave": "cambian",
+            "nombre": "Si eliges más de 8 casetas",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Van cambiando",
+              "Solo las 8 primeras"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "tartas",
+            "nombre": "Tartazos",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "camellos",
+            "nombre": "Camellos",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "agua",
+            "nombre": "Pistolas de agua",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "topos",
+            "nombre": "Aplasta topos",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "cable",
+            "nombre": "Cable loco",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "dardos",
+            "nombre": "Globos y dardos",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "foto",
+            "nombre": "Fotomatón",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "algodon",
+            "nombre": "Algodón de azúcar",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "canasta",
+            "nombre": "Canasta",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "corchos",
+            "nombre": "Tiro al corcho",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "latas",
+            "nombre": "Rompe latas",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "aros",
+            "nombre": "Aros",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "martillo",
+            "nombre": "Martillo",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "rana",
+            "nombre": "La rana",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "patitos",
+            "nombre": "Pesca patitos",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "ruleta",
+            "nombre": "Ruleta",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "pinata",
+            "nombre": "Piñata (en el centro)",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "bruja",
+            "nombre": "Tren de la bruja (en el centro)",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
           }
         ]
       },
-      "firma": "qF0s3Ck/ZLOj7Ug2b22aNm4E0j5a9TGINz0bnJ9CcjvblztltAKiISkFraO5cIuDLDH8/feh+5I3HNLZO8EmAg=="
+      "firma": "84oxoFg5UUDrsVcX7lpLH/a3azFuO1GFRbAuplG2OAhUusHBXJY7bitSjhmF59ateIk8PBRydsJMeY5UZOmODQ=="
     },
     {
       "id": "gallina",
