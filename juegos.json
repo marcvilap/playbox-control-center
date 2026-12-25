@@ -1183,28 +1183,28 @@
     },
     {
       "id": "feria",
-      "version": "0.6",
-      "code": 6,
+      "version": "0.7",
+      "code": 7,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.6/Feria-0.6.apk",
-        "sha256": "cd7ecd58c64f3bd783b83bc2c69ebe5b3658a07ec15b5ca16d3008c6434e4d7e",
-        "tam": 205668049,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7.apk",
+        "sha256": "587c0d37fe573e7d7f16546bfcf9626933af1966d8397b687ed98207fc2111f9",
+        "tam": 196971041,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.6/Feria-0.6.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.6/Feria-0.6.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.6/Feria-0.6.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.6/Feria-0.6-PC.zip",
-        "sha256": "e83aea8ae6f9b5283f34fcebd43bc98909537afb67c5096e8b6a24ac544b2dd5",
-        "tam": 164002453,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7-PC.zip",
+        "sha256": "b4aa6dcbe0fb4e18b4f68d16d601df5c46d85425230800d2f6f6af3acbba2562",
+        "tam": 155308977,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.6/Feria-0.6-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.6/Feria-0.6-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.7/Feria-0.7-PC.zip.parte01"
         ]
       },
-      "notas": "Tablero de prueba para elegir la luz, el cielo y la música dentro de La Feria",
+      "notas": "La música ya suena; cielo de luna llena; el tablero de prueba queda solo para elegir la música",
       "juego": {
         "id": "feria",
         "nombre": "La Feria",
@@ -1276,7 +1276,7 @@
           },
           {
             "clave": "selector",
-            "nombre": "Tablero de luz, cielo y música (prueba)",
+            "nombre": "Tablero de música (prueba)",
             "valores": [
               "si",
               "no"
@@ -1289,7 +1289,7 @@
           }
         ]
       },
-      "firma": "VQzXbBmpTKwqX25Dygnn5yHL6zPjwHVGC4IUFggc7+fFKm9f4aGU5FPblY/1w1KCS9XQVqHvCl8bCCMGIvMECQ=="
+      "firma": "qF0s3Ck/ZLOj7Ug2b22aNm4E0j5a9TGINz0bnJ9CcjvblztltAKiISkFraO5cIuDLDH8/feh+5I3HNLZO8EmAg=="
     },
     {
       "id": "gallina",
