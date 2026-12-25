@@ -909,26 +909,26 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.15",
-      "code": 15,
+      "version": "0.16",
+      "code": 16,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.15/Peluqueria-0.15.apk",
-        "sha256": "83f673df575032dd73eea1a63ff70c37ca70fdab2f38a3ef707ee5cef22a3714",
-        "tam": 118097690,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.16/Peluqueria-0.16.apk",
+        "sha256": "caab26801e4778bfe4fa7d91c27662ecc3a259cf0c034765fafee12b18ad02f7",
+        "tam": 124495982,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.15/Peluqueria-0.15.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.15/Peluqueria-0.15.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.16/Peluqueria-0.16.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.16/Peluqueria-0.16.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.15/Peluqueria-0.15-PC.zip",
-        "sha256": "1034c362c3f471c91d389710152bf08e74cb60332f7b2cd09d59af4a95e51648",
-        "tam": 75077636,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.16/Peluqueria-0.16-PC.zip",
+        "sha256": "b527ca2ea54460a6e9b9cea30088c7dafe35396398f6f5b0f77c822068b39f91",
+        "tam": 81273014,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.15/Peluqueria-0.15-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.16/Peluqueria-0.16-PC.zip.parte00"
         ]
       },
-      "notas": "Hora punta al final, con más gente, música más rápida y propina extra. Clientes con carácter: la que no para, el dormilón, el niño que se escapa y la indecisa. Trasquilones que se tapan con un lazo y tintes que se mezclan. Va más fluido.",
+      "notas": "La peluquera de la carátula ya está en el salón, en 3D. Al empezar, todas las chicas salen en fila con ella para compararlas; se sienta, se levanta, se lava la cabeza, se duerme, lee, toma café y baila.",
       "juego": {
         "id": "peluqueria",
         "nombre": "Olivia Style",
@@ -1012,10 +1012,23 @@
               "El de antes"
             ],
             "defecto": "sedoso"
+          },
+          {
+            "clave": "comparar",
+            "nombre": "Comparar chicas (prueba)",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí, al empezar",
+              "No"
+            ],
+            "defecto": "si"
           }
         ]
       },
-      "firma": "HFB2iuIbm3bx2V7VtN31NtYCk00wv/mzRE/bLk0LzOj/o/wPTURTpXJHiuhBfuVs8tNEkoAlTPQ5ciTrZ7OWDQ=="
+      "firma": "T8iU0v2i9k3mXgyoiOpLBZgqiLvCcD97M00qrC6thk9j5SF8PNYINjul6hc9FKQCkiSiP9dUBLOpydLj4tbyBg=="
     },
     {
       "id": "doorsclosing",
