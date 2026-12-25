@@ -908,26 +908,26 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.17",
-      "code": 17,
+      "version": "0.18",
+      "code": 18,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.17/Peluqueria-0.17.apk",
-        "sha256": "b672881e1b69a017f3bfdab64a9b60ecd9977eb7f5ab11e1c18d0bda757e1085",
-        "tam": 123518700,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.18/Peluqueria-0.18.apk",
+        "sha256": "6f0589352b8aa6b2fce6e2b2eb3b3d8f4f3765206fcc6236ece2db0ce10aa5bb",
+        "tam": 123760643,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.17/Peluqueria-0.17.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.17/Peluqueria-0.17.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.18/Peluqueria-0.18.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.18/Peluqueria-0.18.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.17/Peluqueria-0.17-PC.zip",
-        "sha256": "fb5c5bb3fcb4394354a1728516e59de4f0c061f39d7472c1d0f59740f9d6c5e5",
-        "tam": 80290615,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.18/Peluqueria-0.18-PC.zip",
+        "sha256": "6fe002d1f95299613f4ccc69812cac1e899fa6751605608cc87c7dcb82660fa4",
+        "tam": 80535289,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.17/Peluqueria-0.17-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.18/Peluqueria-0.18-PC.zip.parte00"
         ]
       },
-      "notas": "El salón y todas las herramientas, al estilo del póster: madera, granate y oro, espejos con bombillas, letrero de marquesina, butacas acolchadas y herramientas nuevas.",
+      "notas": "Clienta nueva: todas las clientas son la chica de la carátula, con su cara, gestos y el pelo que se corta, se tiñe y se lava. Fuera los personajes de antes y la fila para comparar.",
       "juego": {
         "id": "peluqueria",
         "nombre": "Olivia Style",
@@ -1011,23 +1011,10 @@
               "El de antes"
             ],
             "defecto": "sedoso"
-          },
-          {
-            "clave": "comparar",
-            "nombre": "Comparar chicas (prueba)",
-            "valores": [
-              "si",
-              "no"
-            ],
-            "etiquetas": [
-              "Sí, al empezar",
-              "No"
-            ],
-            "defecto": "si"
           }
         ]
       },
-      "firma": "6g76mcEDh7LN3Y1WUXaLTfPwYhWGSuflZ6XTQLyfgeFXxTx0pg+QcBJ5bjQmfg/UGpS8zZChViKO+CyyjL2pDg=="
+      "firma": "Po5edISlvPpxdPu9HZTZy5s+ptPCyf4gIV0ztDd2tHOJU5NXLpPKKIKamr9DoHFQLDa35FfH6A0PXwY9R47RBQ=="
     },
     {
       "id": "doorsclosing",
