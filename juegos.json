@@ -1501,26 +1501,26 @@
     },
     {
       "id": "gallina",
-      "version": "0.4",
-      "code": 4,
+      "version": "0.5",
+      "code": 5,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.4/Gallina-0.4.apk",
-        "sha256": "2973ac47934710b9b8e419d5af670165c42f710eac45917875e756780626d0f2",
-        "tam": 122500369,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.5/Gallina-0.5.apk",
+        "sha256": "702b9586cf14ff60314af74b55b95092452698378b043a8c4ec5d18cd1792eec",
+        "tam": 114259660,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.4/Gallina-0.4.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.4/Gallina-0.4.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.5/Gallina-0.5.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.5/Gallina-0.5.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.4/Gallina-0.4-PC.zip",
-        "sha256": "82554b3c70c3ab6711d3c57bc9c1bff1fe41d7e1f1f73fa995f98bab491ffd20",
-        "tam": 79894302,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.5/Gallina-0.5-PC.zip",
+        "sha256": "8d49c2fe31300522061cc6d881027f35dd86cdda5eb6a531060b9f61f5edc9f0",
+        "tam": 71836721,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.4/Gallina-0.4-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.5/Gallina-0.5-PC.zip.parte00"
         ]
       },
-      "notas": "Tobogán gigante de colores, laberinto hinchable, caída del globo con velocidad, peluche nuevo y gallina que grita. Arreglado: la gallina ya no se estira.",
+      "notas": "El bicho robado ya se despega; se baja andando del globo y se entra por la puerta del laberinto; decorado liso y horizonte nuevo",
       "juego": {
         "id": "gallina",
         "nombre": "Crazy Pollo",
@@ -1616,7 +1616,7 @@
           }
         ]
       },
-      "firma": "ch+VNQvCP4ojF3cB+scKmPh9Ti/h1Ath7Ol4Gcet52G/2TfXMLdF3ugIw0X3+E28uEIVtdSEMHb8ZlKL7zeuBQ=="
+      "firma": "SKteMLZ/RQDacC4nUsxjVCnjmeKuuYEi/Dsy2imip6ekq1wMXzaNzPftnlc44pxAz5ayIiRdt32k+8ENJr2eDg=="
     }
   ]
 }
