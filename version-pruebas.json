@@ -1,12 +1,12 @@
 {
-  "version": "0.9.106",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.106.exe",
-  "sha256": "a5eb2098d6af66942f15333e76a335213d540063e4963a6a3bdb57d43db20b98",
-  "firma": "Zy1RIgE/VBnW0VGOV7sCWrG7bSUlhWUGWzEIDMHuFURpLJJmru9JrXX1WJshK/Csg0Yine1u9BpbXvLK/DLACA==",
-  "notas": "Portada nueva de Crazy Pollo (antes Gallina Loca) en la lista de Juegos.",
+  "version": "0.9.107",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.107.exe",
+  "sha256": "5fd39a7ee61da00298ad455608f8bb1eeb28cfa45fe7ad297c13a4fc5e2f639c",
+  "firma": "XoystRjn4Ap3LfyvfAzzMn0LZRzC30oVJ/plLX4Ahw/7l5VtKWIzY+nDfqWz82DOjmo83inXMFH6Ok+XlFXhCg==",
+  "notas": "La Feria: elige qué atracciones salen, también en la sala de espera y con la feria en marcha.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.106-mac",
-    "sha256": "5db47982540a81ab8f14418f8681b1d9062faa8bc55d80ba2ac369ecaa269738",
-    "firma": "iztNoXncbEKm+VgWGPMsCthnjvOfhIGk/fe7vCuEhR8XnbHCFfZLO4JYBdQjvl31vTF4c30Ishqba4bXw13nBg=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.107-mac",
+    "sha256": "4ba99e701102b982ff39a41d0aa1c8d8c06705f6f880535c4a44b6f6e39bc7ab",
+    "firma": "6i3BTqGdcZkMR4ZMWFS59sXsyUhq/QQ3i2PwAtGJYH9h+LcYcYKIz3j8f5gCz6zr1bstpaeOchNf2mEOYvlJDQ=="
   }
 }
