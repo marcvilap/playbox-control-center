@@ -895,26 +895,26 @@
     },
     {
       "id": "peluqueria",
-      "version": "0.18",
-      "code": 18,
+      "version": "0.19",
+      "code": 19,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.18/Peluqueria-0.18.apk",
-        "sha256": "6f0589352b8aa6b2fce6e2b2eb3b3d8f4f3765206fcc6236ece2db0ce10aa5bb",
-        "tam": 123760643,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.19/Peluqueria-0.19.apk",
+        "sha256": "8b4bb2d61461d81834c1026c89ba6b4b079ee8435feaeb81ce9970545e597a32",
+        "tam": 128876866,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.18/Peluqueria-0.18.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.18/Peluqueria-0.18.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.19/Peluqueria-0.19.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.19/Peluqueria-0.19.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.18/Peluqueria-0.18-PC.zip",
-        "sha256": "6fe002d1f95299613f4ccc69812cac1e899fa6751605608cc87c7dcb82660fa4",
-        "tam": 80535289,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.19/Peluqueria-0.19-PC.zip",
+        "sha256": "86f4db9aa2866839c85fe7151bd0cb8a63eeaf348b852118f1b1e6708be36af7",
+        "tam": 85693038,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.18/Peluqueria-0.18-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/peluqueria/0.19/Peluqueria-0.19-PC.zip.parte00"
         ]
       },
-      "notas": "Clienta nueva: todas las clientas son la chica de la carátula, con su cara, gestos y el pelo que se corta, se tiñe y se lava. Fuera los personajes de antes y la fila para comparar.",
+      "notas": "Clienta nueva: la chica del pelo rosa con puntas turquesa de la carátula. Se turna con la de los rizos, llega con su melena puesta y pide otro color. Vaqueros, camiseta que cambia de color y zapatillas rosas.",
       "juego": {
         "id": "peluqueria",
         "nombre": "Olivia Style",
@@ -1001,7 +1001,7 @@
           }
         ]
       },
-      "firma": "Po5edISlvPpxdPu9HZTZy5s+ptPCyf4gIV0ztDd2tHOJU5NXLpPKKIKamr9DoHFQLDa35FfH6A0PXwY9R47RBQ=="
+      "firma": "FsEpHexsJHVrmrVv9QBeRECZAxNGZBx4FSrhAdv2RypbzmBLSa7eFeaF9HzCe3VtJ7D/hbU1Y5HjwFUnNPBeDA=="
     },
     {
       "id": "doorsclosing",
