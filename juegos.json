@@ -1005,29 +1005,29 @@
     },
     {
       "id": "doorsclosing",
-      "version": "0.11",
-      "code": 11,
+      "version": "0.12",
+      "code": 12,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.11/DoorsClosing-0.11.apk",
-        "sha256": "00d0f87f308dbbd73fbc793120fd756d5b8138cca5937b40da7356eb9324702e",
-        "tam": 265413278,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.12/DoorsClosing-0.12.apk",
+        "sha256": "5c4566eb16dc6864cb5b7e4d008f740a250c82093d06b9b16a6999c7a759eda4",
+        "tam": 269556914,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.11/DoorsClosing-0.11.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.11/DoorsClosing-0.11.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.11/DoorsClosing-0.11.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.12/DoorsClosing-0.12.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.12/DoorsClosing-0.12.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.12/DoorsClosing-0.12.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.11/DoorsClosing-0.11-PC.zip",
-        "sha256": "150b8310067b1315c1e872d3b5bee986b7d9900398c0d1acd92def4a15f828c7",
-        "tam": 221055590,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.12/DoorsClosing-0.12-PC.zip",
+        "sha256": "715eddab4d04823cc7eb2f549b791bdc13e61fcad20a3c74b9885bcc159949c8",
+        "tam": 225240070,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.11/DoorsClosing-0.11-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.11/DoorsClosing-0.11-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.11/DoorsClosing-0.11-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.12/DoorsClosing-0.12-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.12/DoorsClosing-0.12-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.12/DoorsClosing-0.12-PC.zip.parte02"
         ]
       },
-      "notas": "Entradilla nueva para quien no ha jugado nunca: se elige entre seis ladrones, una película de 38 segundos lo explica todo y se practica antes de subir (se puede quitar). Voces nuevas, música distinta en cada planta, la ciudad de noche desde el ascensor y un letrero grande con el dinero que falta.",
+      "notas": "El dinero que da cada truco se ve siempre, desde toda la sala. Cinco sacos nuevos. Fuera el taladro: la pantalla se enrolla y aparece el ascensor. Con la mesa de pruebas activada, al empezar se escuchan cinco voces y se elige saco.",
       "juego": {
         "id": "doorsclosing",
         "nombre": "Doors Closing",
@@ -1150,10 +1150,23 @@
               "No, ya saben jugar"
             ],
             "defecto": "si"
+          },
+          {
+            "clave": "pruebas",
+            "nombre": "Mesa de pruebas (voces y sacos)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí, para elegir"
+            ],
+            "defecto": "no"
           }
         ]
       },
-      "firma": "jCU7eggdHT7RhalwLo7XOFxpOv4KuHJeDUy0BXO7MliPdiZISxDYpdOLCMwszXyVsQjRUaxki2bzQbV6Qn/9AQ=="
+      "firma": "ajaZS7V0YWG5WudjhaeK/+JLvC3jr9S5cT+EBL3E03HxpkGxynzdv7umlgyXVjRM37dfTA/UEAL0PlmTcE1/DA=="
     },
     {
       "id": "feria",
