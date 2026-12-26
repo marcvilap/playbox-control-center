@@ -2,32 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "11.6",
-      "code": 107,
+      "version": "11.7",
+      "code": 108,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6.apk",
-        "sha256": "a70ad94bf0b1b007c1747157f98a7f54ea1d51f901873158a761d3815a424869",
-        "tam": 379415990,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7.apk",
+        "sha256": "213067f984f284eaf04625d6d8a31b7be8a177152efbe273f44ee2d131373a0a",
+        "tam": 377089402,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6.apk.parte03",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6.apk.parte04"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6-PC.zip",
-        "sha256": "464c39bc211b5e6e49e0f20c7fa90288afb0adc75e6c1248d614d0f084c2070e",
-        "tam": 338392235,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7-PC.zip",
+        "sha256": "dc678b98e838d57064e91e0c34fec9b7609a9320bd68399b498d2815edcb9fbb",
+        "tam": 336072269,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7-PC.zip.parte03"
         ]
       },
-      "notas": "Dos zombis nuevos con el estilo de la carátula: el oficinista y el del pijama atacan mezclados con los policías. También salen en la hamburguesería y otros sitios.",
+      "notas": "Cada zombi con su altura, entre 1,60 y 1,80. El sonido va por oleadas: calma, sirenas, truenos o campanas a lo lejos, algo cerca y silencio. Al reventarles la cabeza ya no queda una bola. Fuera el atril de pruebas.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -157,23 +156,10 @@
               "Ninguno"
             ],
             "defecto": "1"
-          },
-          {
-            "clave": "musica",
-            "nombre": "Atril de pruebas (altura y sonido)",
-            "valores": [
-              "si",
-              "no"
-            ],
-            "etiquetas": [
-              "Sí",
-              "No"
-            ],
-            "defecto": "si"
           }
         ]
       },
-      "firma": "NCEuJSbFumFVgHeKxHMnMFhoZBCGvl6WM7x3k+6HzYzbAbOC0toJo2PP/5iy48jT2DTxnEWjjtrTEghhY+dRAw=="
+      "firma": "lVf/Ac4yaiOcr0yQmKcJ3AvDAX79+jF95C6BYix396vnhEsAryHpcu/n9H5cggbFM84a2C1N+YL//fZXtLhRCg=="
     },
     {
       "id": "piratas",
