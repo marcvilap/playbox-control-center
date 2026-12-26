@@ -2,31 +2,32 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "11.5",
-      "code": 106,
+      "version": "11.6",
+      "code": 107,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5.apk",
-        "sha256": "c81f009675782edbce5d2983099d6578ee06727d55510f7d1c809ad1f822f4da",
-        "tam": 374458182,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6.apk",
+        "sha256": "a70ad94bf0b1b007c1747157f98a7f54ea1d51f901873158a761d3815a424869",
+        "tam": 379415990,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6.apk.parte03",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6.apk.parte04"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5-PC.zip",
-        "sha256": "c0e97b0f0451ce74b4c49db7cc0b899e31dc78043f64ea907eb8e06f5408d1fe",
-        "tam": 333460180,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6-PC.zip",
+        "sha256": "464c39bc211b5e6e49e0f20c7fa90288afb0adc75e6c1248d614d0f084c2070e",
+        "tam": 338392235,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.5/ZonaCero-11.5-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.6/ZonaCero-11.6-PC.zip.parte03"
         ]
       },
-      "notas": "Atril de pruebas en la plaza: seis alturas para los policías, que cambian al momento, y el sonido (casi silencio y sustos, ocho atmósferas o nada). Se empieza con 1,65 m y sustos.",
+      "notas": "Dos zombis nuevos con el estilo de la carátula: el oficinista y el del pijama atacan mezclados con los policías. También salen en la hamburguesería y otros sitios.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -172,7 +173,7 @@
           }
         ]
       },
-      "firma": "zT5W0e9G3KE35I0rsAhLEFVQYVMY2i/QLq517SnhMC3VORMFL0J88rSmB6enAiF79UjzAo6QNcI6xUiwjcenAA=="
+      "firma": "NCEuJSbFumFVgHeKxHMnMFhoZBCGvl6WM7x3k+6HzYzbAbOC0toJo2PP/5iy48jT2DTxnEWjjtrTEghhY+dRAw=="
     },
     {
       "id": "piratas",
