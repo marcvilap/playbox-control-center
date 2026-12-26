@@ -1,12 +1,12 @@
 {
-  "version": "0.9.107",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.107.exe",
-  "sha256": "5fd39a7ee61da00298ad455608f8bb1eeb28cfa45fe7ad297c13a4fc5e2f639c",
-  "firma": "XoystRjn4Ap3LfyvfAzzMn0LZRzC30oVJ/plLX4Ahw/7l5VtKWIzY+nDfqWz82DOjmo83inXMFH6Ok+XlFXhCg==",
-  "notas": "La Feria: elige qué atracciones salen, también en la sala de espera y con la feria en marcha.",
+  "version": "0.9.108",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.108.exe",
+  "sha256": "e121e27e82c305c5fe9f48dba667465bb7553a0deb1e92b6077d7ddb848e6069",
+  "firma": "URAPAFDV9jPTeo8bZ2aPYBELdOhmEj7I+UQqCk2NobHbqLeYE3Fw54V4sdvsKgv+jgTda4dAdsN2dp+1GpfMCQ==",
+  "notas": "Debajo de cada juego, qué trae cada versión. Los juegos se ponen en las gafas por wifi, sin enchufarlas, aunque se hayan reiniciado. Lleva dentro la app de las gafas 0.53.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.107-mac",
-    "sha256": "4ba99e701102b982ff39a41d0aa1c8d8c06705f6f880535c4a44b6f6e39bc7ab",
-    "firma": "6i3BTqGdcZkMR4ZMWFS59sXsyUhq/QQ3i2PwAtGJYH9h+LcYcYKIz3j8f5gCz6zr1bstpaeOchNf2mEOYvlJDQ=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.108-mac",
+    "sha256": "bd2f1d24705ac618e388e009be96e0564c03a173f45a9b4786c5d76ba5afffa2",
+    "firma": "WtsI7NWXEbNQ72B0d6o5hSn3ZaDj5vPk9fFydLHJCoxrCiKmnodKrFApw1XnpkCqjKKY+lWaqzVCg/HL8vtsAA=="
   }
 }

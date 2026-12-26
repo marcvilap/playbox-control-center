@@ -1,0 +1,1406 @@
+{
+ "juegos": {
+  "zonacero": [
+   {
+    "version": "11.7",
+    "code": 108,
+    "fecha": "2026-12-26",
+    "notas": "Cada zombi con su altura, entre 1,60 y 1,80. El sonido va por oleadas: calma, sirenas, truenos o campanas a lo lejos, algo cerca y silencio. Al reventarles la cabeza ya no queda una bola. Fuera el atril de pruebas."
+   },
+   {
+    "version": "11.6",
+    "code": 107,
+    "fecha": "2026-12-26",
+    "notas": "Dos zombis nuevos con el estilo de la carátula: el oficinista y el del pijama atacan mezclados con los policías. También salen en la hamburguesería y otros sitios."
+   },
+   {
+    "version": "11.5",
+    "code": 106,
+    "fecha": "2026-12-25",
+    "notas": "Atril de pruebas en la plaza: seis alturas para los policías, que cambian al momento, y el sonido (casi silencio y sustos, ocho atmósferas o nada). Se empieza con 1,65 m y sustos."
+   },
+   {
+    "version": "11.4",
+    "code": 105,
+    "fecha": "2026-12-25",
+    "notas": "Audio de miedo sin música: ocho atmósferas para probar en el atril de la plaza (se quita en PlayBox con «Selector de atmósfera»). Los efectos siguen callados."
+   },
+   {
+    "version": "11.3",
+    "code": 104,
+    "fecha": "2026-12-25",
+    "notas": "Solo suena la música (y las voces): los efectos están callados; vuelven con «Efectos de sonido». La música, más fuerte. Luna llena desde el principio, sin la niebla cerrada."
+   },
+   {
+    "version": "11.2",
+    "code": 103,
+    "fecha": "2026-12-25",
+    "notas": "Todos los zombis son ahora el policía, con sus muertes. Luz de luna llena fija. Atril provisional en la plaza para probar ocho músicas (se quita en PlayBox con «Selector de música»)."
+   },
+   {
+    "version": "11.1",
+    "code": 102,
+    "fecha": "2026-12-25",
+    "notas": "Atril provisional en la plaza para probar ocho luces (se quita en PlayBox con «Selector de luz»). La opción de policías ya llega al juego."
+   },
+   {
+    "version": "11.0",
+    "code": 101,
+    "fecha": "2026-12-25",
+    "notas": "Plaza nueva con el Cine Rex y la Zomburger, decorado nuevo en todo el juego, revólver corto con guante, y máquina de pedidos nueva con fotos y tique."
+   },
+   {
+    "version": "10.9",
+    "code": 100,
+    "fecha": "2026-12-24",
+    "notas": "El cine de la portada ya está en el juego: es la entrada nueva. A oscuras al empezar, y se enciende por partes al arrancar el generador."
+   },
+   {
+    "version": "10.8",
+    "code": 99,
+    "fecha": "2026-12-24",
+    "notas": "Ya no sale la X al acertar un tiro."
+   },
+   {
+    "version": "10.7",
+    "code": 98,
+    "fecha": "2026-12-24",
+    "notas": "El policía zombi, delante nada más empezar: se le puede disparar, suelta moco, le explota la cabeza y se hace humo."
+   },
+   {
+    "version": "10.6",
+    "code": 97,
+    "fecha": "2026-12-24",
+    "notas": "Policías zombis nuevos en la primera escena: cinco acabados numerados para elegir, detrás de ti al empezar. Cine con proyectores nuevos."
+   },
+   {
+    "version": "10.4",
+    "code": 95,
+    "fecha": "2026-12-22",
+    "notas": "Helicóptero por dentro y arnés nuevos, ciudad con más detalle, nubes y palomas reales, fantasma grande más difícil, peluches y recreativa que funcionan, mano y extintor nuevos."
+   },
+   {
+    "version": "10.3",
+    "code": 94,
+    "fecha": "2026-12-22",
+    "notas": "Seis escenas para elegir desde PlayBox, y las gafas entran siempre en la elegida. El teatro se puede pasar solo. Fantasmas nuevos y más fáciles de llevar al baúl. Música, disparos y recarga nuevos. Máquinas del vestíbulo jugables, montacargas y aseos nuevos."
+   },
+   {
+    "version": "10.1",
+    "code": 92,
+    "fecha": "2026-12-22",
+    "notas": "Siempre se ve a los compañeros: su silueta en los fundidos a negro, borde de color en la niebla y a oscuras, y a su altura de verdad. Avisos con fondo que no se pisan. El golpe ya no tapa la vista. Si una gafa se corta y vuelve, ve los mismos zombis que los demás y sigue con sus puntos. Y todo lo de la 10.0: escena final en helicóptero, corto en el cine, montacargas y teatro nuevos y azotea más ligera."
+   },
+   {
+    "version": "10.0",
+    "code": 91,
+    "fecha": "2026-12-22",
+    "notas": "Escena final nueva: el helicóptero sobrevuela la ciudad, los zombis se quedan viendo la película y la Torre Rex escribe los nombres del equipo. Corto propio en la pantalla del cine, montacargas y teatro nuevos, zombis más verdes, avisos de uno en uno, barras en vez de porcentajes. Azotea un 25 % más ligera. Arreglado: en el vestíbulo ya nadie se queda atascado y, si una gafa se reconecta, sus disparos vuelven a contar."
+   },
+   {
+    "version": "9.9",
+    "code": 90,
+    "fecha": "2026-12-11",
+    "notas": "Ciudad más variada (colores, torres escalonadas y de cristal, más tráfico y autobuses). Arnés nuevo: cógelo, se abre, póntelo en el pecho (clic y holograma). Subida con tirón. Cabina detallada con piloto y copilota. Película de verdad en la pantalla del final. Al acabar: «Gracias por jugar» y el juego se cierra."
+   },
+   {
+    "version": "9.8",
+    "code": 89,
+    "fecha": "2026-12-11",
+    "notas": "La ciudad de la azotea y de la huida, rehecha: una ciudad de verdad en estilo Polygon, con manzanas de pisos, torres de oficinas, calles con farolas, parques, coches que circulan con los faros encendidos y un horizonte de rascacielos, sin niebla."
+   },
+   {
+    "version": "9.7",
+    "code": 88,
+    "fecha": "2026-12-03",
+    "notas": "Almacén de los fantasmas ordenado: el centro queda libre y el atrezo va pegado a las paredes, todo en estilo low-poly. La reja brilla mientras la cierran los fantasmas."
+   },
+   {
+    "version": "9.6",
+    "code": 87,
+    "fecha": "2026-12-03",
+    "notas": "Final nuevo en la azotea: el rescate. Balizas y baliza dorada, un gancho, subida de uno en uno al helicóptero a 12 m, mano para entrar, cubrir desde arriba y el último izado entre todos."
+   },
+   {
+    "version": "9.5",
+    "code": 86,
+    "fecha": "2026-12-03",
+    "notas": "Planta de arriba nueva: el teatro de los fantasmas. Linterna en una mano y lazo en la otra; reja, tablón de uno en uno a 12 m, torno y el director. Entra por «4 · Teatro (prueba)»."
+   },
+   {
+    "version": "9.4",
+    "code": 85,
+    "fecha": "2026-12-02",
+    "notas": "Prueba de vértigo: «4 · Teatro (prueba)» es ahora la tramoya, pasarelas de tablones a 12 m sobre el escenario del viejo teatro."
+   },
+   {
+    "version": "9.3",
+    "code": 84,
+    "fecha": "2026-12-02",
+    "notas": "Prueba: un modelo hecho con Tripo (un corazón) en el suelo, al salir del montacargas en «4 · Teatro (prueba)»."
+   },
+   {
+    "version": "9.2",
+    "code": 83,
+    "fecha": "2026-12-02",
+    "notas": "Teatro (en obras): linterna antigua de asa con menos luz; la mano que la lleva no lleva pistola."
+   },
+   {
+    "version": "9.1",
+    "code": 82,
+    "fecha": "2026-12-02",
+    "notas": "En obras: la planta 4 pasa a ser un teatro abandonado. Para verlo directamente: Empieza en → 4 · Teatro (prueba). Terminada solo la primera estancia (cortinas y máscaras)."
+   },
+   {
+    "version": "9.0",
+    "code": 81,
+    "fecha": "2026-12-02",
+    "notas": "Quitada la habitación de los cables: de la escalera se sale directamente a la azotea."
+   },
+   {
+    "version": "8.9",
+    "code": 80,
+    "fecha": "2026-12-02",
+    "notas": "Pasillos nuevos: planta a oscuras con linternas, el suelo hundido que se cruza por un tablón o una cornisa, una puerta atrancada que se abre a empujones y una falsa salida."
+   },
+   {
+    "version": "8.8",
+    "code": 79,
+    "fecha": "2026-12-02",
+    "notas": "Los compañeros se ven con el personaje que eligieron en el espejo; si alguien lo cambia a media partida, los demás lo ven cambiar."
+   },
+   {
+    "version": "8.7",
+    "code": 78,
+    "fecha": "2026-12-02",
+    "notas": "Los compañeros se ven con el personaje que eligieron (brazos y cabeza siguen al jugador), ya no como un muñeco oscuro."
+   },
+   {
+    "version": "8.6",
+    "code": 77,
+    "fecha": "2026-12-02",
+    "notas": "Ya no sale gente atada que haya que salvar, ni en la calle ni en la sala"
+   },
+   {
+    "version": "8.5",
+    "code": 76,
+    "fecha": "2026-12-02",
+    "notas": "Ciudad de la azotea mucho más luminosa: fachadas azuladas con más ventanas encendidas, rótulos de neón, calles con farolas y coches abajo, cielo con resplandor en el horizonte y estrellas, luna con halo"
+   },
+   {
+    "version": "8.4",
+    "code": 75,
+    "fecha": "2026-12-02",
+    "notas": "Helicóptero con mucho más detalle por dentro: cuadernas y techo acolchado, asientos de lona con cinturones, red de carga, correas para agarrarse, botiquín, extintor, auriculares, cajas, torno de rescate y cabina de vuelo con relojes, palancas y luces"
+   },
+   {
+    "version": "8.3",
+    "code": 74,
+    "fecha": "2026-12-02",
+    "notas": "Montacargas nuevos: dos cabinas estrechas de 1 metro pegadas a los lados (5 personas cada una), con cuadro de mandos, extintor nuevo y entrada por todo el lado; se llaman con un botón verde grande en vez de con palancas. Más sitio para jugar en la sala"
+   },
+   {
+    "version": "8.2",
+    "code": 73,
+    "fecha": "2026-12-02",
+    "notas": "Montacargas: entrada marcada con flechas verdes y rótulo, luz dentro; a media subida se atasca, se va la luz y algo golpea el techo; al llegar, el pasillo está a oscuras y vuelve la luz a trompicones"
+   },
+   {
+    "version": "8.1",
+    "code": 72,
+    "fecha": "2026-12-02",
+    "notas": "Pasillos: después de la tarjeta hay un lector de retina que te escanea los ojos y pone tu nombre. Caseta: la puerta de la azotea no tiene corriente y hay que enchufar tres cables de colores con las manos"
+   },
+   {
+    "version": "8.0",
+    "code": 71,
+    "fecha": "2026-12-02",
+    "notas": "Azotea nueva: se ve la ciudad entera con la luna, cuatro balizas y una bengala que se manejan con las manos, música propia de la huida. Final nuevo: entras en el helicóptero, el piloto se gira y os felicita, y las noticias salen en la tele de la cabina"
+   },
+   {
+    "version": "7.8",
+    "code": 69,
+    "fecha": "2026-12-01",
+    "notas": "Reloj en la muñeca, más pequeño y con pulsera; la mano ya se ve en las salas oscuras"
+   },
+   {
+    "version": "7.7",
+    "code": 68,
+    "fecha": "2026-12-01",
+    "notas": "Sala: dianas en la película, cubos de palomitas para lanzar y zombi acomodador. Vestíbulo: joysticks de verdad en la recreativa, gancho jugable con oro y la mano aparece junto a las máquinas"
+   },
+   {
+    "version": "7.6",
+    "code": 67,
+    "fecha": "2026-12-01",
+    "notas": "Paso a la sala como en el cine (se apagan las luces y cuenta atrás), película Zombis en pijama a color en la pantalla y música de miedo en la sala"
+   },
+   {
+    "version": "7.5",
+    "code": 66,
+    "fecha": "2026-12-01",
+    "notas": "La pantalla grande del vestíbulo enseña la serie de colores; refresco (+40 de vida) y chuches (disparo doble 25 s) se compran con 20 de oro"
+   },
+   {
+    "version": "7.4",
+    "code": 65,
+    "fecha": "2026-12-01",
+    "notas": "Helados a elegir dentro de la nevera, Súper Mordisco jugable con el joystick, chuches junto a la oficina, columnas separadas de la barra, fuera tablón de sesiones, cuadros y carrito de palomitas de la sala, manivela de antes en el proyector"
+   },
+   {
+    "version": "7.3",
+    "code": 64,
+    "fecha": "2026-12-01",
+    "notas": "Gasolina en gotas, taquilla y máquinas mejor rotuladas, aseos con luz, todas las lámparas se rompen, nevera de helados con tapa, escoba y pulverizador que se usan, máquinas en la pared este, sin sofá ni salida, fuera de zona en negro con VE AQUÍ"
+   },
+   {
+    "version": "7.2",
+    "code": 63,
+    "fecha": "2026-12-01",
+    "notas": "Retoques tras la prueba: calle más ligera, pulsadores de las columnas arreglados, mostrador para ponerse detrás, máquinas y rótulos mejores, taquilla con taquillero, helado que se come, bombillas que se rompen, proyector y manivela nuevos, fusible más claro, palancas que funcionan con un solo jugador y telón de entrada con pliegues."
+   },
+   {
+    "version": "7.1",
+    "code": 62,
+    "fecha": "2026-12-01",
+    "notas": "Sala de cine: manivela del proyector para subir la señal al doble, fusible que se cambia con las manos, película que se quema y sala a oscuras, foco que frena a los zombis, telón que cae al disparar a los nudos dorados y sombra del helicóptero en el techo al enviar la señal."
+   },
+   {
+    "version": "7.0",
+    "code": 61,
+    "fecha": "2026-12-01",
+    "notas": "Vestíbulo lleno de detalles: recreativas, máquina de gancho que da peluches de zombi al acertar los colores, máquinas de refrescos y chuches, cartelera, sofá de espera, photocall y rastro de la huida. Al abrir la cerradura: apagón, todas las máquinas se encienden y llueven palomitas."
+   },
+   {
+    "version": "6.9",
+    "code": 60,
+    "fecha": "2026-12-01",
+    "notas": "Todo lo hace el jugador con sus manos (llave, maletero, palanca), mano junto a cualquier objeto, juego de colores en cuatro columnas, aseos, oficina y salida de emergencia a la vista, y gasolina con visor de llenado"
+   },
+   {
+    "version": "6.8",
+    "code": 59,
+    "fecha": "2026-12-01",
+    "notas": "Vestíbulo del cine rehecho con mucho más detalle: barra, máquina de palomitas, taquilla, columnas, portada de la sala y más"
+   },
+   {
+    "version": "6.7",
+    "code": 58,
+    "fecha": "2026-12-01",
+    "notas": "Más contraste al encender el generador, la puerta del cine avisa de cuándo se abre y no deja entrar antes, y susto dentro de la puerta giratoria"
+   },
+   {
+    "version": "6.6",
+    "code": 57,
+    "fecha": "2026-12-01",
+    "notas": "Cuenta atrás de la palanca que se ve y llega a cero, llave que se queda en la cerradura, pantalla de pedidos que responde mejor, mano al acercarte a las llaves y pecho que no tapa el suelo"
+   },
+   {
+    "version": "6.5",
+    "code": 56,
+    "fecha": "2026-12-01",
+    "notas": "Cuenta atrás de 5 s en la palanca de la puerta, mano corregida, arma 15 grados más baja y opción «Zombis: No» para probar la lógica"
+   },
+   {
+    "version": "6.4",
+    "code": 55,
+    "fecha": "2026-12-01",
+    "notas": "Efectos de la plaza: se hace la luz al arrancar el generador (farolas, cine, proyector y siluetas), helicóptero de Lola con bengala al empezar y la hamburguesa gigante cobra vida"
+   },
+   {
+    "version": "6.3",
+    "code": 54,
+    "fecha": "2026-12-01",
+    "notas": "Pantalla de pedidos nueva y junto a la puerta, mano en vez de pistola al manipular, gasolina y tirador más claros, puerta del cine bloqueada hasta que abre y personal trabajando en el Zomburger"
+   },
+   {
+    "version": "6.2",
+    "code": 53,
+    "fecha": "2026-12-01",
+    "notas": "Tótem de pedidos del Zomburger con fotos de cada producto"
+   },
+   {
+    "version": "6.1",
+    "code": 52,
+    "fecha": "2026-12-01",
+    "notas": "Zomburger: tótem de pedidos con pantalla táctil (comida, bebida, postre y PAGAR) en lugar del pulsador"
+   },
+   {
+    "version": "6.0",
+    "code": 51,
+    "fecha": "2026-12-01",
+    "notas": "El maletero se abre bien jugando en equipo (el bidón ya se puede coger) y el Zomburger se abre llamando al timbre de pedidos"
+   },
+   {
+    "version": "5.9",
+    "code": 50,
+    "fecha": "2026-12-01",
+    "notas": "Zomburger nuevo con mucho más detalle (fachada con toldo y bombillas, mascota gigante, poste con rótulo, interior de diner) y sin tienda de oro"
+   },
+   {
+    "version": "5.8",
+    "code": 49,
+    "fecha": "2026-12-01",
+    "notas": "Coche azul y coche de policía separados."
+   },
+   {
+    "version": "5.7",
+    "code": 48,
+    "fecha": "2026-12-01",
+    "notas": "El bidón del contenedor vuelve a su sitio. El del maletero sale al parachoques al abrirse."
+   },
+   {
+    "version": "5.6",
+    "code": 47,
+    "fecha": "2026-12-01",
+    "notas": "Los bidones se cogen sin salir del área de juego."
+   },
+   {
+    "version": "5.5",
+    "code": 46,
+    "fecha": "2026-12-01",
+    "notas": "Desde PlayBox la partida es la historia completa (llave, palanca, generador). El generador se ha movido junto al cine."
+   },
+   {
+    "version": "5.4",
+    "code": 45,
+    "fecha": "2026-12-01",
+    "notas": "Puerta giratoria del cine nueva."
+   },
+   {
+    "version": "5.3",
+    "code": 44,
+    "fecha": "2026-12-01",
+    "notas": "Paracaídas de los suministros nuevo."
+   },
+   {
+    "version": "5.2",
+    "code": 43,
+    "fecha": "2026-12-01",
+    "notas": "Helicóptero, caja de suministros, bidón, palanca y radio nuevos, hechos como piezas del pack."
+   },
+   {
+    "version": "5.1",
+    "code": 42,
+    "fecha": "2026-12-01",
+    "notas": "Al coger una herramienta suena y se nota en la mano."
+   },
+   {
+    "version": "5.0",
+    "code": 41,
+    "fecha": "2026-12-01",
+    "notas": "Generador, llave del coche y flechas del suelo nuevos, hechos como piezas del pack."
+   },
+   {
+    "version": "4.9",
+    "code": 40,
+    "fecha": "2026-11-30",
+    "notas": "Generador nuevo: se echa la gasolina por el embudo y se arranca tirando del cordón."
+   },
+   {
+    "version": "4.8",
+    "code": 39,
+    "fecha": "2026-11-30",
+    "notas": "Zombis solo con personas de Polygon. Aviso con huellas si te sales del área. Más calma para los retos. Impactos y pies de los zombis. Música nueva y más miedo, sin narrador. Helicóptero de suministros. Luces hasta el generador. Radio sin cable."
+   },
+   {
+    "version": "4.7",
+    "code": 38,
+    "fecha": "2026-11-30",
+    "notas": "En equipo (modo Horda) ya se puede elegir personaje. Cerradura del maletero integrada en el coche. El cañón de la pistola baja un poco más."
+   },
+   {
+    "version": "4.6",
+    "code": 37,
+    "fecha": "2026-11-30",
+    "notas": "Tu personaje ya no aparece delante de ti, se elige también disparando al muñeco, el arma se enfunda al coger una herramienta (etiqueta y luces de guía) y todos los zombis vuelven a ser de polígonos"
+   },
+   {
+    "version": "4.5",
+    "code": 36,
+    "fecha": "2026-11-30",
+    "notas": "Icono y pantalla de carga propios (sin el logo de Godot)"
+   },
+   {
+    "version": "4.4",
+    "code": 35,
+    "fecha": "2026-11-29",
+    "notas": "Cada zombi especial tiene su punto débil (gordo: la barriga que brilla; kamikaze: la bomba; bruto: la cabeza), barra de vida en los que aguantan, caída más natural, y el arco y la ballesta llegan en los primeros suministros."
+   },
+   {
+    "version": "4.3",
+    "code": 34,
+    "fecha": "2026-11-28",
+    "notas": "La llave entra del derecho en la cerradura y opción «Narrador: no» (más miedo: sin narrador, niebla cerrada al empezar y lo primero es escuchar la radio de la policía)."
+   },
+   {
+    "version": "4.2",
+    "code": 33,
+    "fecha": "2026-11-28",
+    "notas": "Los zombis salen siempre por un sitio lógico (puertas, fondo de la calle, laterales del escenario, pretil de la azotea), moteros solo en la calle, armas nuevas (ballesta y arco) y opción «Teletransporte» en PlayBox. Incluye la 4.0 (llave pequeña, espejo nítido, efectos al matar)."
+   },
+   {
+    "version": "4.0",
+    "code": 31,
+    "fecha": "2026-11-28",
+    "notas": "La llave del coche tiene el tamaño de una llave de verdad; el espejo se ve nítido y con tu personaje iluminado; al matar a un zombi hay aro en el suelo, puntos con rebote, monedas que vuelan a ti, estrellas en los tiros a la cabeza y vibración. Incluye la 3.9 (el cañón baja 14° respecto al mando)."
+   },
+   {
+    "version": "3.8",
+    "code": 29,
+    "fecha": "2026-11-28",
+    "notas": "La aventura con retos (llave, palanca, radio del coche patrulla, tráiler y figura gigante en el vestíbulo, público en la sala de cine), hordas con mejor ritmo y zombis que rodean los obstáculos."
+   },
+   {
+    "version": "2.2",
+    "code": 13,
+    "fecha": "2026-11-26",
+    "notas": "Menos tirones: ya no hay parones cada pocos segundos, lo que se cargaba en plena partida (zombis, voces, armas) se carga en el menú y el final con el informativo pesa menos en las gafas. Al acabar, «Qué pasó» dice el rendimiento de cada pantalla."
+   },
+   {
+    "version": "2.1",
+    "code": 12,
+    "fecha": "2026-11-26",
+    "notas": "Reloj de muñeca nuevo: anillo de vida, tiempo que queda, latido que se acelera con poca vida, munición y puntos; se ilumina al mirarlo."
+   },
+   {
+    "version": "2.0",
+    "code": 11,
+    "fecha": "2026-11-26",
+    "notas": "El área de juego sale donde dice el mapa de PICO, como en VEX, Hero Zone y SpawnPoint: el juego usa el espacio «suelo» que pide PICO y coloca el cruce en el origen del mapa, mirando a su dirección hacia delante. En «Ver el área (prueba)», una cruz y una flecha blancas marcan el origen y esa dirección."
+   },
+   {
+    "version": "1.9",
+    "code": 10,
+    "fecha": "2026-11-26",
+    "notas": "Si al abrirse no encuentra PlayBox, lo sigue buscando (y le manda el resultado y la calibración cuando lo encuentra). Sin el falso «se ha perdido el servidor» al acabar en equipo."
+   },
+   {
+    "version": "1.8",
+    "code": 9,
+    "fecha": "2026-11-26",
+    "notas": "El juego aprende solo cómo está girada la sala respecto a PICO mientras el jugador camina (unos 20 pasos) y coloca el área donde están las paredes de verdad. Lo apunta en «Qué pasó»."
+   },
+   {
+    "version": "1.7",
+    "code": 8,
+    "fecha": "2026-11-26",
+    "notas": "Opción «Ver el área (prueba)»: pinta en el suelo un cuadrado de 8 x 8 m, el cruce y el límite de PICO"
+   },
+   {
+    "version": "1.6",
+    "code": 7,
+    "fecha": "2026-11-26",
+    "notas": "Sin teletransporte ni giro con el joystick en las partidas en equipo: el cruce no se mueve de la sala"
+   },
+   {
+    "version": "1.5",
+    "code": 6,
+    "fecha": "2026-11-26",
+    "notas": "El cruce encaja con el límite de la sala que da PICO"
+   },
+   {
+    "version": "1.4",
+    "code": 5,
+    "fecha": "2026-11-26",
+    "notas": "El cruce encaja con la sala real y los compañeros salen donde están"
+   },
+   {
+    "version": "1.3",
+    "code": 4,
+    "fecha": "2026-11-23",
+    "notas": "Zona Cero en equipo completo: historia, jefe, vehículos, premios, ver en la tele"
+   }
+  ],
+  "piratas": [
+   {
+    "version": "2.14",
+    "code": 24,
+    "fecha": "2026-12-24",
+    "notas": "Nombres que se leen desde el otro barco, salvavidas para rescatar al compañero que cae al agua y el capitán ayuda a quien se pierde."
+   },
+   {
+    "version": "2.13",
+    "code": 23,
+    "fecha": "2026-12-24",
+    "notas": "Los animales del mar no atraviesan nada, los tumbados salen volando, catapulta maciza, explicación al empezar y una zona para cada equipo"
+   },
+   {
+    "version": "2.12",
+    "code": 22,
+    "fecha": "2026-12-23",
+    "notas": "Animales del fondo marino nuevos: ballena con su cría, tiburón martillo, pulpo, morena, tortuga, mantas, medusas y peces de colores"
+   },
+   {
+    "version": "2.11",
+    "code": 21,
+    "fecha": "2026-12-23",
+    "notas": "Tridente con cuenta atrás, flechas nuevas, vida en la bodega, fondo marino nuevo y arreglado el agujero negro de los boquetes"
+   },
+   {
+    "version": "2.10",
+    "code": 20,
+    "fecha": "2026-12-23",
+    "notas": "Todo se rompe donde le das: madera, velas, cristales y hasta el cajón de las balas. La bodega es enorme por los dos lados, con cárcel, y se inunda entera. El tentáculo te tumba si te pilla debajo. Más loros, agua de verdad en el cubo, carteles nuevos y una boca del kraken que da miedo."
+   },
+   {
+    "version": "2.9",
+    "code": 19,
+    "fecha": "2026-12-23",
+    "notas": "El kraken de tu equipo brilla por dentro y dura 35 segundos. La bodega sigue y sigue detrás de la reja. Fiesta para el equipo que gana, con música y cohetes. Balas redondas otra vez y la catapulta ya no se traga la bala al pasar."
+   },
+   {
+    "version": "2.8",
+    "code": 18,
+    "fecha": "2026-12-23",
+    "notas": "Si te sales del barco, la pantalla se queda en negro y te lleva a un punto verde. Opción nueva «Equipos: al azar», con sorteo y un sitio para cada uno. Arreglado: jugando varios con gafas, todos salían en el equipo rojo."
+   },
+   {
+    "version": "2.7",
+    "code": 17,
+    "fecha": "2026-12-23",
+    "notas": "El casco revienta donde das, y si le das a alguien queda fuera 5 segundos y sale quién ha sido. El kraken se pinta del color del equipo que lo tiene y avisa cuando se suelta. El tridente se ve cargar. Ya no se quedan dos ballestas en las manos: A o X cambia de mano, B o Y suelta. Piratas nuevos, tocados por el mar."
+   },
+   {
+    "version": "2.6",
+    "code": 16,
+    "fecha": "2026-12-22",
+    "notas": "Barco nuevo: dos cañones y la catapulta en medio, las balas enfrente junto al loro, el tridente dentro del camarote de la puerta roja, el loro se posa en tu guante y lo lanzas, y la bodega con la cárcel del esqueleto y el barril del tiburón. Puedes cambiar de arma sin soltarla antes. Sin timón ni arco."
+   },
+   {
+    "version": "2.5",
+    "code": 15,
+    "fecha": "2026-12-22",
+    "notas": "Barco nuevo por dentro: templete del tridente, montacargas que gira, pasillo en curva y dos salas abajo. Arco a dos manos arreglado. El tentáculo cae con peso, boca nueva del kraken, cañones con agujero de verdad, nido para el loro y las palomas, y tiburón, tridente, suelo roto, tesoro, islas y fondo marino mejorados."
+   },
+   {
+    "version": "2.4",
+    "code": 14,
+    "fecha": "2026-12-22",
+    "notas": "Entra en la partida también con la wifi lenta. Mano con guante, madera nueva, tentáculos que caen de verdad y no tapan al kraken, poleas en el montacargas, tridente y arma especial mejor explicados, catapulta que gira más"
+   },
+   {
+    "version": "2.3",
+    "code": 13,
+    "fecha": "2026-12-22",
+    "notas": "Mecha en los cañones, catapulta, foso del tiburón, tridente tras la puerta roja, arco a dos manos, ascensor con vistas, esqueletos y hundimiento nuevo"
+   },
+   {
+    "version": "2.2",
+    "code": 12,
+    "fecha": "2026-12-22",
+    "notas": "Si una gafa se corta y vuelve a mitad de partida, sigue en su barco y con sus puntos (antes no podía hacer nada más). Quien llega tarde entra donde falta gente. La niebla ya no tapa la propia cubierta y hay consejos en el marcador. Y todo lo de la 2.0: personajes y armas nuevos, tres asaltos, andanada, timón, cubo, órdenes del capitán, kraken aliado y medallas."
+   },
+   {
+    "version": "2.1",
+    "code": 11,
+    "fecha": "2026-12-22",
+    "notas": "La bomba de niebla ya no tapa la propia cubierta: siempre se ve a los compañeros. Consejos en el marcador, un solo capitán a bordo y menos astillas a la cara. El juego mide cómo va en cada gafa, lo apunta en PlayBox y quita adornos solo si no llega. Y todo lo de la 2.0: personajes y armas nuevos, tres asaltos, andanada, timón, cubo, órdenes del capitán y medallas."
+   },
+   {
+    "version": "2.0",
+    "code": 10,
+    "fecha": "2026-12-22",
+    "notas": "Todo nuevo: seis piratas, animales, kraken, cañones y armas esculpidos de cero; el capitán habla y explica el juego. Tres asaltos al mejor (calma, tormenta y kraken; el último vale doble), andanada de tres cañones, palos y camarotes que se rompen, órdenes del capitán, kraken aliado, timón para esquivar, cubo de agua, relevo a mitad de partida y una medalla para cada jugador. Las armas llegan poco a poco. Arreglada la tarjeta de los cañones que salía en gris."
+   },
+   {
+    "version": "1.1",
+    "code": 9,
+    "fecha": "2026-12-22",
+    "notas": "Tarjetas con dibujos que explican cada arma y cada tarea, una mano que enseña el gesto, el arco se dispara también con una sola mano, arco y ballesta dan a todo lo que vuela, puntería corregida y el kraken se puede enfadar contra el otro barco."
+   },
+   {
+    "version": "1.0",
+    "code": 8,
+    "fecha": "2026-12-21",
+    "notas": "La Furia del Kraken (antes Batalla Pirata): barcos, mar, kraken, música y sonido nuevos; palomas y ballesta, garfio, racha, catalejo, bomba de achique y cañón giratorio. Teletransporte activado para probar."
+   },
+   {
+    "version": "0.7",
+    "code": 7,
+    "fecha": "2026-11-30",
+    "notas": "Icono y pantalla de carga propios (sin el logo de Godot)"
+   },
+   {
+    "version": "0.6",
+    "code": 6,
+    "fecha": "2026-11-28",
+    "notas": "Cuatro galeones fondeados alrededor de la batalla (el barco hecho con Magnific), que flanquean al barco rival."
+   },
+   {
+    "version": "0.5",
+    "code": 5,
+    "fecha": "2026-11-28",
+    "notas": "La sala se parte en cuatro pistas (cubierta y bodega de cada barco, sin compartir suelo), montacargas pasante y más lento, bala de fuego y bomba de niebla. Sin probar aún en las gafas."
+   },
+   {
+    "version": "0.4",
+    "code": 4,
+    "fecha": "2026-11-28",
+    "notas": "Moverse por el barco con el joystick (izquierdo: saltar; derecho: girar), para salas pequeñas o jugando solo. Sin probar aún en las gafas."
+   },
+   {
+    "version": "0.3",
+    "code": 3,
+    "fecha": "2026-11-28",
+    "notas": "Dos pisos (cubierta arriba y bodega bajo el agua abajo) con montacargas, arco contra el loro bomba y arpón contra el tiburón bomba. Sin probar aún en las gafas."
+   },
+   {
+    "version": "0.2",
+    "code": 2,
+    "fecha": "2026-11-28",
+    "notas": "Loro bomba y tiburón bomba (armas especiales que llegan cada 40 s) y nivel nuevo «Bajo el agua». Sin probar aún en las gafas."
+   },
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-11-28",
+    "notas": "Juego nuevo: Batalla Pirata. Dos equipos, cada uno en su barco: cañones, tablas, tormenta y kraken. Primera versión, sin probar aún en las gafas."
+   }
+  ],
+  "micromacro": [
+   {
+    "version": "1.67.13",
+    "code": 89,
+    "fecha": "2026-12-14",
+    "notas": "Expedición al volcán (kit 41): paisajes de 360° nuevos, con el mismo volcán desde el campamento hasta el final y sin el corte vertical. Se llega a la cámara de magma sin cortes: el ascensor baja por la chimenea, y en la huida se sube por la misma. Dron guía con cara. Estación de muestras nueva. En la alarma, la antena sola en el centro, con ruido y flecha en el suelo cuando viene una bola de lava. Lengua de lava sin tiras rectas; el agua de la manguera hace vapor y enfría donde toca. Sin el haz de luz azul. En todos los kits, el reloj de la muñeca muestra el tiempo que lleváis de experiencia."
+   },
+   {
+    "version": "1.67.12",
+    "code": 88,
+    "fecha": "2026-12-14",
+    "notas": "Expedición al volcán (kit 41): dos pruebas nuevas de moverse por toda la sala, «Las columnas» (cruzar la lava por columnas de basalto antes de que se hundan) y «Caza temblores» (ponerse encima de la placa encendida cuando pasa la onda P o la S). Manguera de bomberos con chorro, gotas y vapor; el agua enfría la lava donde cae. La lava de la erupción avanza por lenguas, a tirones. Los compañeros simulados ahora juegan. Sala de 8 × 8: suelos, ascensor, pozo y campamento a medida."
+   },
+   {
+    "version": "1.67.11",
+    "code": 87,
+    "fecha": "2026-12-14",
+    "notas": "Expedición al volcán (kit 41): tiendas con el interior encendido y material de campamento. Una perforadora saca las muestras de roca. Cielo del pozo con estrellas de verdad. Lava nueva con placas a la deriva y cascadas que salpican. Un robot volador hace de guía en lugar de Mida. Palanca arreglada, un solo letrero a la vez y esporas de liquen."
+   },
+   {
+    "version": "1.67.10",
+    "code": 86,
+    "fecha": "2026-12-14",
+    "notas": "Expedición al volcán (kit 41): campamento de noche nuevo con el volcán en 360°. Ascensor con suelo de cristal, sin valla. Capas del pozo con roca real. Cartel de ayuda siempre a la vista. Casco con visera y linterna. Palanca, termómetro, sensores, sirena y radio rehechos."
+   },
+   {
+    "version": "1.67.9",
+    "code": 85,
+    "fecha": "2026-12-13",
+    "notas": "Expedición al volcán (kit 41): dos juegos nuevos, proteger la antena de las bolas de lava y el suelo que se rompe. Bajada por las capas con paradas y muestras de roca. Final en tres etapas (1, 10 y 100 años) con paisajes nuevos, cascadas y lava que fluyen y cristales más reales."
+   },
+   {
+    "version": "1.67.8",
+    "code": 84,
+    "fecha": "2026-12-12",
+    "notas": "Kit 41 «Expedició al volcà»: expedició de 25-30 min en nou capítols (casc, baixada, termòmetre, sensors, sirena i ràdio, bombes de lava, mànega, llavors) amb veus en castellà."
+   },
+   {
+    "version": "1.67.7",
+    "code": 83,
+    "fecha": "2026-12-12",
+    "notas": "Viaje con el magma: fondo de 360° de la cámara magmática, trozos de cristal que salen disparados, datos de los minerales, 4 grietas con explicaciones, piedra pómez que flota y una cuarta pregunta."
+   },
+   {
+    "version": "1.67.6",
+    "code": 82,
+    "fecha": "2026-12-12",
+    "notas": "Nuevo juego 40 · Viaje con el magma: cómo funciona un volcán de abajo arriba (cámara magmática, obsidiana, botella de refresco y gases, subida reventando burbujas, erupción y preguntas) en una cueva gigante sobre un abismo de lava."
+   },
+   {
+    "version": "1.67.5",
+    "code": 81,
+    "fecha": "2026-12-12",
+    "notas": "Volcán: indicaciones en holograma (marca el objeto y dice qué hacer) y teletransporte de prueba (señalar con el dedo y cerrar el puño, o joystick)."
+   },
+   {
+    "version": "1.67.4",
+    "code": 80,
+    "fecha": "2026-12-12",
+    "notas": "Nuevo juego 39 · Dentro del Volcán: romper cristales y llevarlos a su cazuela, tapar grietas de lava con rocas, subir en el montacargas y ver la erupción desde fuera. Voces en castellano."
+   },
+   {
+    "version": "1.67.3",
+    "code": 79,
+    "fecha": "2026-12-11",
+    "notas": "Juego del corazón rehecho: Pau y su energía, carteles grandes, reacciones al tocar y voces en castellano"
+   },
+   {
+    "version": "1.67.2",
+    "code": 78,
+    "fecha": "2026-12-11",
+    "notas": "Juego del corazón con panel de guía nuevo y latido más claro; arreglado el APK (la 1.67.1 salió sin OpenXR y no arrancaba en VR)"
+   },
+   {
+    "version": "1.67.1",
+    "code": 77,
+    "fecha": "2026-12-11",
+    "notas": "Jugar con las manos: guantes nuevos (mano de guante de verdad, grafito con brillo y un aro de luz en el puño) que siguen cada dedo; el reloj vuelve a la muñeca y los objetos se cogen igual que con los mandos."
+   },
+   {
+    "version": "1.67.0",
+    "code": 76,
+    "fecha": "2026-12-11",
+    "notas": "Minijuego nuevo 38 · Dentro del Corazón (hiperrealista): los niños son glóbulos rojos dentro de un corazón de verdad; lo hacen latir apretando el músculo cuando llega la chispa eléctrica, cierran una válvula con las cuerdas tendinosas, llevan la sangre a los pulmones y a la aorta, ven subir el pulso al correr y al final ven el corazón entero desde fuera (con un vídeo de prueba de una doctora). Y se puede jugar con las manos, sin mandos: al soltar los mandos aparecen unos guantes; pellizcar o cerrar el puño es agarrar."
+   },
+   {
+    "version": "1.66.4",
+    "code": 75,
+    "fecha": "2026-12-11",
+    "notas": "Cuerpo humano (kit 17): ahora se juega dentro de un corazón realista: paredes de músculo húmedo que laten, válvula mitral que se abre y se cierra con el latido, glóbulos rojos circulando y, en la salida de la aorta, un vídeo real de la sangre viajando por la arteria, integrado en el paisaje."
+   },
+   {
+    "version": "1.66.3",
+    "code": 74,
+    "fecha": "2026-12-10",
+    "notas": "Planetas: fase nueva de Rotación (cada planeta gira sobre su eje inclinado real; encontrar el que rueda tumbado, Urano, y el que gira al revés, Venus; cartel con lo que tarda cada uno en dar una vuelta)."
+   },
+   {
+    "version": "1.66.2",
+    "code": 73,
+    "fecha": "2026-12-10",
+    "notas": "Pared de seguridad con la medida real del área de PICO (en salas alargadas cortaba los minijuegos); en Planetas, el lanzador señalado con cartel y aro, y la instrucción más clara."
+   },
+   {
+    "version": "1.66.1",
+    "code": 72,
+    "fecha": "2026-12-08",
+    "notas": "Jugadores bien colocados en las partidas en equipo (mapa compartido de PICO, sin joystick ni recalibrado); latas del kit 28 fuera de las peanas."
+   },
+   {
+    "version": "1.66.0",
+    "code": 71,
+    "fecha": "2026-12-07",
+    "notas": "Efecto wow al final de cada minijuego: un momento espectacular que provocan los propios niños con un gesto (tocar, tirar de una palanca, saltar, dar una palmada, soplar…)."
+   },
+   {
+    "version": "1.65.0",
+    "code": 70,
+    "fecha": "2026-12-07",
+    "notas": "Ventanales en Cazadores de Luz (se ven las sierras, la ciudad y las estrellas); decorado de verdad en los interiores: taller eléctrico (Chispa Humana), vaso sanguíneo con glóbulos y luz que late (Viaje por el Cuerpo) y fábrica de robótica con brazos robot y pantallas (Programa a Bolt)."
+   },
+   {
+    "version": "1.64.0",
+    "code": 69,
+    "fecha": "2026-12-07",
+    "notas": "Fondos nuevos en 14 escenarios (sierras, nubes, pájaros, niebla; carteles y plantas en la fábrica de clones y el laboratorio) y el haz de luz del siguiente paso en todos los minijuegos."
+   },
+   {
+    "version": "1.63.0",
+    "code": 68,
+    "fecha": "2026-12-07",
+    "notas": "Guía más clara para los pequeños en todos los retos (la mano enseña también los gestos, como levantar la mano o soplar, y una luz marca adónde llevar lo que se coge) y paisajes nuevos en ocho minijuegos (montañas, pueblos, nubes, pájaros y niebla en Balanza, Volcán, Puentes y Reciclaje; moléculas que flotan en Moléculas; polvo de luz en Clones, Gigantes y Laboratorio). Más detalle en el patio de la Recta Gigante (escuela, canasta, bancos, valla) y en la casa del Plato del Bienestar (nevera, estante, reloj y Nil con brazos y piernas)."
+   },
+   {
+    "version": "1.62.0",
+    "code": 67,
+    "fecha": "2026-12-06",
+    "notas": "Escenarios más bonitos (paisajes lejanos con montañas, pueblos, nubes y pájaros en los kits 28 a 37; hierba con viento y hormigas nuevas en el kit 2; cueva mágica con murciélagos nuevos en el kit 12) y guía para los pequeños en todos los minijuegos (una mano enseña qué hacer al empezar cada reto, flechas sobre lo que se puede coger y ayuda si nadie se mueve en 15 s)."
+   },
+   {
+    "version": "1.61.0",
+    "code": 66,
+    "fecha": "2026-12-06",
+    "notas": "Aula de bienvenida nueva («Observatorio de los mundos»: llegada con luces, ventanas a los mundos de los minijuegos, nombres de los niños, portal hacia cada juego) y listas de sesión desde PlayBox (los minijuegos de la lista se encadenan solos pasando por el aula)."
+   },
+   {
+    "version": "1.60.0",
+    "code": 65,
+    "fecha": "2026-12-06",
+    "notas": "Kit 28 «La Feria de los Datos» rehecho (tómbola: girar el bombo y lanzar los votos al embudo, martillo de feria para la moda, torres de latas que se tambalean para la media). Con esto, los kits 28 a 37 ya tienen mundo y mecánica propios."
+   },
+   {
+    "version": "1.59.0",
+    "code": 64,
+    "fecha": "2026-12-06",
+    "notas": "Minijuegos 29 «El Mapa Gigante», 32 «La Feria de la Suerte» y 33 «La Recta Gigante» rehechos con mundo y mecánica propios."
+   },
+   {
+    "version": "1.58.0",
+    "code": 63,
+    "fecha": "2026-12-06",
+    "notas": "Minijuegos 30 «Enciende la Ciudad» y 31 «La Plaza Decide» rehechos con mundo y mecánica propios."
+   },
+   {
+    "version": "1.57.0",
+    "code": 62,
+    "fecha": "2026-12-06",
+    "notas": "Los minijuegos 34 «El Taller de Inventos» y 35 «La Gota Viajera» rehechos con mundo y mecánica propios (vivir las cinco fases del proyecto de diseño con prueba de una semana en un minuto; ser el sol, el viento y el frío del ciclo del agua, tapar fugas y proteger el pueblo del cambio climático)."
+   },
+   {
+    "version": "1.56.0",
+    "code": 61,
+    "fecha": "2026-12-06",
+    "notas": "Los minijuegos 36 «El Plato del Bienestar» y 37 «El Barrio que Funciona» rehechos con mundo y mecánica propios (cocinar con gestos, un día en un minuto, emociones de Nil; cadena del pan con molino y horno, impuestos que construyen el barrio, mercado con huella)."
+   },
+   {
+    "version": "1.55.0",
+    "code": 60,
+    "fecha": "2026-12-06",
+    "notas": "Dos minijuegos nuevos de Coneixement del Medi: 36 «El Plato del Bienestar» (alimentación equilibrada, hábitos de bienestar, emociones) y 37 «El Barrio que Funciona» (sectores económicos, impuestos, consumo responsable)."
+   },
+   {
+    "version": "1.54.0",
+    "code": 59,
+    "fecha": "2026-12-06",
+    "notas": "Dos minijuegos nuevos: 34 «El Taller de Inventos» (diseño y tecnología) y 35 «La Gota Viajera» (agua y clima)."
+   },
+   {
+    "version": "1.53.0",
+    "code": 58,
+    "fecha": "2026-12-06",
+    "notas": "Dos minijuegos nuevos de Matemáticas: 32 «La Feria de la Suerte» (azar y probabilidad) y 33 «La Recta Gigante» (números hasta 10.000, fracciones, decimales y porcentajes, estimación)."
+   },
+   {
+    "version": "1.52.0",
+    "code": 57,
+    "fecha": "2026-12-06",
+    "notas": "Dos juegos nuevos del currículo: «Enciende la Ciudad» (energía: fuentes renovables y no renovables, centrales, ahorro) y «La Plaza Decide» (instituciones, recuento de una votación, normas justas)."
+   },
+   {
+    "version": "1.51.0",
+    "code": 56,
+    "fecha": "2026-12-06",
+    "notas": "Minijuego nuevo 29 «El Mapa Gigante» (territorio de Cataluña: capitales, paisajes y población) y nombres divertidos en el selector de minijuego."
+   },
+   {
+    "version": "1.50.0",
+    "code": 55,
+    "fecha": "2026-12-06",
+    "notas": "Tamaño de sala: en salas grandes los escenarios se reparten por todo el espacio. Aula de bienvenida antes de cada minijuego (se lanza desde PlayBox). Minijuego nuevo 28 · Fira de les Dades (estadística, 8-12). Arreglado el botón de pista en las gafas."
+   },
+   {
+    "version": "1.49.0",
+    "code": 54,
+    "fecha": "2026-12-06",
+    "notas": "Ningún objeto atraviesa a otro en ningún minijuego (revisión automática a 0); hormigas y piedras ya no salen dentro de montículos ni rocas."
+   },
+   {
+    "version": "1.48.0",
+    "code": 53,
+    "fecha": "2026-12-05",
+    "notas": "Nombre nuevo provisional, pantalla de inicio e icono nuevos; la Mida ya no queda atravesada por plantas ni decorado; revisión automática de objetos que se atraviesan."
+   },
+   {
+    "version": "1.47.0",
+    "code": 52,
+    "fecha": "2026-12-05",
+    "notas": "Sin el recuadro negro en medio de la vista (la tarea va en el bocadillo de Mida y en el reloj); con PlayBox 0.9.76, mandos del monitor, informe al acabar y rendimiento por reto; área de juego desde el límite de PICO"
+   },
+   {
+    "version": "1.46.0",
+    "code": 51,
+    "fecha": "2026-12-05",
+    "notas": "El reloj de la muñeca con la orientación de un reloj de verdad (dorso de la muñeca, 12 hacia fuera, corona hacia la mano)"
+   },
+   {
+    "version": "1.45.0",
+    "code": 50,
+    "fecha": "2026-12-05",
+    "notas": "Reloj de muñeca nuevo (se enciende al mirarlo) con botón PISTA (tocarlo o toque corto de Y; 20 s entre pistas; aviso en el PC) y tarjeta de pista con bombilla, sonido y vibración"
+   },
+   {
+    "version": "1.44.0",
+    "code": 49,
+    "fecha": "2026-12-05",
+    "notas": "Textos, pizarras y botones rehechos en los 26 minijuegos (pizarras con marco y tizas, bocadillos de Mida y Meret, letra nueva y sin textos que se salgan); se mantiene la opción de prueba «Modelos (kit 1, prueba)»"
+   },
+   {
+    "version": "1.43.0",
+    "code": 48,
+    "fecha": "2026-12-04",
+    "notas": "Opción de prueba «Modelos (kit 1, prueba)» con casas y árboles de KayKit en Gegants (por defecto, los propios)"
+   },
+   {
+    "version": "1.42.0",
+    "code": 47,
+    "fecha": "2026-11-30",
+    "notas": "Icono y pantalla de carga propios; capturas, temas y edades para el buscador de PlayBox"
+   },
+   {
+    "version": "1.41.0",
+    "code": 46,
+    "fecha": "2026-11-30",
+    "notas": "Sin los gráficos «Polygon» (como la 1.39)"
+   },
+   {
+    "version": "1.40.0",
+    "code": 45,
+    "fecha": "2026-11-29",
+    "notas": "Gráficos «Polygon» en el kit 1 (pueblo de POLYGON City, efectos de Synty)"
+   },
+   {
+    "version": "1.39.0",
+    "code": 44,
+    "fecha": "2026-11-29",
+    "notas": "Primera versión que se lleva entera desde PlayBox (25 minijuegos + aventura del faraón, en equipo)"
+   }
+  ],
+  "lagohelado": [
+   {
+    "version": "1.5.19",
+    "code": 34,
+    "fecha": "2026-12-22",
+    "notas": "En catalán, los carteles de los portales en catalán. Pisadas en vez de círculos para volver a tu sitio. Papá Noel anima en los muros de equipo"
+   },
+   {
+    "version": "1.5.18",
+    "code": 33,
+    "fecha": "2026-12-22",
+    "notas": "Las frases de Escarcho y de Papá Noel, en catalán cuando la partida es en catalán. Al volver a los portales, el lago vuelve a estar entero"
+   },
+   {
+    "version": "1.5.17",
+    "code": 32,
+    "fecha": "2026-12-22",
+    "notas": "Entradilla nueva de Papá Noel: en castellano con acento de España y, con la partida en catalán, en catalán («Poble de Nadal»)"
+   },
+   {
+    "version": "1.5.16",
+    "code": 31,
+    "fecha": "2026-12-22",
+    "notas": "Antes del tirachinas pregunta «¿Eres zurdo?»: se toca SÍ o NO y a los zurdos les pone el tirachinas en la mano derecha"
+   },
+   {
+    "version": "1.5.15",
+    "code": 30,
+    "fecha": "2026-12-22",
+    "notas": "Muros de Hielo con más holgura: si haces más o menos bien la postura, pasa (sobre todo en las de equipo). Y el tirachinas de antes, con mandos"
+   },
+   {
+    "version": "1.5.14",
+    "code": 29,
+    "fecha": "2026-12-22",
+    "notas": "Vuelve el tirachinas de antes, con los mandos: el izquierdo lo sujeta y con el gatillo derecho se tensa y se suelta. Se quita jugar sin mandos"
+   },
+   {
+    "version": "1.5.13",
+    "code": 28,
+    "fecha": "2026-12-22",
+    "notas": "Más frases de Escarcho y de Papá Noel, siempre distintas (al caer al agua, en los muros, al acertar con el tirachinas, al coger el cascabel). El tirachinas se sujeta mejor y cambia de mano manteniendo el gatillo"
+   },
+   {
+    "version": "1.5.12",
+    "code": 27,
+    "fecha": "2026-12-22",
+    "notas": "Muros de Hielo sin los cartelitos con el nombre de la postura. Y lo de la 1.5.11: reloj de Papá Noel en el túnel, avisos más cuidados, destello del Escarcho, montones de nieve distintos y cascabel más pequeño"
+   },
+   {
+    "version": "1.5.11",
+    "code": 26,
+    "fecha": "2026-12-22",
+    "notas": "Reloj de Papá Noel grande en el túnel de los muros, avisos de acierto y fallo más cuidados, el Escarcho desaparece con un destello mejor, la mano solo se cierra con el gatillo, montones de nieve distintos y cascabel más pequeño"
+   },
+   {
+    "version": "1.5.10",
+    "code": 25,
+    "fecha": "2026-12-22",
+    "notas": "Arreglado: ya no se queda en «Buscando la sala». Entra en la partida también con la wifi lenta. Y lo de la 1.5.9: figuras nuevas en equipo en los Muros de Hielo y opciones para hacer cada juego más corto o más largo"
+   },
+   {
+    "version": "1.5.9",
+    "code": 24,
+    "fecha": "2026-12-22",
+    "notas": "Muros de Hielo: dos figuras nuevas en equipo (la escalera y la corona), muro doble también en equipo y el tiempo que queda a la vista. Cascabel dorado que brilla. Opciones para hacer cada juego corto, normal o largo"
+   },
+   {
+    "version": "1.5.8",
+    "code": 23,
+    "fecha": "2026-12-22",
+    "notas": "Lago Helado: las bolas ya no dan a los niños, solo rompen el hielo. Muros de Hielo: siluetas nuevas de niño, muro naranja que vale doble y se nota mucho más si aciertas o fallas"
+   },
+   {
+    "version": "1.5.7",
+    "code": 22,
+    "fecha": "2026-12-22",
+    "notas": "Opción para saltar la historia del principio. Tirachinas para zurdos (aprieta con la izquierda y cambia de mano). Guantes más mullidos. Los Escarchos se esconden corriendo por detrás del abeto, hacen más gestos y salen volando al darles. Galleta y bastones en 3D"
+   },
+   {
+    "version": "1.5.6",
+    "code": 21,
+    "fecha": "2026-12-22",
+    "notas": "Guantes rojos de Papá Noel con dedos y un copo dorado; se puede jugar sin mandos, con las manos (cerrar la mano hace de gatillo). Con mandos funciona igual que antes"
+   },
+   {
+    "version": "1.5.5",
+    "code": 20,
+    "fecha": "2026-12-22",
+    "notas": "Los Escarchos vuelven a correr entre los abetos y algunos cruzan a lo lejos (valen doble); destellos en forma de estrella; entradilla sin montones de nieve delante ni doble Papá Noel"
+   },
+   {
+    "version": "1.5.4",
+    "code": 19,
+    "fecha": "2026-12-21",
+    "notas": "Escarcho más fácil de pillar y con más personalidad (saluda, habla, cada uno con su color); proporciones arregladas; final con la magia del trineo."
+   },
+   {
+    "version": "1.5.3",
+    "code": 18,
+    "fecha": "2026-12-21",
+    "notas": "Escarcho es una sorpresa; caza más divertida (más duendes, más fáciles de pillar); ventana de los elfos más pequeña; árboles de Navidad nuevos; final sin el trineo que despega."
+   },
+   {
+    "version": "1.5.2",
+    "code": 17,
+    "fecha": "2026-12-21",
+    "notas": "Nueva entradilla: Papá Noel cuenta la historia en un vídeo dentro de un marco mágico, como los portales."
+   },
+   {
+    "version": "1.5.1",
+    "code": 16,
+    "fecha": "2026-12-21",
+    "notas": "Fábrica de los elfos: el ventanal tiene la forma del vídeo y los elfos lo llenan entero."
+   },
+   {
+    "version": "1.5.0",
+    "code": 15,
+    "fecha": "2026-12-21",
+    "notas": "Nueva fábrica de juguetes de los elfos junto a la casita de Papá Noel, con los elfos trabajando en el ventanal y luces por todos los bordes."
+   },
+   {
+    "version": "1.4.9",
+    "code": 14,
+    "fecha": "2026-12-19",
+    "notas": "Arreglo: vuelve el juego de la 1.4.6 (la 1.4.7 y 1.4.8 se cerraban en las gafas a los pocos segundos). Escarcho de la imagen buena en la pizarra."
+   },
+   {
+    "version": "1.4.8",
+    "code": 13,
+    "fecha": "2026-12-18",
+    "notas": "Arreglo: la 1.4.7 se cerraba en las gafas a los pocos segundos. Escarcho de la imagen buena en la pizarra."
+   },
+   {
+    "version": "1.4.7",
+    "code": 12,
+    "fecha": "2026-12-18",
+    "notas": "Avisos nuevos más vistosos; regalos para abrir a bolazos en la Caza a Escarcho; el hielo deja ver el agua y hay más peces; pizarra con el Escarcho nuevo; sin cuadrado negro y menos peso para las gafas."
+   },
+   {
+    "version": "1.4.6",
+    "code": 11,
+    "fecha": "2026-12-18",
+    "notas": "Reloj de Papá Noel en la muñeca; bolas que chocan con todo; Escarcho más rápido, con más caras y alguno con luces; casa y Papá Noel de la ventana mejorados; muros con 10 formas y más exigentes; túnel y carámbanos nuevos; manoplas que se cierran; renos delante al despegar; árboles con más luces."
+   },
+   {
+    "version": "1.4.5",
+    "code": 10,
+    "fecha": "2026-12-18",
+    "notas": "Muros de Hielo en grupo: desde la ronda 2, muros en pareja (o trío) con el nombre de cada niño encima de su silueta; hay que tocarse las manos para caber. Al final, el Muro Gigante: toda la fila de la mano. Muros más rápidos y seguidos."
+   },
+   {
+    "version": "1.4.4",
+    "code": 9,
+    "fecha": "2026-12-18",
+    "notas": "Escarcho nuevo: modelo 3D nítido con esqueleto bien hecho, lanzamiento sin deformarse, caras y gestos (pícaro, risa, enfado, susto, burla) y parpadeo."
+   },
+   {
+    "version": "1.4.3",
+    "code": 8,
+    "fecha": "2026-12-17",
+    "notas": "Escarchos más naturales: se agachan y se asoman detrás de los montones, miran alrededor y lanzan con todo el cuerpo (sin el gesto deformado); en el escondite ya no atraviesan el trineo, se esconden detrás."
+   },
+   {
+    "version": "1.4.2",
+    "code": 7,
+    "fecha": "2026-12-17",
+    "notas": "Nieve en copos redondos; cada Escarcho con su cara y su forma de moverse; final con Papá Noel dando las gracias, lluvia de estrellas, despegue y vídeo con fuegos; jugadores de prueba de 1, 2, 3, 6 u 11."
+   },
+   {
+    "version": "1.4.1",
+    "code": 6,
+    "fecha": "2026-12-17",
+    "notas": "Final con Papá Noel en el trineo y el vídeo del trineo volando en la pizarra; en Lago Helado tiran bolas los Escarcho escondidos tras montones de nieve; túnel todo del mismo hielo; el hielo acaba en el límite (sin línea ni franja); destellos de estrellas; duendes que desaparecen con un destello y halo dorado en los que valen doble; opción «Jugadores de prueba» para probar con más gente."
+   },
+   {
+    "version": "1.4.0",
+    "code": 5,
+    "fecha": "2026-12-17",
+    "notas": "Pizarra con la misión y cómo se juega a cada juego (ilustraciones y voz de Papá Noel), familia Escarcho animada que corre alrededor de toda la pista, abetos como los del fondo, Muros de Hielo para 10-12 niños (cada uno ve su muro, sitios a 2 m) con niveles Muy fácil/Normal, agua azul con pez, música nueva (y otra solo para Muros), túnel macizo y pista sin franja gris."
+   },
+   {
+    "version": "1.3.0",
+    "code": 4,
+    "fecha": "2026-12-16",
+    "notas": "Pueblo de Navidad: el lago se convierte en un pueblo con tres minijuegos (Lago Helado, Caza a Escarcho y Muros de Hielo) que los niños votan con los Portales Mágicos, historia «Los cascabeles perdidos», cada niño vuelve a su aro entre juegos, duración a medida (10-30 min), cabaña de Papá Noel realista, nieve con montañitas alrededor, orilla variada con galleta de jengibre, árboles de Navidad realistas, fondo 8K y el cascabel dorado escondido en el lago."
+   },
+   {
+    "version": "1.2.0",
+    "code": 3,
+    "fecha": "2026-12-14",
+    "notas": "Paisaje nuevo: el lago de la foto de Marc alrededor y pista de hielo de verdad, más grande que la zona de juego. Multijugador como Zona Cero: mismo espacio con el mapa de PICO, la gafa que se cae vuelve con sus puntos y sala de espera «Ya estáis 2 de 3»."
+   },
+   {
+    "version": "1.1.0",
+    "code": 2,
+    "fecha": "2026-12-07",
+    "notas": "Música de Navidad (Jingle Bells), cada ronda un poco más rápida; opción «Música» en PlayBox. En la pantalla de la sala y la tele: cámara Sala / Ojos de un niño, idioma y música."
+   },
+   {
+    "version": "1.0.0",
+    "code": 1,
+    "fecha": "2026-12-07",
+    "notas": "Juego de Navidad nuevo: Lago Helado. Hasta 12 niños sobre un lago helado que cruje: esquivar bolas de nieve, coger regalos y no quedarse quieto. Tres rondas y «La Lista de Papá Noel» al final."
+   }
+  ],
+  "peluqueria": [
+   {
+    "version": "0.18",
+    "code": 18,
+    "fecha": "2026-12-25",
+    "notas": "Clienta nueva: todas las clientas son la chica de la carátula, con su cara, gestos y el pelo que se corta, se tiñe y se lava. Fuera los personajes de antes y la fila para comparar."
+   },
+   {
+    "version": "0.17",
+    "code": 17,
+    "fecha": "2026-12-25",
+    "notas": "El salón y todas las herramientas, al estilo del póster: madera, granate y oro, espejos con bombillas, letrero de marquesina, butacas acolchadas y herramientas nuevas."
+   },
+   {
+    "version": "0.16",
+    "code": 16,
+    "fecha": "2026-12-25",
+    "notas": "La peluquera de la carátula ya está en el salón, en 3D. Al empezar, todas las chicas salen en fila con ella para compararlas; se sienta, se levanta, se lava la cabeza, se duerme, lee, toma café y baila."
+   },
+   {
+    "version": "0.15",
+    "code": 15,
+    "fecha": "2026-12-24",
+    "notas": "Hora punta al final, con más gente, música más rápida y propina extra. Clientes con carácter: la que no para, el dormilón, el niño que se escapa y la indecisa. Trasquilones que se tapan con un lazo y tintes que se mezclan. Va más fluido."
+   },
+   {
+    "version": "0.14",
+    "code": 14,
+    "fecha": "2026-12-23",
+    "notas": "Cada herramienta se coge de verdad, cuello bien unido, bata que deja los brazos por fuera, café cogido por el asa, sofá con los pies en el suelo, la pica se llena al lavar y las páginas pasan bien"
+   },
+   {
+    "version": "0.13",
+    "code": 13,
+    "fecha": "2026-12-23",
+    "notas": "Cuerpos con proporciones naturales, pelo fino y nítido (con A se cambia al de antes), cada herramienta se coge como en la vida real, el café se bebe de verdad, revista nueva, carteles siempre delante, y espejo y corte corregidos"
+   },
+   {
+    "version": "0.12",
+    "code": 12,
+    "fecha": "2026-12-23",
+    "notas": "Final con reseñas y fotos, pulsador de verdad, café por pasos, pastelitos, maquillaje y perfume, chicos a los que rapar, familias que esperan, pecera, pizarra y revistas."
+   },
+   {
+    "version": "0.11",
+    "code": 11,
+    "fecha": "2026-12-23",
+    "notas": "Prueba de cuerpos y pelo: seis de cada, se cambian dentro del juego. Cuerpos humanos de una pieza y pelo con hebras."
+   },
+   {
+    "version": "0.10",
+    "code": 10,
+    "fecha": "2026-12-23",
+    "notas": "Caras semirrealistas: 16 rostros humanos con gestos y ojos que te miran, y pelo mas fino"
+   },
+   {
+    "version": "0.9",
+    "code": 9,
+    "fecha": "2026-12-23",
+    "notas": "Prueba de caras: elige entre seis estilos (A a F) dentro del juego"
+   },
+   {
+    "version": "0.8",
+    "code": 8,
+    "fecha": "2026-12-22",
+    "notas": "Teletransporte con el joystick cuando juega una sola persona (para probar espacios grandes) y claraboya al cielo sobre el lavacabezas"
+   },
+   {
+    "version": "0.7",
+    "code": 7,
+    "fecha": "2026-12-22",
+    "notas": "Olivia Style: nombre y logo nuevos, puerta que se abre a la ciudad, sillones que giran, maquina de discos, rincon de cafe, ocho personajes para elegir, plantas, lamparas, productos y tele nuevos, y salto con el joystick para probar 8 x 8"
+   },
+   {
+    "version": "0.6",
+    "code": 6,
+    "fecha": "2026-12-22",
+    "notas": "Momento alfombra roja: al acabar bajan las luces, un foco busca a la clienta, saltan los flashes y su foto sale en la tele como portada de revista. Si está encantada, se va por la alfombra roja."
+   },
+   {
+    "version": "0.5",
+    "code": 5,
+    "fecha": "2026-12-22",
+    "notas": "Manos de verdad, con dedos que cogen cada herramienta a su manera. Olivia TV: una tele moderna con vídeo, marcador en directo y el resultado de cada clienta. Mensajes flotantes nuevos, premios con estrellas y compañeros con brazos."
+   },
+   {
+    "version": "0.4",
+    "code": 4,
+    "fecha": "2026-12-22",
+    "notas": "Ahora es El Salón de Olivia: salón mucho más realista, espejos de verdad donde también te ves tú, clientas nuevas y alegres que hablan, la voz de Olivia que explica qué toca, una radio con cinco canciones y encargos con dibujos."
+   },
+   {
+    "version": "0.3",
+    "code": 3,
+    "fecha": "2026-12-22",
+    "notas": "Más fácil: apunta a la clienta, aprieta el gatillo y va sola a su sitio; del lavacabezas pasa sola al espejo. Las tijeras cortan donde tocan, con una línea de luz que marca por dónde, y los mechones caen al suelo."
+   },
+   {
+    "version": "0.2",
+    "code": 2,
+    "fecha": "2026-12-22",
+    "notas": "Las tijeras cortan donde las pones, también en la cabeza. Un aro enseña dónde va la coleta y cada herramienta dice cómo se usa. Entra en la partida también con la wifi lenta"
+   },
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-22",
+    "notas": "Peluquería en equipo, de 1 a 8 jugadores: entra la clienta, le haces lo que pide, se mira en el espejo y vota"
+   }
+  ],
+  "doorsclosing": [
+   {
+    "version": "0.12",
+    "code": 12,
+    "fecha": "2026-12-26",
+    "notas": "El dinero que da cada truco se ve siempre, desde toda la sala. Cinco sacos nuevos. Fuera el taladro: la pantalla se enrolla y aparece el ascensor. Con la mesa de pruebas activada, al empezar se escuchan cinco voces y se elige saco."
+   },
+   {
+    "version": "0.11",
+    "code": 11,
+    "fecha": "2026-12-26",
+    "notas": "Entradilla nueva para quien no ha jugado nunca: se elige entre seis ladrones, una película de 38 segundos lo explica todo y se practica antes de subir (se puede quitar). Voces nuevas, música distinta en cada planta, la ciudad de noche desde el ascensor y un letrero grande con el dinero que falta."
+   },
+   {
+    "version": "0.10",
+    "code": 10,
+    "fecha": "2026-12-25",
+    "notas": "Segunda planta nueva: el almacén, con un vigilante que juega al escondite inglés (si enciende el foco, ni te muevas) y nueve trucos, del baúl mordedor a la persiana. Los trucos van por niveles, fácil, medio y difícil, y pagan según lo que cuestan. Más botín de coger y listo."
+   },
+   {
+    "version": "0.9",
+    "code": 9,
+    "fecha": "2026-12-25",
+    "notas": "Ascensor nuevo de gran hotel: terciopelo, vidrieras y bombillas que avisan cuando ya os podéis ir. La música acelera según se acaba el tiempo. Y si juegas solo, te acompañan ladrones al azar que roban, resuelven trucos y te meten la mano en el saco."
+   },
+   {
+    "version": "0.8",
+    "code": 8,
+    "fecha": "2026-12-25",
+    "notas": "La galería se llena de trucos: trece retos para abrir lo bueno, y botín suelto que vale poco. Ahora puedes robar el saco a otro si no te mira, y las estatuas avanzan cuando nadie las ve. Estrena personaje: La Duquesa."
+   },
+   {
+    "version": "0.7",
+    "code": 7,
+    "fecha": "2026-12-25",
+    "notas": "Teletransporte opcional, para probar la sala de 8 por 8 en poco espacio: joystick adelante para saltar y a los lados para girar. Sin gafas, con la tecla T. Viene apagado."
+   },
+   {
+    "version": "0.6",
+    "code": 6,
+    "fecha": "2026-12-25",
+    "notas": "La galería, llena de botín: estanterías, piezas por el suelo y una cuota a la altura. En el ascensor se ve quién está dentro, quién falta y cuántos botones hay que pulsar: uno, dos o tres según la planta."
+   },
+   {
+    "version": "0.5",
+    "code": 5,
+    "fecha": "2026-12-24",
+    "notas": "La galería, con todo el detalle: cuadros con marco y lámpara, ventanal con la ciudad de noche, lámpara de araña, zócalo de caoba y suelo de mármol. Ascensor de roble con dial de plantas. Los ladrones parpadean."
+   },
+   {
+    "version": "0.4",
+    "code": 4,
+    "fecha": "2026-12-24",
+    "notas": "Primera planta nueva: la galería, a oscuras y con la luz del ascensor, que se va cerrando con las puertas. Ascensor dorado nuevo y estatuas de mármol del dueño."
+   },
+   {
+    "version": "0.3",
+    "code": 3,
+    "fecha": "2026-12-24",
+    "notas": "El gordo nuevo: personaje de dibujos con guantes del color de cada jugador, que en el túnel imita tus gestos. Todos empiezan con él."
+   },
+   {
+    "version": "0.2",
+    "code": 2,
+    "fecha": "2026-12-22",
+    "notas": "Los ladrones llevan careta de animal del color de cada jugador. Los guardianes van primero a por quien dejó a alguien fuera."
+   },
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-22",
+    "notas": "Juego nuevo: robos planta a planta en un hotel de lujo, de 1 a 8 jugadores. Coge lo que puedas y vuelve al ascensor antes de que se cierre."
+   }
+  ],
+  "feria": [
+   {
+    "version": "0.8",
+    "code": 8,
+    "fecha": "2026-12-26",
+    "notas": "Diez atracciones nuevas: tartazos, camellos, pistolas de agua, topos, cable, globos, fotomatón, algodón, piñata y tren de la bruja. Desde aquí se elige cuáles salen"
+   },
+   {
+    "version": "0.7",
+    "code": 7,
+    "fecha": "2026-12-25",
+    "notas": "La música ya suena; cielo de luna llena; el tablero de prueba queda solo para elegir la música"
+   },
+   {
+    "version": "0.6",
+    "code": 6,
+    "fecha": "2026-12-25",
+    "notas": "Tablero de prueba para elegir la luz, el cielo y la música dentro de La Feria"
+   },
+   {
+    "version": "0.5",
+    "code": 5,
+    "fecha": "2026-12-24",
+    "notas": "Nico mejor hecho: saluda con la mano abierta, apunta con las dos manos y coge impulso al lanzar. Brazos, manos, camiseta y cara nuevos."
+   },
+   {
+    "version": "0.4",
+    "code": 4,
+    "fecha": "2026-12-24",
+    "notas": "Jugador nuevo con el estilo de la carátula (el mexicano) y Nico, un compañero de mentira que juega contigo cuando estás solo. Teletransporte con el joystick en salas pequeñas."
+   },
+   {
+    "version": "0.2",
+    "code": 2,
+    "fecha": "2026-12-24",
+    "notas": "Feria nueva con mucho más detalle, cielo, atracciones y música. Premios: peluches gigantes, sombreros divertidos y un espejo para verse."
+   },
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-23",
+    "notas": "La sala de espera de PlayBox: una feria de noche con ocho casetas para jugar mientras se espera."
+   }
+  ],
+  "gallina": [
+   {
+    "version": "0.7",
+    "code": 7,
+    "fecha": "2026-12-26",
+    "notas": "Equipos azul y naranja; globo sin esperas con tres huevos; se aterriza ante el castillo y se entra andando; un color por laberinto; portón de la granja; música más cañera y comentarios de aura"
+   },
+   {
+    "version": "0.5",
+    "code": 5,
+    "fecha": "2026-12-26",
+    "notas": "El bicho robado ya se despega; se baja andando del globo y se entra por la puerta del laberinto; decorado liso y horizonte nuevo"
+   },
+   {
+    "version": "0.4",
+    "code": 4,
+    "fecha": "2026-12-25",
+    "notas": "Tobogán gigante de colores, laberinto hinchable, caída del globo con velocidad, peluche nuevo y gallina que grita. Arreglado: la gallina ya no se estira."
+   },
+   {
+    "version": "0.2",
+    "code": 2,
+    "fecha": "2026-12-25",
+    "notas": "Ahora se llama Crazy Pollo. Aventura nueva: vuelo en globo y laberinto con squishies antes de la granja. Gallina y paisaje nuevos, siempre de día, huevos más grandes, tarjetas de ayuda y voz que explica."
+   },
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-24",
+    "notas": "Juego nuevo: dos equipos, una gallina gigante que pone huevos, bichos blanditos que nacen al estrujarlos y una mano de goma para robarlos. De 1 a 8 jugadores."
+   }
+  ]
+ }
+}
