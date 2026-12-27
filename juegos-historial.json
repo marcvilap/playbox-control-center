@@ -86,6 +86,12 @@
   ],
   "feria": [
    {
+    "version": "0.9",
+    "code": 9,
+    "fecha": "2026-12-27",
+    "notas": "Se coge todo mucho mejor: los dardos van entre los dedos y con el color que eliges, y la pelota dentro de la palma. Vale cualquiera de los dos botones, y también apretar un poco antes de llegar."
+   },
+   {
     "version": "0.8",
     "code": 8,
     "fecha": "2026-12-26",
