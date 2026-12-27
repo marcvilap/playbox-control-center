@@ -2,31 +2,31 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "11.7",
-      "code": 108,
+      "version": "11.8",
+      "code": 109,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7.apk",
-        "sha256": "213067f984f284eaf04625d6d8a31b7be8a177152efbe273f44ee2d131373a0a",
-        "tam": 377089402,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8.apk",
+        "sha256": "141d9f14966cfb3f7815a1197a45123476f06b0b17f522f1303e66261cbf4b91",
+        "tam": 377236774,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7-PC.zip",
-        "sha256": "dc678b98e838d57064e91e0c34fec9b7609a9320bd68399b498d2815edcb9fbb",
-        "tam": 336072269,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8-PC.zip",
+        "sha256": "4fc36209a88478d775c754b1efd055508270ed9f7350def1a96d44b28e59af22",
+        "tam": 338157182,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.7/ZonaCero-11.7-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8-PC.zip.parte03"
         ]
       },
-      "notas": "Cada zombi con su altura, entre 1,60 y 1,80. El sonido va por oleadas: calma, sirenas, truenos o campanas a lo lejos, algo cerca y silencio. Al reventarles la cabeza ya no queda una bola. Fuera el atril de pruebas.",
+      "notas": "Cada bala deja su agujero donde le das al zombi, con la ropa empapándose y el moco cayendo. La escopeta deja un agujerito por cada perdigón. El zombi reacciona según dónde le das: en el pecho retrocede, en la barriga se dobla con las manos en la herida, en el brazo le da un latigazo y en la pierna hinca la rodilla. Mientras se recupera no avanza: con un tiro en la pierna se para casi un segundo.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -159,7 +159,7 @@
           }
         ]
       },
-      "firma": "lVf/Ac4yaiOcr0yQmKcJ3AvDAX79+jF95C6BYix396vnhEsAryHpcu/n9H5cggbFM84a2C1N+YL//fZXtLhRCg=="
+      "firma": "bWtegH9XxgN3ZpqQm+noT5KXlRudQ1ZWZzcM1My9FPxEAawLdfbzCmFCIYOomHgV3aUx1I4SmB9zuoHj93rCAw=="
     },
     {
       "id": "piratas",

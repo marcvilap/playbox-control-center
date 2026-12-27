@@ -2,6 +2,11 @@
  "juegos": {
   "doorsclosing": [
    {
+    "version": "0.14",
+    "code": 14,
+    "notas": "El truco del pulso ya funciona. Se llega bien a los trucos pegados a la pared, se coge con agarre o con gatillo, y gana siempre lo que está más cerca de la mano."
+   },
+   {
     "version": "0.13",
     "code": 13,
     "notas": "Cuatro plantas nuevas: casino con ruleta de doble o nada, sala egipcia con momias que andan a oscuras, cámara acorazada con barrido láser y suite con el dueño dormido. Y final con podio, corona y portada de periódico para el ganador."
@@ -907,6 +912,12 @@
    }
   ],
   "zonacero": [
+   {
+    "version": "11.8",
+    "code": 109,
+    "fecha": "2026-12-27",
+    "notas": "Cada bala deja su agujero donde le das al zombi, con la ropa empapándose y el moco cayendo. La escopeta deja un agujerito por cada perdigón. El zombi reacciona según dónde le das: en el pecho retrocede, en la barriga se dobla con las manos en la herida, en el brazo le da un latigazo y en la pierna hinca la rodilla. Mientras se recupera no avanza: con un tiro en la pierna se para casi un segundo."
+   },
    {
     "version": "11.7",
     "code": 108,
