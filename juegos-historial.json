@@ -942,6 +942,12 @@
   ],
   "zonacero": [
    {
+    "version": "12.1",
+    "code": 112,
+    "fecha": "2026-12-27",
+    "notas": "Un taxi llega por la calle, frena y bajan cuatro zombis. Saltan desde 27 ventanas y salen también los de la hamburguesería. Sin el coche zombi de antes."
+   },
+   {
     "version": "12.0",
     "code": 111,
     "fecha": "2026-12-27",
