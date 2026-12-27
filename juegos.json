@@ -1006,29 +1006,30 @@
     },
     {
       "id": "doorsclosing",
-      "version": "0.15",
-      "code": 15,
+      "version": "0.16",
+      "code": 16,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.15/DoorsClosing-0.15.apk",
-        "sha256": "943879b20c3663747a691ed62d652077f3766b7d2e95fb5c78083c15bf5c7d64",
-        "tam": 280125462,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.16/DoorsClosing-0.16.apk",
+        "sha256": "45d0c717e5d15b1ae9e0b79298b7861fa9cbf4247f34e82c940fba9bb7fe53e2",
+        "tam": 286177549,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.15/DoorsClosing-0.15.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.15/DoorsClosing-0.15.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.15/DoorsClosing-0.15.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.16/DoorsClosing-0.16.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.16/DoorsClosing-0.16.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.16/DoorsClosing-0.16.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.16/DoorsClosing-0.16.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.15/DoorsClosing-0.15-PC.zip",
-        "sha256": "c779422861d25e4b1fd1eabdfb8c7194b120d42429f77d404287fc6466c379ae",
-        "tam": 235857652,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.16/DoorsClosing-0.16-PC.zip",
+        "sha256": "344f3705118f92e812bedc733b176d824228abad6de85efa3adb7cfc0769eabb",
+        "tam": 241720948,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.15/DoorsClosing-0.15-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.15/DoorsClosing-0.15-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.15/DoorsClosing-0.15-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.16/DoorsClosing-0.16-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.16/DoorsClosing-0.16-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.16/DoorsClosing-0.16-PC.zip.parte02"
         ]
       },
-      "notas": "Gran premio en cada planta, siempre enfrente del ascensor. Truco nuevo de preguntas, balanza arreglada, ciudad nueva desde el ascensor y una música distinta en cada sala.",
+      "notas": "Seis grandes premios, uno distinto en cada planta. Alambre ya tiene cuerpo propio. Si te quedas fuera, sigues los pies del suelo hasta el ascensor. Elegir ladrón es más fácil y, con el bote lleno, se puede seguir robando hasta que cierre.",
       "juego": {
         "id": "doorsclosing",
         "nombre": "Doors Closing",
@@ -1167,7 +1168,7 @@
           }
         ]
       },
-      "firma": "cY0TcWIi8Ij4SxyPpoL3z69fxUszAMT63K6KdVqJPnt7O8/7bYZnTU1wZcU8aT32LZIPeTq3CMU+mXk3eHuKCA=="
+      "firma": "gGi1GyHv3eCX+ZYenAyndJcqMjyjmnNftTofbgH6CHPLUUystCsA8feQRywHUg2iez6B98g6E+nIa440wiCWBg=="
     },
     {
       "id": "feria",
