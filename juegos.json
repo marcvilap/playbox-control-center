@@ -1170,28 +1170,28 @@
     },
     {
       "id": "feria",
-      "version": "0.8",
-      "code": 8,
+      "version": "0.9",
+      "code": 9,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8.apk",
-        "sha256": "20dd7b1011b174eef7dd47ed739c581b94cc7d1fcc777c0ae2f069d6c840c23e",
-        "tam": 229308776,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.9/Feria-0.9.apk",
+        "sha256": "b9b327dae4f9191be1c6583871e31608bc47e2a95b9f173ef38f860b3ff9166d",
+        "tam": 229312872,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.9/Feria-0.9.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.9/Feria-0.9.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.9/Feria-0.9.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8-PC.zip",
-        "sha256": "30c8e0d9d0ef23305ebdb89ba2beda019d90f27f4e9160772c69a9d17bb09f5b",
-        "tam": 187108329,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.9/Feria-0.9-PC.zip",
+        "sha256": "870c293c0574b79754e817c6ecff4bb08e39c91344da63cf8234853a9a9a4c50",
+        "tam": 187109833,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.8/Feria-0.8-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.9/Feria-0.9-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.9/Feria-0.9-PC.zip.parte01"
         ]
       },
-      "notas": "Diez atracciones nuevas: tartazos, camellos, pistolas de agua, topos, cable, globos, fotomatón, algodón, piñata y tren de la bruja. Desde aquí se elige cuáles salen",
+      "notas": "Se coge todo mucho mejor: dardos entre los dedos, pelota en la palma, con cualquiera de los dos botones y apretando un poco antes",
       "juego": {
         "id": "feria",
         "nombre": "La Feria",
@@ -1510,7 +1510,7 @@
           }
         ]
       },
-      "firma": "84oxoFg5UUDrsVcX7lpLH/a3azFuO1GFRbAuplG2OAhUusHBXJY7bitSjhmF59ateIk8PBRydsJMeY5UZOmODQ=="
+      "firma": "yWCwxuUaiwLT84HESYvlqJ066KJQV2A9Ju0l9VmhdM1Ccx9ZVm/4SbY6O2iSxlXpTCxqQS+6DdjHPoDVKTp4Bg=="
     },
     {
       "id": "gallina",
