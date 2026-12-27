@@ -86,6 +86,12 @@
   ],
   "feria": [
    {
+    "version": "0.10",
+    "code": 10,
+    "fecha": "2026-12-27",
+    "notas": "El dardo se coge como de verdad: con el pulgar, el índice y el corazón, y siempre recto hacia los globos aunque levantes el brazo."
+   },
+   {
     "version": "0.9",
     "code": 9,
     "fecha": "2026-12-27",
