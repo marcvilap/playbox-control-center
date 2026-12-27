@@ -2,6 +2,11 @@
  "juegos": {
   "doorsclosing": [
    {
+    "version": "0.16",
+    "code": 16,
+    "notas": "Seis grandes premios, uno distinto en cada planta. Alambre ya tiene cuerpo propio. Si te quedas fuera, sigues los pies del suelo hasta el ascensor. Elegir ladrón es más fácil y, con el bote lleno, se puede seguir robando hasta que cierre."
+   },
+   {
     "version": "0.15",
     "code": 15,
     "notas": "Gran premio en cada planta, siempre enfrente del ascensor. Truco nuevo de preguntas, balanza arreglada, ciudad nueva desde el ascensor y una música distinta en cada sala."
@@ -801,6 +806,12 @@
    }
   ],
   "piratas": [
+   {
+    "version": "2.16",
+    "code": 26,
+    "fecha": "2026-12-27",
+    "notas": "El capitán es ahora Malhueso, un esqueleto con voz nueva que mueve la boca al hablar. Explicación nueva antes de empezar, contada por él (se salta manteniendo el gatillo). Puntos más claros: cofres para el equipo (gana quien junte más; el último vale doble) y doblones para cada pirata, con el motivo al ganarlos. Marcador más grande que dice si vais ganando o perdiendo, resumen al acabar cada asalto y tabla final por equipos. Música nueva y casi todos los efectos nuevos. Ocho personajes nuevos, cada uno con su grito al salir volando y al acertar."
+   },
    {
     "version": "2.14",
     "code": 24,

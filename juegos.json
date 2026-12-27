@@ -164,29 +164,30 @@
     },
     {
       "id": "piratas",
-      "version": "2.14",
-      "code": 24,
+      "version": "2.16",
+      "code": 26,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/LaFuriaDelKraken-2.14.apk",
-        "sha256": "998dd060c37b0ad5185ef246efa06c8dbfdb1cc785be7cb1db548b448f13a005",
-        "tam": 247090273,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.16/LaFuriaDelKraken-2.16.apk",
+        "sha256": "0748450d0f544064958b194b34a33e81b80ca6da58fffd1e6e7eba53dad1d681",
+        "tam": 311351889,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/LaFuriaDelKraken-2.14.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/LaFuriaDelKraken-2.14.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/LaFuriaDelKraken-2.14.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.16/LaFuriaDelKraken-2.16.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.16/LaFuriaDelKraken-2.16.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.16/LaFuriaDelKraken-2.16.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.16/LaFuriaDelKraken-2.16.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/kraken-2.14-PC.zip",
-        "sha256": "5289c0c7e8db8e008b6730483811fc433cee62b04ac4cdde7cab7e7b8ed392f9",
-        "tam": 203720825,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.16/kraken-2.16-PC.zip",
+        "sha256": "419d83194f03cc9d6d1bd2ab6989396ccff5293851959e7085a07dfc3c6312e4",
+        "tam": 267743792,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/kraken-2.14-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/kraken-2.14-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.14/kraken-2.14-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.16/kraken-2.16-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.16/kraken-2.16-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/piratas/2.16/kraken-2.16-PC.zip.parte02"
         ]
       },
-      "notas": "Nombres que se leen desde el otro barco, salvavidas para rescatar al compañero que cae al agua y el capitán ayuda a quien se pierde.",
+      "notas": "El capitán es ahora Malhueso, un esqueleto con voz nueva que mueve la boca al hablar. Explicación nueva antes de empezar, contada por él (se salta manteniendo el gatillo). Puntos más claros: cofres para el equipo (gana quien junte más; el último vale doble) y doblones para cada pirata, con el motivo al ganarlos. Marcador más grande que dice si vais ganando o perdiendo, resumen al acabar cada asalto y tabla final por equipos. Música nueva y casi todos los efectos nuevos. Ocho personajes nuevos, cada uno con su grito al salir volando y al acertar.",
       "juego": {
         "id": "piratas",
         "nombre": "La Furia del Kraken",
@@ -373,7 +374,7 @@
           }
         ]
       },
-      "firma": "orZ54qET9ya4F1v6eiKGdsVzcDfG3DOkPYX5BXQawGJN+oGm7x/XxaLpIJeXroDmqjTcrlEnHCJ10dT+zX6rAA=="
+      "firma": "FGTnBWfXzb93sgFYTxkpD/+4mRcbQ3907Q273yKPwl+ykM1gvhy2XW0BA1Pv3iICSVMwN0pfDInGe0tJgg8qBg=="
     },
     {
       "id": "micromacro",
