@@ -1171,28 +1171,28 @@
     },
     {
       "id": "feria",
-      "version": "0.11",
-      "code": 11,
+      "version": "0.12",
+      "code": 12,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11.apk",
-        "sha256": "496ad67c4690dc2e20a53d8c9f5e94ab28771fd7d3885528d09710cb0e1691a1",
-        "tam": 228784488,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.12/Feria-0.12.apk",
+        "sha256": "08365aed883d1d9345bd1d6968feba439b80b0a9dac18361b70b1748cfe4d292",
+        "tam": 230141507,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.12/Feria-0.12.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.12/Feria-0.12.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.12/Feria-0.12.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11-PC.zip",
-        "sha256": "09c30d5dbf09c843af3eeef3eac42f5de2bfe78f7b85c5837b21d6e9fdebbd96",
-        "tam": 186571457,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.12/Feria-0.12-PC.zip",
+        "sha256": "1645f1271bc6666172ad301f260fde5cfc402d2bb39a98974189b3fd7da3dc54",
+        "tam": 187917239,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.12/Feria-0.12-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.12/Feria-0.12-PC.zip.parte01"
         ]
       },
-      "notas": "Las casetas están casi en el límite de la sala y queda más sitio en el centro. Las de tirar y disparar son un metro más hondas y los blancos están más lejos, así que cuesta un poco más.",
+      "notas": "Todas las casetas van a contrarreloj, con marcador y récord (menos el algodón y las fotos). Lo que coges desaparece de la mesa. El martillo mide de verdad la fuerza del golpe. Tartas, payaso y bruja nuevos: la tarta se estampa, chorrea y mancha. Rana y camellos más lejos, patitos más difíciles, tres pelotas y cinco segundos de espera, cuarta fila de botellas con lo que vale cada una. El muñeco lleva tu color y ves el filo del sombrero que llevas puesto. La cuerda de la piñata se pierde en el cielo.",
       "juego": {
         "id": "feria",
         "nombre": "La Feria",
@@ -1511,7 +1511,7 @@
           }
         ]
       },
-      "firma": "gYJZ03OnjsfVxL8yOeV0DyEbdIexm3XdithTSmELWooriJtvFzxbKqr5KmTFy7Uc86O+2LFb2WegNmbVTqYzDw=="
+      "firma": "KIxFVkKyU049kP5VSeFLrks41Z4WmSRCxCm9OptwCb0gsa82k8tBSFvm4VSD/52NPcOiO51phAP9RBkNmBaFCQ=="
     },
     {
       "id": "gallina",

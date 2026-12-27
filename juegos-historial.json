@@ -91,6 +91,12 @@
   ],
   "feria": [
    {
+    "version": "0.12",
+    "code": 12,
+    "fecha": "2026-12-27",
+    "notas": "Todas las casetas van a contrarreloj, con marcador y récord (menos el algodón y las fotos). Lo que coges desaparece de la mesa. El martillo mide de verdad la fuerza del golpe. Tartas, payaso y bruja nuevos: la tarta se estampa, chorrea y mancha. Rana y camellos más lejos, patitos más difíciles, tres pelotas y cinco segundos de espera, cuarta fila de botellas con lo que vale cada una. El muñeco lleva tu color y ves el filo del sombrero que llevas puesto. La cuerda de la piñata se pierde en el cielo."
+   },
+   {
     "version": "0.11",
     "code": 11,
     "fecha": "2026-12-27",
