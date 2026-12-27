@@ -1171,28 +1171,28 @@
     },
     {
       "id": "feria",
-      "version": "0.10",
-      "code": 10,
+      "version": "0.11",
+      "code": 11,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.10/Feria-0.10.apk",
-        "sha256": "cfbd8eed2601f227650013454d14fa5b34517397eb1cd71c485308b61e691bb6",
-        "tam": 229312872,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11.apk",
+        "sha256": "496ad67c4690dc2e20a53d8c9f5e94ab28771fd7d3885528d09710cb0e1691a1",
+        "tam": 228784488,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.10/Feria-0.10.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.10/Feria-0.10.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.10/Feria-0.10.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.10/Feria-0.10-PC.zip",
-        "sha256": "b9b6cc9ec41c179e1414a57e7fae2dfeaa048380ac56a801800a7f815cf1fd32",
-        "tam": 187110695,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11-PC.zip",
+        "sha256": "09c30d5dbf09c843af3eeef3eac42f5de2bfe78f7b85c5837b21d6e9fdebbd96",
+        "tam": 186571457,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.10/Feria-0.10-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.10/Feria-0.10-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/feria/0.11/Feria-0.11-PC.zip.parte01"
         ]
       },
-      "notas": "El dardo se coge como de verdad: con el pulgar, el índice y el corazón, y siempre recto hacia los globos aunque levantes el brazo.",
+      "notas": "Las casetas están casi en el límite de la sala y queda más sitio en el centro. Las de tirar y disparar son un metro más hondas y los blancos están más lejos, así que cuesta un poco más.",
       "juego": {
         "id": "feria",
         "nombre": "La Feria",
@@ -1511,7 +1511,7 @@
           }
         ]
       },
-      "firma": "DtdhwhNdcsJM4tg6So/O60xc2hmz8MC8WTMm4RX+tgnc2SoB6NsmF4UE4Nc/2Pxqee7dKyRmImrZ8EPII6NtBQ=="
+      "firma": "gYJZ03OnjsfVxL8yOeV0DyEbdIexm3XdithTSmELWooriJtvFzxbKqr5KmTFy7Uc86O+2LFb2WegNmbVTqYzDw=="
     },
     {
       "id": "gallina",
