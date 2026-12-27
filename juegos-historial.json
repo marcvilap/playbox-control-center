@@ -942,6 +942,12 @@
   ],
   "zonacero": [
    {
+    "version": "12.0",
+    "code": 111,
+    "fecha": "2026-12-27",
+    "notas": "Zombis que abren la ventana del primer piso y saltan a la calle (alguno cae de boca). Sin palomitas en la mano y sin zombis en bici ni en moto."
+   },
+   {
     "version": "11.9",
     "code": 110,
     "fecha": "2026-12-27",
