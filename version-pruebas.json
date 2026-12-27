@@ -1,12 +1,12 @@
 {
-  "version": "0.9.108",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.108.exe",
-  "sha256": "e121e27e82c305c5fe9f48dba667465bb7553a0deb1e92b6077d7ddb848e6069",
-  "firma": "URAPAFDV9jPTeo8bZ2aPYBELdOhmEj7I+UQqCk2NobHbqLeYE3Fw54V4sdvsKgv+jgTda4dAdsN2dp+1GpfMCQ==",
-  "notas": "Debajo de cada juego, qué trae cada versión. Los juegos se ponen en las gafas por wifi, sin enchufarlas, aunque se hayan reiniciado. Lleva dentro la app de las gafas 0.53.",
+  "version": "0.9.109",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.109.exe",
+  "sha256": "760e2ba0a7987650d76690a1762d1e9e023ccf63515aaf19d0e5cdd1164a4053",
+  "firma": "Jw5alyVOP90FU8qycP0GVOAUJ8l2cQb79ZPAhSwsV9GrrIv9N8OwYrM9cDVUzF4XDV+vl/Km8UQrs+tooBAVDQ==",
+  "notas": "Más fácil de usar: a la vista solo lo que cambia en cada grupo, y lo demás en «Ajustes del juego». «Empezar partida» siempre a mano. «No afectes nada» se quita también desde Inicio. Las medidas de la sala se eligen una vez para todos los juegos, en Ajustes.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.108-mac",
-    "sha256": "bd2f1d24705ac618e388e009be96e0564c03a173f45a9b4786c5d76ba5afffa2",
-    "firma": "WtsI7NWXEbNQ72B0d6o5hSn3ZaDj5vPk9fFydLHJCoxrCiKmnodKrFApw1XnpkCqjKKY+lWaqzVCg/HL8vtsAA=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.109-mac",
+    "sha256": "c51f1c5eacfb4304c78c254f8aca4527fcd94ce7f12cd6b3b1764ea8817e79b2",
+    "firma": "c80x7i/wRPUqqfY6JGxfKRya1PWJJgLBmJpSJtvE0T/runQNGjXM2rItT76cxslAnn+FvI/ExpwT3nUevsd/Aw=="
   }
 }
