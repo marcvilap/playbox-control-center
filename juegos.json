@@ -1005,29 +1005,29 @@
     },
     {
       "id": "doorsclosing",
-      "version": "0.13",
-      "code": 13,
+      "version": "0.14",
+      "code": 14,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.13/DoorsClosing-0.13.apk",
-        "sha256": "55075c0b4d256e415398b1fd21650cd13684a085add76f1958f6a805d681e5c6",
-        "tam": 280415787,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.14/DoorsClosing-0.14.apk",
+        "sha256": "05a64725cf5d96e749a423c549c387a59f75ea192d83b62e3203fa7cd71420f5",
+        "tam": 280417939,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.13/DoorsClosing-0.13.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.13/DoorsClosing-0.13.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.13/DoorsClosing-0.13.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.14/DoorsClosing-0.14.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.14/DoorsClosing-0.14.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.14/DoorsClosing-0.14.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.13/DoorsClosing-0.13-PC.zip",
-        "sha256": "40acd684d203bf8f0111e86bfa28d0f893843ca0c850488a81a4b8873b8c0f6a",
-        "tam": 236154571,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.14/DoorsClosing-0.14-PC.zip",
+        "sha256": "9b83da7fdfafae2bb3a15734fd68d19eda709bbdf6174c0ab7e99c95652d511c",
+        "tam": 236146471,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.13/DoorsClosing-0.13-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.13/DoorsClosing-0.13-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.13/DoorsClosing-0.13-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.14/DoorsClosing-0.14-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.14/DoorsClosing-0.14-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/doorsclosing/0.14/DoorsClosing-0.14-PC.zip.parte02"
         ]
       },
-      "notas": "Cuatro plantas nuevas: casino con ruleta de doble o nada, sala egipcia con momias que andan a oscuras, cámara acorazada con barrido láser y suite con el dueño dormido. Y final con podio, corona y portada de periódico para el ganador.",
+      "notas": "El truco del pulso ya funciona. Se llega bien a los trucos pegados a la pared, se coge con agarre o con gatillo, y gana siempre lo que está más cerca de la mano.",
       "juego": {
         "id": "doorsclosing",
         "nombre": "Doors Closing",
@@ -1166,7 +1166,7 @@
           }
         ]
       },
-      "firma": "f0gGdHUuxZeMi1RV8KwTwMHup0FnyiYUyRaN/p61EaW7Wd5zP6kbvaEgdGrKxNIeNNtvZA4JONnLPS1+TppLCQ=="
+      "firma": "77ooTPySL48Ur7svJfSsSI6GPEFbnIRshzwxaAeQuBt5+LPEWpU36OsAFdUForEC/kfvJhkW8RnT93N1ECQwCA=="
     },
     {
       "id": "feria",
