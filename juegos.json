@@ -2,31 +2,32 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "11.8",
-      "code": 109,
+      "version": "11.9",
+      "code": 110,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8.apk",
-        "sha256": "141d9f14966cfb3f7815a1197a45123476f06b0b17f522f1303e66261cbf4b91",
-        "tam": 377236774,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.9/ZonaCero-11.9.apk",
+        "sha256": "6d39a593175e045e9fc3a64e8cbbec10c62085526159af2c6d075a41d6417b4a",
+        "tam": 377512486,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.9/ZonaCero-11.9.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.9/ZonaCero-11.9.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.9/ZonaCero-11.9.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.9/ZonaCero-11.9.apk.parte03",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.9/ZonaCero-11.9.apk.parte04"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8-PC.zip",
-        "sha256": "4fc36209a88478d775c754b1efd055508270ed9f7350def1a96d44b28e59af22",
-        "tam": 338157182,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.9/ZonaCero-11.9-PC.zip",
+        "sha256": "1de1059c9eada1211b2618379edfee1e1fa8b0a89df33fe98a9ff7cb144ac25a",
+        "tam": 338411531,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.8/ZonaCero-11.8-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.9/ZonaCero-11.9-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.9/ZonaCero-11.9-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.9/ZonaCero-11.9-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/11.9/ZonaCero-11.9-PC.zip.parte03"
         ]
       },
-      "notas": "Cada bala deja su agujero donde le das al zombi, con la ropa empapándose y el moco cayendo. La escopeta deja un agujerito por cada perdigón. El zombi reacciona según dónde le das: en el pecho retrocede, en la barriga se dobla con las manos en la herida, en el brazo le da un latigazo y en la pierna hinca la rodilla. Mientras se recupera no avanza: con un tiro en la pierna se para casi un segundo.",
+      "notas": "Los zombis salen de las casas: se enciende el recibidor, abren la puerta y cruzan (alguno sigue viniendo por el fondo). Las heridas salen en todos los zombis y ya no se te pegan a la cara.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -159,7 +160,7 @@
           }
         ]
       },
-      "firma": "bWtegH9XxgN3ZpqQm+noT5KXlRudQ1ZWZzcM1My9FPxEAawLdfbzCmFCIYOomHgV3aUx1I4SmB9zuoHj93rCAw=="
+      "firma": "Ybm8K/hK+BvOimu78KHNciIfADYOgPGdom1cvrwmNOHQSdBewKUjCL4x/7vUe0MfliF8ZieT8SmYUMRGwzyWCA=="
     },
     {
       "id": "piratas",

@@ -925,6 +925,12 @@
   ],
   "zonacero": [
    {
+    "version": "11.9",
+    "code": 110,
+    "fecha": "2026-12-27",
+    "notas": "Los zombis salen de las casas: se enciende el recibidor, abren la puerta y cruzan (alguno sigue viniendo por el fondo). Las heridas salen en todos los zombis y ya no se te pegan a la cara."
+   },
+   {
     "version": "11.8",
     "code": 109,
     "fecha": "2026-12-27",
