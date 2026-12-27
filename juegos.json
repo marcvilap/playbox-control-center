@@ -1515,26 +1515,26 @@
     },
     {
       "id": "gallina",
-      "version": "0.8",
-      "code": 8,
+      "version": "0.9",
+      "code": 9,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.8/Gallina-0.8.apk",
-        "sha256": "3cb394e84756a236f6511a6df30b9fed8412d2ff3bdbc02d8f1dc19ab19ed565",
-        "tam": 125732326,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.9/Gallina-0.9.apk",
+        "sha256": "b96804276bb7bf130fba70c9adea027df8ab4ac8adc70260de89727a9e263054",
+        "tam": 131262101,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.8/Gallina-0.8.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.8/Gallina-0.8.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.9/Gallina-0.9.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.9/Gallina-0.9.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.8/Gallina-0.8-PC.zip",
-        "sha256": "342750ab291459c9974b990a66f201702eeaefb4f1eb70e1ba5fd1e022713231",
-        "tam": 83229238,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.9/Gallina-0.9-PC.zip",
+        "sha256": "d564dd1b7c9d443ca8883e2e7aa59a3c4e257c620e6da2ab9536d5a21a7ed934",
+        "tam": 88748925,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.8/Gallina-0.8-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.9/Gallina-0.9-PC.zip.parte00"
         ]
       },
-      "notas": "Historia nueva en el globo: la gallina duerme y ronca, alguien estornuda y se despierta. Subtítulos pequeños en todo lo que dice la voz. La misión, en un cartel del globo y en una tarjeta al entrar en la granja. Cesta de huevos más grande, para seis huevos. Césped, árboles de hojitas, colinas brillantes y un arco nuevo. Sol nuevo con gafas de espejo. Todos los carteles con el mismo cristal morado.",
+      "notas": "Pollo nuevo: pelo fino y nítido, ojos y pico limpios y alas de plumas. De momento, el pollo de antes está enfrente, al otro lado de la granja y al mismo tamaño, para compararlos.",
       "juego": {
         "id": "gallina",
         "nombre": "Crazy Pollo",
@@ -1630,7 +1630,7 @@
           }
         ]
       },
-      "firma": "tU6BLvjXHQDubD7vuvCzKjkPiWgJ85MVBD+83V0iX9Dnpou5bs6bgtE0NZx/atf/pOnOFGfsKiWGf1UAfApQCQ=="
+      "firma": "JEi+szwQ0BW83v+bBL3hFVGxSPRCUSFNvmS/i7WivF5ngb2o/jinFLKk32K7YYfpJE6QU3p+b4FxKZsDIpNdAA=="
     }
   ]
 }

@@ -2,6 +2,11 @@
  "juegos": {
   "doorsclosing": [
    {
+    "version": "0.15",
+    "code": 15,
+    "notas": "Gran premio en cada planta, siempre enfrente del ascensor. Truco nuevo de preguntas, balanza arreglada, ciudad nueva desde el ascensor y una música distinta en cada sala."
+   },
+   {
     "version": "0.14",
     "code": 14,
     "notas": "El truco del pulso ya funciona. Se llega bien a los trucos pegados a la pared, se coge con agarre o con gatillo, y gana siempre lo que está más cerca de la mano."
@@ -141,6 +146,12 @@
    }
   ],
   "gallina": [
+   {
+    "version": "0.9",
+    "code": 9,
+    "fecha": "2026-12-27",
+    "notas": "Pollo nuevo: pelo fino y nítido, ojos y pico limpios y alas de plumas. De momento, el pollo de antes está enfrente, al otro lado de la granja y al mismo tamaño, para compararlos."
+   },
    {
     "version": "0.8",
     "code": 8,
