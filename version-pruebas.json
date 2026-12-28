@@ -1,12 +1,12 @@
 {
-  "version": "0.9.109",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.109.exe",
-  "sha256": "760e2ba0a7987650d76690a1762d1e9e023ccf63515aaf19d0e5cdd1164a4053",
-  "firma": "Jw5alyVOP90FU8qycP0GVOAUJ8l2cQb79ZPAhSwsV9GrrIv9N8OwYrM9cDVUzF4XDV+vl/Km8UQrs+tooBAVDQ==",
-  "notas": "Más fácil de usar: a la vista solo lo que cambia en cada grupo, y lo demás en «Ajustes del juego». «Empezar partida» siempre a mano. «No afectes nada» se quita también desde Inicio. Las medidas de la sala se eligen una vez para todos los juegos, en Ajustes.",
+  "version": "0.9.110",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.110.exe",
+  "sha256": "bceb15ebaaa4917be8ec2d03cd9d9dda159547d30f747609e0e50d00fa681705",
+  "firma": "guKDh28c1hc0tRlGNkYiftdyc394VMsrN9kEiTw979PzZkW4+xynxddpDGqHcPEWDntuOeOysUuIa5uyO/9NBw==",
+  "notas": "Carátula de Voltio, el laser tag de robots, en la pestaña Juegos.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.109-mac",
-    "sha256": "c51f1c5eacfb4304c78c254f8aca4527fcd94ce7f12cd6b3b1764ea8817e79b2",
-    "firma": "c80x7i/wRPUqqfY6JGxfKRya1PWJJgLBmJpSJtvE0T/runQNGjXM2rItT76cxslAnn+FvI/ExpwT3nUevsd/Aw=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.110-mac",
+    "sha256": "838ff87a791cb69336cd8f0361ba223ec0c1f0c1ffa4597cbc589291768c3241",
+    "firma": "esELInvlVSmzTtIN9Ph4wybIrzX9T8lmhR8uqwyuWIMb3eWjL/CoRnNakv6Ks0iboY2mJWllbJ0V+PF6hkPlAQ=="
   }
 }
