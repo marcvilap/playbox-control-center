@@ -1636,27 +1636,28 @@
     },
     {
       "id": "voltio",
-      "version": "0.6",
-      "code": 6,
+      "version": "0.7",
+      "code": 7,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.6/Voltio-0.6.apk",
-        "sha256": "711667dac5946b2444af879094799c2a597fa0a6f18d07bd12db9e84e33f2eb9",
-        "tam": 183513373,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.7/Voltio-0.7.apk",
+        "sha256": "4683347bfb776efa1dd6919967638a4ea0d059e62659686615aa5360e07db3d1",
+        "tam": 196163375,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.6/Voltio-0.6.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.6/Voltio-0.6.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.7/Voltio-0.7.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.7/Voltio-0.7.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.7/Voltio-0.7.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.6/Voltio-0.6-PC.zip",
-        "sha256": "467c02bc139fa6e571179f7fc190b0d9f474b5fb02f506d9e61cb517286fd434",
-        "tam": 139151256,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.7/Voltio-0.7-PC.zip",
+        "sha256": "591c29216abc38ff8665ac5c0851aabd1471ae0ede99aa8918da84584d6d51b1",
+        "tam": 150696268,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.6/Voltio-0.6-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.6/Voltio-0.6-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.7/Voltio-0.7-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.7/Voltio-0.7-PC.zip.parte01"
         ]
       },
-      "notas": "Cuatro sitios nuevos: La Central, con bobinas que sueltan rayos; La Nave, con el espacio por las ventanas; El Metro, con un tren que pasa, y La Fábrica, con brazos que sueldan robots. Recorrido: la partida pasa por los seis sitios, tres minutos en cada uno. Entre uno y otro se va la luz, cae un rayo gigante y el sitio se deshace en chispas que montan el siguiente. Botones del rayo que abren ventanas y persianas que suben y bajan. Música, sonidos y voces propios de cada sitio.",
+      "notas": "La Central, hecha entera de nuevo y con la calidad del templo: los muros son máquinas de verdad, con bobinas, válvulas, cuadros y relojes. Alrededor hay una central eléctrica completa, con un generador gigante que gira, una turbina, transformadores y rayos que iluminan toda la nave. La Nave, El Metro y La Fábrica llegarán rehechas una a una en las próximas versiones.",
       "juego": {
         "id": "voltio",
         "nombre": "Voltio",
@@ -1802,7 +1803,7 @@
           }
         ]
       },
-      "firma": "Djt4s1zQJkzd3UKiwqrcTBiCiVoGJJfBEQGDwZhKAfMGXaklU1MXIC+0jhY81hynhkMoULG6og/gY71qBu1uBg=="
+      "firma": "1kJi7zudpRlyRfVWSy4BLyxreLNCrqBa8/yAr+pEJkkcoQ38X9VjFfFsqOg5boR5ZfbWSRVTs5QF3RfcIcdSBw=="
     },
     {
       "id": "terror",

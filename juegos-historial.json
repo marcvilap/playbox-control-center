@@ -1021,6 +1021,12 @@
   ],
   "voltio": [
    {
+    "version": "0.7",
+    "code": 7,
+    "fecha": "2026-12-28",
+    "notas": "La Central, hecha entera de nuevo y con la calidad del templo: los muros son máquinas de verdad, con bobinas, válvulas, cuadros y relojes. Alrededor hay una central eléctrica completa, con un generador gigante que gira, una turbina, transformadores y rayos que iluminan toda la nave. La Nave, El Metro y La Fábrica llegarán rehechas una a una en las próximas versiones."
+   },
+   {
     "version": "0.6",
     "code": 6,
     "fecha": "2026-12-28",
