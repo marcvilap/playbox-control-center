@@ -1007,6 +1007,12 @@
   ],
   "terror": [
    {
+    "version": "0.2",
+    "code": 2,
+    "fecha": "2026-12-28",
+    "notas": "Si abres Terror directamente en las gafas, sale un menú con los diez juegos y eliges apuntando; antes empezaba siempre Somos nueve. Si el juego se ha quedado abierto de antes, cambia solo a la partida que lances desde PlayBox. Al acabar jugando solo, vuelves al menú."
+   },
+   {
     "version": "0.1",
     "code": 1,
     "fecha": "2026-12-28",

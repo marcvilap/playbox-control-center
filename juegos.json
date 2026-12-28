@@ -1806,26 +1806,26 @@
     },
     {
       "id": "terror",
-      "version": "0.1",
-      "code": 1,
+      "version": "0.2",
+      "code": 2,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.1/Terror-0.1.apk",
-        "sha256": "32e1142d7e5fc86cc621f48e1576f06b99895f806d203ccb7d9ced80bcd7e4aa",
-        "tam": 99806274,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.2/Terror-0.2.apk",
+        "sha256": "fd10076c6219f1d442a968c492db4169f2930fc1cf94e739686916200ac8ea7d",
+        "tam": 102957557,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.1/Terror-0.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.1/Terror-0.1.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.2/Terror-0.2.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.2/Terror-0.2.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.1/Terror-0.1-PC.zip",
-        "sha256": "ef1d5127f12345b70571aad99567fadef00bf105ea0891e5e32ca93b1f437075",
-        "tam": 57024665,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.2/Terror-0.2-PC.zip",
+        "sha256": "702bb9580545052f7ac6e3b8db6f9083e5ca4e1d27825aa5bed4cea468746736",
+        "tam": 60174884,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.1/Terror-0.1-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.2/Terror-0.2-PC.zip.parte00"
         ]
       },
-      "notas": "Primera versión. Diez juegos de miedo para adultos, de 2 a 8 personas: Somos nueve, Shhh, Turno de noche, La sesión, Matadero, Cencerros, Fosa, No abras, En directo y Que no se apague. Se elige cuál al preparar la partida. Todavía sin probar en gafas.",
+      "notas": "Si abres Terror directamente en las gafas, sale un menú con los diez juegos y eliges apuntando; antes empezaba siempre Somos nueve. Si el juego se ha quedado abierto de antes, cambia solo a la partida que lances desde PlayBox. Al acabar jugando solo, vuelves al menú.",
       "juego": {
         "id": "terror",
         "nombre": "Terror",
@@ -1975,7 +1975,7 @@
           }
         ]
       },
-      "firma": "PndlCzzlqU2zyencomuSFKXf6IlIn3gMHYpSYxcTfVcSxbSrtwJQhe8xy5g068e0TAsJUxPjI7jSbWBel7jrDA=="
+      "firma": "LIhp9PxkicQpscjdIg8Y0Rg54PO78eQIwtnHZidwjUTTM4VBjWH/lcN0mDPjCvcud/BMp8e0MAbPnliNl9igBw=="
     },
     {
       "id": "reventar",
