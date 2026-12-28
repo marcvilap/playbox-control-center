@@ -1,5 +1,13 @@
 {
  "juegos": {
+  "camaralenta": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-28",
+    "notas": "Juego nuevo. Una gala con las balas a cámara lenta: bolas de cristal que ves venir y que rebotan en las paredes. Esquívalas con el cuerpo o desvíalas con la bandeja de la otra mano. Cuando suena «¡acción!», todas van de golpe cinco veces más rápido durante un momento. Por equipos o todos contra todos, práctica al empezar y rivales de la máquina si falta gente."
+   }
+  ],
   "doorsclosing": [
    {
     "version": "0.16",
@@ -162,6 +170,22 @@
     "notas": "La sala de espera de PlayBox: una feria de noche con ocho casetas para jugar mientras se espera."
    }
   ],
+  "flechados": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-28",
+    "notas": "Juego nuevo. Un reino de nubes y ballestas de Cupido con flechas que vuelan. Si te dan, te enamoras y pasas a su equipo; la ronda acaba cuando todos son del mismo color y vuelve a empezar. Gana quien más flechazos acierta. Tarda segundo y medio en salir la flecha siguiente. Práctica al empezar y rivales de la máquina si falta gente."
+   }
+  ],
+  "fogonazo": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-28",
+    "notas": "Juego nuevo. Un salón de palacio a oscuras. Solo se ve cuando alguien dispara: el fogonazo ilumina la sala y te delata. Cada máscara lleva una joya que brilla un poco. Si corres, se te enciende una vela encima. A menos de dos metros siempre ves la silueta del otro, para no chocar. Práctica al empezar y rivales de la máquina si falta gente."
+   }
+  ],
   "gallina": [
    {
     "version": "0.9",
@@ -204,6 +228,14 @@
     "code": 1,
     "fecha": "2026-12-24",
     "notas": "Juego nuevo: dos equipos, una gallina gigante que pone huevos, bichos blanditos que nacen al estrujarlos y una mano de goma para robarlos. De 1 a 8 jugadores."
+   }
+  ],
+  "golatiros": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-28",
+    "notas": "Juego nuevo. Un estadio de tebeo de los años setenta, un balón enorme que flota y dos porterías. El balón no se toca: se empuja a tiros de aire. Si le das a un rival, se marea dos segundos y medio y no puede tirar. Dos partes, con cambio de campo, rojos contra azules. Práctica al empezar y rivales de la máquina si falta gente."
    }
   ],
   "lagohelado": [
@@ -955,6 +987,22 @@
     "code": 1,
     "fecha": "2026-11-28",
     "notas": "Juego nuevo: Batalla Pirata. Dos equipos, cada uno en su barco: cañones, tablas, tormenta y kraken. Primera versión, sin probar aún en las gafas."
+   }
+  ],
+  "reventar": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-28",
+    "notas": "Juego nuevo. Sois muñecos hinchables en un castillo hinchable y las pistolas inflan: cinco chorros de aire y el rival revienta en confeti. Si te hinchan, tira del tapón de la barriga con el botón de agarre para soltar aire. Correr te hincha. Detrás de los pilares te cubres. Todos contra todos o por equipos, práctica al empezar y rivales de la máquina si falta gente."
+   }
+  ],
+  "sombras": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-28",
+    "notas": "Juego nuevo. Un pueblo de sombras chinescas con un farol en el centro. Al rival no le haces nada: hay que disparar a su sombra, que se alarga por el suelo y las paredes. Cada tiro le hace un agujero y a los cinco se queda sin sombra. Las monedas dan puntos, pero están donde tu sombra es más larga. A media ronda el farol se mueve. Práctica al empezar y rivales de la máquina si falta gente."
    }
   ],
   "terror": [

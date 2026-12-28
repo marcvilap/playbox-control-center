@@ -1976,6 +1976,824 @@
         ]
       },
       "firma": "PndlCzzlqU2zyencomuSFKXf6IlIn3gMHYpSYxcTfVcSxbSrtwJQhe8xy5g068e0TAsJUxPjI7jSbWBel7jrDA=="
+    },
+    {
+      "id": "reventar",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/reventar/0.1/AReventar-0.1.apk",
+        "sha256": "4ee5a9073f7423736291f18b867ffb3aa27428224eef9720915723faf518c93d",
+        "tam": 88481045,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/reventar/0.1/AReventar-0.1.apk.parte00"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/reventar/0.1/AReventar-0.1-PC.zip",
+        "sha256": "fe89ae16f5e2b7f6377ab99962105253bb707ae89101f06fb2f5a3cef6ccc3d5",
+        "tam": 45160246,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/reventar/0.1/AReventar-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Juego nuevo. Sois muñecos hinchables en un castillo hinchable y las pistolas inflan: cinco chorros de aire y el rival revienta en confeti. Si te hinchan, tira del tapón de la barriga con el botón de agarre para soltar aire. Correr te hincha. Detrás de los pilares te cubres. Todos contra todos o por equipos, práctica al empezar y rivales de la máquina si falta gente.",
+      "juego": {
+        "id": "reventar",
+        "nombre": "¡A reventar!",
+        "paquete": "es.playbox.reventar",
+        "prefijo": "RE",
+        "exePC": "AReventar.exe",
+        "opciones": [
+          {
+            "clave": "modo",
+            "nombre": "Modo de juego",
+            "valores": [
+              "todos",
+              "equipos"
+            ],
+            "etiquetas": [
+              "Todos contra todos",
+              "Por equipos"
+            ],
+            "defecto": "todos"
+          },
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "6",
+              "8",
+              "10",
+              "12"
+            ],
+            "etiquetas": [
+              "6 min",
+              "8 min",
+              "10 min",
+              "12 min"
+            ],
+            "defecto": "8"
+          },
+          {
+            "clave": "ninos",
+            "nombre": "Modo niños (más fácil)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          },
+          {
+            "clave": "maquina",
+            "nombre": "Rivales de la máquina",
+            "valores": [
+              "auto",
+              "no",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "etiquetas": [
+              "Solo si falta gente",
+              "No",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "prueba8",
+            "nombre": "Pista de 8 x 8 con teletransporte (prueba)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          }
+        ]
+      },
+      "firma": "LI3oZpJVj8ANx0WAtQMT21EjXu9aATeMLmWY2Uc1ExUhwVi0YoSgByGDnpov4HQgoPaq9TICZWGwynJ1Cw+9AQ=="
+    },
+    {
+      "id": "flechados",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/flechados/0.1/Flechados-0.1.apk",
+        "sha256": "f47c8b16ecd159ec44067f694e6e51969921102a3bd9990fbb3b21d7915e2c3f",
+        "tam": 88546395,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/flechados/0.1/Flechados-0.1.apk.parte00"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/flechados/0.1/Flechados-0.1-PC.zip",
+        "sha256": "e2e2d77b4ed2fdf699344c0c66cba0cd4f464cde08622706c689db819fe15b82",
+        "tam": 45240272,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/flechados/0.1/Flechados-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Juego nuevo. Un reino de nubes y ballestas de Cupido con flechas que vuelan. Si te dan, te enamoras y pasas a su equipo; la ronda acaba cuando todos son del mismo color y vuelve a empezar. Gana quien más flechazos acierta. Tarda segundo y medio en salir la flecha siguiente. Práctica al empezar y rivales de la máquina si falta gente.",
+      "juego": {
+        "id": "flechados",
+        "nombre": "Flechados",
+        "paquete": "es.playbox.flechados",
+        "prefijo": "FL",
+        "exePC": "Flechados.exe",
+        "opciones": [
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "6",
+              "8",
+              "10",
+              "12"
+            ],
+            "etiquetas": [
+              "6 min",
+              "8 min",
+              "10 min",
+              "12 min"
+            ],
+            "defecto": "8"
+          },
+          {
+            "clave": "ninos",
+            "nombre": "Modo niños (más fácil)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          },
+          {
+            "clave": "maquina",
+            "nombre": "Rivales de la máquina",
+            "valores": [
+              "auto",
+              "no",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "etiquetas": [
+              "Solo si falta gente",
+              "No",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "prueba8",
+            "nombre": "Pista de 8 x 8 con teletransporte (prueba)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          }
+        ]
+      },
+      "firma": "GdfBJjAfFE6S+eofTuS9k6a+yoTgNS+4PKsViI0h7zsYhQtflPNGTA/TLe13LrLLPIOSh2bRGSRdz/QvZTVeAw=="
+    },
+    {
+      "id": "golatiros",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/golatiros/0.1/GolATiros-0.1.apk",
+        "sha256": "34ed2682bb0cbbc685d672b409cb6f820d9906ff7dd20df287ae182ea99f99e9",
+        "tam": 88273015,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/golatiros/0.1/GolATiros-0.1.apk.parte00"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/golatiros/0.1/GolATiros-0.1-PC.zip",
+        "sha256": "575f2b2d9b54efdb366e0ba7802c2389ce6786e9752ca083f7ff68ed70c34830",
+        "tam": 44813754,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/golatiros/0.1/GolATiros-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Juego nuevo. Un estadio de tebeo de los años setenta, un balón enorme que flota y dos porterías. El balón no se toca: se empuja a tiros de aire. Si le das a un rival, se marea dos segundos y medio y no puede tirar. Dos partes, con cambio de campo, rojos contra azules. Práctica al empezar y rivales de la máquina si falta gente.",
+      "juego": {
+        "id": "golatiros",
+        "nombre": "Gol a tiros",
+        "paquete": "es.playbox.golatiros",
+        "prefijo": "GO",
+        "exePC": "GolATiros.exe",
+        "opciones": [
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "6",
+              "8",
+              "10",
+              "12"
+            ],
+            "etiquetas": [
+              "6 min",
+              "8 min",
+              "10 min",
+              "12 min"
+            ],
+            "defecto": "8"
+          },
+          {
+            "clave": "ninos",
+            "nombre": "Modo niños (más fácil)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          },
+          {
+            "clave": "maquina",
+            "nombre": "Rivales de la máquina",
+            "valores": [
+              "auto",
+              "no",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "etiquetas": [
+              "Solo si falta gente",
+              "No",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "prueba8",
+            "nombre": "Pista de 8 x 8 con teletransporte (prueba)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          }
+        ]
+      },
+      "firma": "djX7vRij7dzt0ZAR1MniMJZHeTsbVylGM07zCFf9AXjiO8VeVxz78g7cvK/lbOCsPcvryo4KeptrxgsF0WeqAg=="
+    },
+    {
+      "id": "camaralenta",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/camaralenta/0.1/CamaraLenta-0.1.apk",
+        "sha256": "9a0ef33992490627694400341424858927b6b27b401e289e366ccea07216998c",
+        "tam": 89026267,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/camaralenta/0.1/CamaraLenta-0.1.apk.parte00"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/camaralenta/0.1/CamaraLenta-0.1-PC.zip",
+        "sha256": "af7ce1e1977998ef7e6ae0c5cc77a86daaf4b6d6ede92aaecda8caa9ce8ceb7f",
+        "tam": 45646582,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/camaralenta/0.1/CamaraLenta-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Juego nuevo. Una gala con las balas a cámara lenta: bolas de cristal que ves venir y que rebotan en las paredes. Esquívalas con el cuerpo o desvíalas con la bandeja de la otra mano. Cuando suena «¡acción!», todas van de golpe cinco veces más rápido durante un momento. Por equipos o todos contra todos, práctica al empezar y rivales de la máquina si falta gente.",
+      "juego": {
+        "id": "camaralenta",
+        "nombre": "Cámara lenta",
+        "paquete": "es.playbox.camaralenta",
+        "prefijo": "CL",
+        "exePC": "CamaraLenta.exe",
+        "opciones": [
+          {
+            "clave": "modo",
+            "nombre": "Modo de juego",
+            "valores": [
+              "equipos",
+              "todos"
+            ],
+            "etiquetas": [
+              "Por equipos",
+              "Todos contra todos"
+            ],
+            "defecto": "equipos"
+          },
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "6",
+              "8",
+              "10",
+              "12"
+            ],
+            "etiquetas": [
+              "6 min",
+              "8 min",
+              "10 min",
+              "12 min"
+            ],
+            "defecto": "8"
+          },
+          {
+            "clave": "ninos",
+            "nombre": "Modo niños (más fácil)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          },
+          {
+            "clave": "maquina",
+            "nombre": "Rivales de la máquina",
+            "valores": [
+              "auto",
+              "no",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "etiquetas": [
+              "Solo si falta gente",
+              "No",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "prueba8",
+            "nombre": "Pista de 8 x 8 con teletransporte (prueba)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          }
+        ]
+      },
+      "firma": "Q79ttInPyr8v4NVKEUUcFVNllktu7Ew+Fn37kvyZ0T7hElBDbDSFaaEQNzOswqodk1C7jWlGWxe9uLfjXnwrBg=="
+    },
+    {
+      "id": "sombras",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/sombras/0.1/Sombras-0.1.apk",
+        "sha256": "30cb4a25c6a40440138f540f81260241b8a3d7f102ab6f638fa6f15616c7b79a",
+        "tam": 86076968,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/sombras/0.1/Sombras-0.1.apk.parte00"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/sombras/0.1/Sombras-0.1-PC.zip",
+        "sha256": "282c803eebe52d46a9779f158f7ba1a5cc48b890057075503ea20a143823e15a",
+        "tam": 42862447,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/sombras/0.1/Sombras-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Juego nuevo. Un pueblo de sombras chinescas con un farol en el centro. Al rival no le haces nada: hay que disparar a su sombra, que se alarga por el suelo y las paredes. Cada tiro le hace un agujero y a los cinco se queda sin sombra. Las monedas dan puntos, pero están donde tu sombra es más larga. A media ronda el farol se mueve. Práctica al empezar y rivales de la máquina si falta gente.",
+      "juego": {
+        "id": "sombras",
+        "nombre": "Sombras",
+        "paquete": "es.playbox.sombras",
+        "prefijo": "SO",
+        "exePC": "Sombras.exe",
+        "opciones": [
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "6",
+              "8",
+              "10",
+              "12"
+            ],
+            "etiquetas": [
+              "6 min",
+              "8 min",
+              "10 min",
+              "12 min"
+            ],
+            "defecto": "8"
+          },
+          {
+            "clave": "ninos",
+            "nombre": "Modo niños (más fácil)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          },
+          {
+            "clave": "maquina",
+            "nombre": "Rivales de la máquina",
+            "valores": [
+              "auto",
+              "no",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "etiquetas": [
+              "Solo si falta gente",
+              "No",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "prueba8",
+            "nombre": "Pista de 8 x 8 con teletransporte (prueba)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          }
+        ]
+      },
+      "firma": "O++lfWFixu9gqdvimhfIr4klLNPFlmfgTfdiQ7juWhKmUBYg+8ijwQ6ES32B0CbT5/oiUm9zOeLUVl1WTp0SAQ=="
+    },
+    {
+      "id": "fogonazo",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/fogonazo/0.1/Fogonazo-0.1.apk",
+        "sha256": "7b971487d46887695ce1643d001d01f3fe4aadb36083ce71ecb4c72643994861",
+        "tam": 88309457,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/fogonazo/0.1/Fogonazo-0.1.apk.parte00"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/fogonazo/0.1/Fogonazo-0.1-PC.zip",
+        "sha256": "e204523bb7d3072a82962ea51929fc88ded650bdf899b8a96bd8831de23385c0",
+        "tam": 45194320,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/fogonazo/0.1/Fogonazo-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Juego nuevo. Un salón de palacio a oscuras. Solo se ve cuando alguien dispara: el fogonazo ilumina la sala y te delata. Cada máscara lleva una joya que brilla un poco. Si corres, se te enciende una vela encima. A menos de dos metros siempre ves la silueta del otro, para no chocar. Práctica al empezar y rivales de la máquina si falta gente.",
+      "juego": {
+        "id": "fogonazo",
+        "nombre": "Fogonazo",
+        "paquete": "es.playbox.fogonazo",
+        "prefijo": "FO",
+        "exePC": "Fogonazo.exe",
+        "opciones": [
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "6",
+              "8",
+              "10",
+              "12"
+            ],
+            "etiquetas": [
+              "6 min",
+              "8 min",
+              "10 min",
+              "12 min"
+            ],
+            "defecto": "8"
+          },
+          {
+            "clave": "ninos",
+            "nombre": "Modo niños (más fácil)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          },
+          {
+            "clave": "maquina",
+            "nombre": "Rivales de la máquina",
+            "valores": [
+              "auto",
+              "no",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "etiquetas": [
+              "Solo si falta gente",
+              "No",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "prueba8",
+            "nombre": "Pista de 8 x 8 con teletransporte (prueba)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          }
+        ]
+      },
+      "firma": "pqeSF4BsUYuVRwjb/BDD0mD/aJWMeShcTLXByHK/12TAuskAPqJLsk6+OYcG4f/qJDHdCRS2kuEJCj8Iv64bCw=="
     }
   ]
 }
