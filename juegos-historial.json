@@ -957,6 +957,14 @@
     "notas": "Juego nuevo: Batalla Pirata. Dos equipos, cada uno en su barco: cañones, tablas, tormenta y kraken. Primera versión, sin probar aún en las gafas."
    }
   ],
+  "terror": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-28",
+    "notas": "Primera versión. Diez juegos de miedo para adultos, de 2 a 8 personas: Somos nueve, Shhh, Turno de noche, La sesión, Matadero, Cencerros, Fosa, No abras, En directo y Que no se apague. Se elige cuál al preparar la partida. Todavía sin probar en gafas."
+   }
+  ],
   "voltio": [
    {
     "version": "0.6",

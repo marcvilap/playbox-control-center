@@ -1803,6 +1803,179 @@
         ]
       },
       "firma": "Djt4s1zQJkzd3UKiwqrcTBiCiVoGJJfBEQGDwZhKAfMGXaklU1MXIC+0jhY81hynhkMoULG6og/gY71qBu1uBg=="
+    },
+    {
+      "id": "terror",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.1/Terror-0.1.apk",
+        "sha256": "32e1142d7e5fc86cc621f48e1576f06b99895f806d203ccb7d9ced80bcd7e4aa",
+        "tam": 99806274,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.1/Terror-0.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.1/Terror-0.1.apk.parte01"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.1/Terror-0.1-PC.zip",
+        "sha256": "ef1d5127f12345b70571aad99567fadef00bf105ea0891e5e32ca93b1f437075",
+        "tam": 57024665,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.1/Terror-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Primera versión. Diez juegos de miedo para adultos, de 2 a 8 personas: Somos nueve, Shhh, Turno de noche, La sesión, Matadero, Cencerros, Fosa, No abras, En directo y Que no se apague. Se elige cuál al preparar la partida. Todavía sin probar en gafas.",
+      "juego": {
+        "id": "terror",
+        "nombre": "Terror",
+        "paquete": "es.playbox.terror",
+        "prefijo": "TE",
+        "exePC": "Terror.exe",
+        "opciones": [
+          {
+            "clave": "modo",
+            "nombre": "Juego",
+            "valores": [
+              "nueve",
+              "shhh",
+              "turno",
+              "sesion",
+              "matadero",
+              "cencerros",
+              "fosa",
+              "noabras",
+              "directo",
+              "apague"
+            ],
+            "etiquetas": [
+              "Somos nueve",
+              "Shhh",
+              "Turno de noche",
+              "La sesión",
+              "Matadero",
+              "Cencerros",
+              "Fosa",
+              "No abras",
+              "En directo",
+              "Que no se apague"
+            ],
+            "temas": [
+              "Uno sobra",
+              "No hagas ruido",
+              "Observar",
+              "Ouija",
+              "Esconderse",
+              "Resistir",
+              "Submarino",
+              "Decidir",
+              "Todos contra todos",
+              "A oscuras"
+            ],
+            "imagenes": true,
+            "defecto": "nueve"
+          },
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "normal",
+              "corta",
+              "prueba"
+            ],
+            "etiquetas": [
+              "25-30 min",
+              "15 min",
+              "Prueba rápida"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "dificultad",
+            "nombre": "Miedo",
+            "valores": [
+              "normal",
+              "suave"
+            ],
+            "etiquetas": [
+              "Mucho",
+              "Más suave"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "maquina",
+            "nombre": "Compañeros de la máquina",
+            "valores": [
+              "auto",
+              "no",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "etiquetas": [
+              "Solo si falta gente",
+              "No",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "prueba8",
+            "nombre": "Pista de 8 x 8 con teletransporte (prueba)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          }
+        ]
+      },
+      "firma": "PndlCzzlqU2zyencomuSFKXf6IlIn3gMHYpSYxcTfVcSxbSrtwJQhe8xy5g068e0TAsJUxPjI7jSbWBel7jrDA=="
     }
   ]
 }
