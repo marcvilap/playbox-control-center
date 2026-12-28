@@ -1633,6 +1633,134 @@
         ]
       },
       "firma": "JEi+szwQ0BW83v+bBL3hFVGxSPRCUSFNvmS/i7WivF5ngb2o/jinFLKk32K7YYfpJE6QU3p+b4FxKZsDIpNdAA=="
+    },
+    {
+      "id": "voltio",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.1/Voltio-0.1.apk",
+        "sha256": "59475c7e6abe03d8546fe746c52843f31efe1b455d87f7598f0a6f1da9da2abc",
+        "tam": 87206759,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.1/Voltio-0.1.apk.parte00"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.1/Voltio-0.1-PC.zip",
+        "sha256": "1212b5d0bafca56dcd47cc7768c047535c09aa13286223a43313b58cbb4e4827",
+        "tam": 45566718,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.1/Voltio-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Juego nuevo: laser tag de robots en un estadio, de 1 a 8 jugadores. Dos modos: por equipos y todos contra todos. Se dispara con la palma (gatillo) y el escudo (agarre) devuelve los rayos. Cada impacto te arranca una placa; sin placas te apagas y vuelves a la base a encenderte. Tres tiempos con la pista distinta en cada uno, poderes en el centro y una sobrecarga final en la que todo vale el doble. Si falta gente, juegan robots de la máquina.",
+      "juego": {
+        "id": "voltio",
+        "nombre": "Voltio",
+        "paquete": "es.playbox.voltio",
+        "prefijo": "VO",
+        "exePC": "Voltio.exe",
+        "opciones": [
+          {
+            "clave": "modo",
+            "nombre": "Modo de juego",
+            "valores": [
+              "equipos",
+              "todos"
+            ],
+            "etiquetas": [
+              "Por equipos",
+              "Todos contra todos"
+            ],
+            "defecto": "equipos"
+          },
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "7",
+              "9",
+              "12",
+              "15"
+            ],
+            "etiquetas": [
+              "7 min",
+              "9 min",
+              "12 min",
+              "15 min"
+            ],
+            "defecto": "12"
+          },
+          {
+            "clave": "ninos",
+            "nombre": "Modo niños (más vida y se apunta más fácil)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          },
+          {
+            "clave": "maquina",
+            "nombre": "Robots de la máquina",
+            "valores": [
+              "auto",
+              "no",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "etiquetas": [
+              "Solo si falta gente",
+              "No",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          }
+        ]
+      },
+      "firma": "RXIijTWPZgdO0rCP868qPVXmBBEwiEP14zpqZd4V5MHPBEs2KTocJlNLVxjRgW5IT3XUVvT8QuNcsFVwf+q9AA=="
     }
   ]
 }

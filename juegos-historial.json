@@ -957,6 +957,14 @@
     "notas": "Juego nuevo: Batalla Pirata. Dos equipos, cada uno en su barco: cañones, tablas, tormenta y kraken. Primera versión, sin probar aún en las gafas."
    }
   ],
+  "voltio": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-28",
+    "notas": "Juego nuevo: laser tag de robots en un estadio, de 1 a 8 jugadores. Dos modos: por equipos y todos contra todos. Se dispara con la palma (gatillo) y el escudo (agarre) devuelve los rayos. Cada impacto te arranca una placa; sin placas te apagas y vuelves a la base a encenderte. Tres tiempos con la pista distinta en cada uno, poderes en el centro y una sobrecarga final en la que todo vale el doble. Si falta gente, juegan robots de la máquina."
+   }
+  ],
   "zonacero": [
    {
     "version": "12.1",
