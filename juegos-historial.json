@@ -1029,6 +1029,12 @@
   ],
   "voltio": [
    {
+    "version": "0.8",
+    "code": 8,
+    "fecha": "2026-12-28",
+    "notas": "La Nave, hecha entera de nuevo y con la calidad del templo: muros con taquillas, botellas de oxígeno, mangueras y pantallas encendidas. Alrededor hay una bodega espacial completa, con un gran mirador a un planeta con anillos, ojos de buey, una cápsula de escape, alarmas y carga que flota. El Metro y La Fábrica son los siguientes."
+   },
+   {
     "version": "0.7",
     "code": 7,
     "fecha": "2026-12-28",
