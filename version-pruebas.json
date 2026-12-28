@@ -1,12 +1,12 @@
 {
-  "version": "0.9.111",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.111.exe",
-  "sha256": "cf9bc86de8b51efb221d92e0005319197eebb86ba5b7d4785da1a6d4a11aa925",
-  "firma": "m/PzIxXaEqplNy28IYmCCN5Z0J171JfwLB5KLwDp3vEAVPZ+qzGIdFMrWQDGRca8zchIkIe046P5gULi8UFNBA==",
-  "notas": "Carátula nueva de Voltio, con El Templo, en la pestaña Juegos.",
+  "version": "0.9.112",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.112.exe",
+  "sha256": "1e5447a1a7d8b100bb6b0940305ed3134c8c0f7457a517a9e4d3865b9cf0e1f6",
+  "firma": "tBCUwTT91R1eAsAhVvTm7TFnxfzr+Z0h5uUMrTjjR9VzC12h+2qqwdVHNKYUlRO88kYJf5TgOs9lm+U8QXRxCg==",
+  "notas": "Carátulas de Terror y de sus diez juegos en la pestaña Juegos.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.111-mac",
-    "sha256": "a2f8327cc1e47b6b6ede0a352fc9c181fab2d26b31ee24e8ab182ecf1c159165",
-    "firma": "wfyxnvgJzPPnc1NvOIOeJ2l6Yj5iyxakUWQzjIi2K/ceE+ee3mchZL9aoZX8DxFzaMInUarhMvJ/hPPX/BfJAA=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.112-mac",
+    "sha256": "42849a5e6a164acebf5d59e05e30f55bfce3260ced1f70cfa186486a494dd39a",
+    "firma": "NdOhBMbXfsyc0LKjL/yrpURkNT/tGzThRUEPx1XklzdYtpGiEe02cbqlnm7z36QiPa4Ji4jR4/22e72ThzB1CQ=="
   }
 }
