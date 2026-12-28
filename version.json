@@ -1,12 +1,12 @@
 {
-  "version": "0.9.110",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.110.exe",
-  "sha256": "bceb15ebaaa4917be8ec2d03cd9d9dda159547d30f747609e0e50d00fa681705",
-  "firma": "guKDh28c1hc0tRlGNkYiftdyc394VMsrN9kEiTw979PzZkW4+xynxddpDGqHcPEWDntuOeOysUuIa5uyO/9NBw==",
-  "notas": "Carátula de Voltio, el laser tag de robots, en la pestaña Juegos.",
+  "version": "0.9.111",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.111.exe",
+  "sha256": "cf9bc86de8b51efb221d92e0005319197eebb86ba5b7d4785da1a6d4a11aa925",
+  "firma": "m/PzIxXaEqplNy28IYmCCN5Z0J171JfwLB5KLwDp3vEAVPZ+qzGIdFMrWQDGRca8zchIkIe046P5gULi8UFNBA==",
+  "notas": "Carátula nueva de Voltio, con El Templo, en la pestaña Juegos.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.110-mac",
-    "sha256": "838ff87a791cb69336cd8f0361ba223ec0c1f0c1ffa4597cbc589291768c3241",
-    "firma": "esELInvlVSmzTtIN9Ph4wybIrzX9T8lmhR8uqwyuWIMb3eWjL/CoRnNakv6Ks0iboY2mJWllbJ0V+PF6hkPlAQ=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.111-mac",
+    "sha256": "a2f8327cc1e47b6b6ede0a352fc9c181fab2d26b31ee24e8ab182ecf1c159165",
+    "firma": "wfyxnvgJzPPnc1NvOIOeJ2l6Yj5iyxakUWQzjIi2K/ceE+ee3mchZL9aoZX8DxFzaMInUarhMvJ/hPPX/BfJAA=="
   }
 }
