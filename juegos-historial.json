@@ -959,6 +959,12 @@
   ],
   "voltio": [
    {
+    "version": "0.4",
+    "code": 4,
+    "fecha": "2026-12-28",
+    "notas": "La mano se ve recta al apuntar, ya no doblada hacia arriba. Los robots apoyan bien los pies y llevan luz en la suela. El naranja ya no parece rojo en el marcador. Al eliminarte, un aviso grande y una voz dicen quién ha sido y que sigas las flechas de tu color hasta la base. Las flechas del suelo son más grandes y con una raya. Nueva opción de prueba: pista de 8 x 8 con teletransporte para salas pequeñas."
+   },
+   {
     "version": "0.3",
     "code": 3,
     "fecha": "2026-12-28",

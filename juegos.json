@@ -1636,26 +1636,26 @@
     },
     {
       "id": "voltio",
-      "version": "0.3",
-      "code": 3,
+      "version": "0.4",
+      "code": 4,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.3/Voltio-0.3.apk",
-        "sha256": "7c991521595fd66551de33b4b04bd7c8d4de384b9a4325cbe48c1f4ce0594b5d",
-        "tam": 104053460,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.4/Voltio-0.4.apk",
+        "sha256": "ec56db4d7759b482f68ee63dd6d53d7acdbba90bd32776256ad1a2f4189f8d87",
+        "tam": 104245134,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.3/Voltio-0.3.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.3/Voltio-0.3.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.4/Voltio-0.4.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.4/Voltio-0.4.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.3/Voltio-0.3-PC.zip",
-        "sha256": "d5ef933c54af053a87bb29f6aed88782ba22fb2935f5c57b2a64ddcf75036a38",
-        "tam": 60844042,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.4/Voltio-0.4-PC.zip",
+        "sha256": "9c970ed099677d4d75d52de63f010cb0fda2954d051ce57486c127aaa057b921",
+        "tam": 61153526,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.3/Voltio-0.3-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.4/Voltio-0.4-PC.zip.parte00"
         ]
       },
-      "notas": "Escenario nuevo: El Templo, unas ruinas en la selva de noche, con antorchas, raíces y una cabeza de piedra gigante que despierta en la sobrecarga. Pistas nuevas pensadas para 8x8 y 8 personas: pasillos, esquinas, nichos y ventanas por las que se dispara; ya no se ve la sala entera desde un punto. Entre tiempos los muros se desmontan y se vuelven a montar solos, bloque a bloque. Las losas se encienden con el color de quien las pisa, así que el rastro delata. Si alguien está muy cerca al otro lado de un muro, se ve su silueta para no chocar. Sonido de selva, tambores y fuego. El Estadio sigue ahí: se elige en Escenario. Se pueden poner hasta siete robots de la máquina.",
+      "notas": "La mano se ve recta al apuntar, ya no doblada hacia arriba. Los robots apoyan bien los pies y llevan luz en la suela. El naranja ya no parece rojo en el marcador. Al eliminarte, un aviso grande y una voz dicen quién ha sido y que sigas las flechas de tu color hasta la base. Las flechas del suelo son más grandes y con una raya. Nueva opción de prueba: pista de 8 x 8 con teletransporte para salas pequeñas.",
       "juego": {
         "id": "voltio",
         "nombre": "Voltio",
@@ -1775,10 +1775,23 @@
               "No"
             ],
             "defecto": "auto"
+          },
+          {
+            "clave": "prueba8",
+            "nombre": "Pista de 8 x 8 con teletransporte (prueba)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
           }
         ]
       },
-      "firma": "M7NnV7EtUcmlFV/8M4YlNwUdRTu/mu8dtC7i2kpKqFS4z+YjkfExBH6ZlvtSj6HGG8Syq2TPzQ7XxB0u71uNBQ=="
+      "firma": "Z0Am3scpgdZdfBzsnpHu+ev77L3p2xfVEn73mYGAxXhMA2f1eA1H+2YMo91FTKovNFoNkVKyLuCC630TZ8RSAw=="
     }
   ]
 }
