@@ -1636,25 +1636,25 @@
     },
     {
       "id": "voltio",
-      "version": "0.1",
-      "code": 1,
+      "version": "0.2",
+      "code": 2,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.1/Voltio-0.1.apk",
-        "sha256": "59475c7e6abe03d8546fe746c52843f31efe1b455d87f7598f0a6f1da9da2abc",
-        "tam": 87206759,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.2/Voltio-0.2.apk",
+        "sha256": "91cc26d260d2eb9135abbb514626b07c6b87ed65b26b56840471eaa56e43994f",
+        "tam": 87207191,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.1/Voltio-0.1.apk.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.2/Voltio-0.2.apk.parte00"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.1/Voltio-0.1-PC.zip",
-        "sha256": "1212b5d0bafca56dcd47cc7768c047535c09aa13286223a43313b58cbb4e4827",
-        "tam": 45566718,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.2/Voltio-0.2-PC.zip",
+        "sha256": "198e29cc61068dc9fa425bb4bb28a8db5628922c2f2dc0e32842c7f712354dae",
+        "tam": 45566529,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.1/Voltio-0.1-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.2/Voltio-0.2-PC.zip.parte00"
         ]
       },
-      "notas": "Juego nuevo: laser tag de robots en un estadio, de 1 a 8 jugadores. Dos modos: por equipos y todos contra todos. Se dispara con la palma (gatillo) y el escudo (agarre) devuelve los rayos. Cada impacto te arranca una placa; sin placas te apagas y vuelves a la base a encenderte. Tres tiempos con la pista distinta en cada uno, poderes en el centro y una sobrecarga final en la que todo vale el doble. Si falta gente, juegan robots de la máquina.",
+      "notas": "Juego nuevo: laser tag de robots en un estadio, de 1 a 8 jugadores. Dos modos: por equipos y todos contra todos. Se dispara con la palma (gatillo) y el escudo (agarre) devuelve los rayos. Cada impacto te arranca una placa; sin placas te apagas y vuelves a la base a encenderte. Tres tiempos con la pista distinta en cada uno, poderes en el centro y una sobrecarga final en la que todo vale el doble. Si falta gente, juegan robots de la máquina. El sonido ya no satura cuando disparan muchos a la vez. En la tele, el podio se ve entero.",
       "juego": {
         "id": "voltio",
         "nombre": "Voltio",
@@ -1760,7 +1760,7 @@
           }
         ]
       },
-      "firma": "RXIijTWPZgdO0rCP868qPVXmBBEwiEP14zpqZd4V5MHPBEs2KTocJlNLVxjRgW5IT3XUVvT8QuNcsFVwf+q9AA=="
+      "firma": "6MhN26TE3wj/5/yJLdagcXYnS9o6opaGmQ7sGzO3IsvSlfMmDMOafMxoAhOXzWokz6DA6aPIZbTaqqXnNmCXCA=="
     }
   ]
 }

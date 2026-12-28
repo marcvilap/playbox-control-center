@@ -959,6 +959,12 @@
   ],
   "voltio": [
    {
+    "version": "0.2",
+    "code": 2,
+    "fecha": "2026-12-28",
+    "notas": "Juego nuevo: laser tag de robots en un estadio, de 1 a 8 jugadores. Dos modos: por equipos y todos contra todos. Se dispara con la palma (gatillo) y el escudo (agarre) devuelve los rayos. Cada impacto te arranca una placa; sin placas te apagas y vuelves a la base a encenderte. Tres tiempos con la pista distinta en cada uno, poderes en el centro y una sobrecarga final en la que todo vale el doble. Si falta gente, juegan robots de la máquina. El sonido ya no satura cuando disparan muchos a la vez. En la tele, el podio se ve entero."
+   },
+   {
     "version": "0.1",
     "code": 1,
     "fecha": "2026-12-28",
