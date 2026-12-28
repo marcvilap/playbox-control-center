@@ -959,6 +959,12 @@
   ],
   "voltio": [
    {
+    "version": "0.3",
+    "code": 3,
+    "fecha": "2026-12-28",
+    "notas": "Escenario nuevo: El Templo, unas ruinas en la selva de noche, con antorchas, raíces y una cabeza de piedra gigante que despierta en la sobrecarga. Pistas nuevas pensadas para 8x8 y 8 personas: pasillos, esquinas, nichos y ventanas por las que se dispara; ya no se ve la sala entera desde un punto. Entre tiempos los muros se desmontan y se vuelven a montar solos, bloque a bloque. Las losas se encienden con el color de quien las pisa, así que el rastro delata. Si alguien está muy cerca al otro lado de un muro, se ve su silueta para no chocar. Sonido de selva, tambores y fuego. El Estadio sigue ahí: se elige en Escenario. Se pueden poner hasta siete robots de la máquina."
+   },
+   {
     "version": "0.2",
     "code": 2,
     "fecha": "2026-12-28",
