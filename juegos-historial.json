@@ -444,6 +444,14 @@
     "notas": "Juego de Navidad nuevo: Lago Helado. Hasta 12 niños sobre un lago helado que cruje: esquivar bolas de nieve, coger regalos y no quedarse quieto. Tres rondas y «La Lista de Papá Noel» al final."
    }
   ],
+  "mamut": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-28",
+    "notas": "Juego nuevo. Una hamburguesería prehistórica de plastilina: coges huevos, carne y pan, los asas en el fuego y los lanzas a la boca del animal que lo ha pedido. De 4 a 8 personas se juega por tribus, azules contra naranjas; de 1 a 3, todos juntos contra el Grande, un dinosaurio que se acerca si no le das de comer. Se empieza a oscuras, chocando dos piedras hasta encender el fuego. Si dejas la carne demasiado rato, se quema y el animal la escupe. El pernil gigante se lleva entre dos, o con las dos manos. Una flecha dice a cada uno cuál es su siguiente paso. Al final sale una tablilla con los nombres y los premios."
+   }
+  ],
   "micromacro": [
    {
     "version": "1.67.13",
