@@ -959,6 +959,12 @@
   ],
   "voltio": [
    {
+    "version": "0.6",
+    "code": 6,
+    "fecha": "2026-12-28",
+    "notas": "Cuatro sitios nuevos: La Central, con bobinas que sueltan rayos; La Nave, con el espacio por las ventanas; El Metro, con un tren que pasa, y La Fábrica, con brazos que sueldan robots. Recorrido: la partida pasa por los seis sitios, tres minutos en cada uno. Entre uno y otro se va la luz, cae un rayo gigante y el sitio se deshace en chispas que montan el siguiente. Botones del rayo que abren ventanas y persianas que suben y bajan. Música, sonidos y voces propios de cada sitio."
+   },
+   {
     "version": "0.5",
     "code": 5,
     "fecha": "2026-12-28",

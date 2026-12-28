@@ -1636,26 +1636,27 @@
     },
     {
       "id": "voltio",
-      "version": "0.5",
-      "code": 5,
+      "version": "0.6",
+      "code": 6,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.5/Voltio-0.5.apk",
-        "sha256": "15641c1e8c3da08264c33f6d23edd2c39addc812b8e36c4bf047fdcf63d13d6e",
-        "tam": 105297516,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.6/Voltio-0.6.apk",
+        "sha256": "711667dac5946b2444af879094799c2a597fa0a6f18d07bd12db9e84e33f2eb9",
+        "tam": 183513373,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.5/Voltio-0.5.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.5/Voltio-0.5.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.6/Voltio-0.6.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.6/Voltio-0.6.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.5/Voltio-0.5-PC.zip",
-        "sha256": "20b85aedba178d5201f58805f3bfae5461db54233da3e70dc3baad238ca86c24",
-        "tam": 62201841,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.6/Voltio-0.6-PC.zip",
+        "sha256": "467c02bc139fa6e571179f7fc190b0d9f474b5fb02f506d9e61cb517286fd434",
+        "tam": 139151256,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.5/Voltio-0.5-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.6/Voltio-0.6-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.6/Voltio-0.6-PC.zip.parte01"
         ]
       },
-      "notas": "El Templo se mueve: toca un sol tallado y se abre una ventana en el muro durante unos segundos; losas que suben y bajan solas y cajas de piedra que van y vienen por su carril. El Estadio, lleno: más de dos mil robots que aplauden, saltan cuando marca su equipo y hacen la ola, con banderas y varitas de luz.",
+      "notas": "Cuatro sitios nuevos: La Central, con bobinas que sueltan rayos; La Nave, con el espacio por las ventanas; El Metro, con un tren que pasa, y La Fábrica, con brazos que sueldan robots. Recorrido: la partida pasa por los seis sitios, tres minutos en cada uno. Entre uno y otro se va la luz, cae un rayo gigante y el sitio se deshace en chispas que montan el siguiente. Botones del rayo que abren ventanas y persianas que suben y bajan. Música, sonidos y voces propios de cada sitio.",
       "juego": {
         "id": "voltio",
         "nombre": "Voltio",
@@ -1678,7 +1679,7 @@
           },
           {
             "clave": "duracion",
-            "nombre": "Duración",
+            "nombre": "Duración (en un solo escenario)",
             "valores": [
               "7",
               "9",
@@ -1697,14 +1698,24 @@
             "clave": "sitio",
             "nombre": "Escenario",
             "valores": [
+              "recorrido",
               "templo",
+              "central",
+              "nave",
+              "metro",
+              "fabrica",
               "estadio"
             ],
             "etiquetas": [
+              "Recorrido: los seis, 3 min en cada uno (20 min)",
               "El Templo",
+              "La Central",
+              "La Nave",
+              "El Metro",
+              "La Fábrica",
               "El Estadio"
             ],
-            "defecto": "templo"
+            "defecto": "recorrido"
           },
           {
             "clave": "ninos",
@@ -1791,7 +1802,7 @@
           }
         ]
       },
-      "firma": "p7Dfp3RsNBCEv1D45V+9HlQ+SfG7T8qsfes2ttJfZksNXvmtt4CqOsitzh0NKYyIAbCJTGFalvNSrs8XwjewDA=="
+      "firma": "Djt4s1zQJkzd3UKiwqrcTBiCiVoGJJfBEQGDwZhKAfMGXaklU1MXIC+0jhY81hynhkMoULG6og/gY71qBu1uBg=="
     }
   ]
 }
