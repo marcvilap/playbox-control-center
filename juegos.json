@@ -2803,28 +2803,28 @@
     },
     {
       "id": "mamut",
-      "version": "0.6",
-      "code": 6,
+      "version": "0.7",
+      "code": 7,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.6/MamutExpres-0.6.apk",
-        "sha256": "015a1831c137b701a5fd05d4bda0833485266561e27c086139388500f8d0ec75",
-        "tam": 205618014,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.7/MamutExpres-0.7.apk",
+        "sha256": "6da700b009db3510ffd9a885a47b375fa727dec46e6fce74fac14baab06b6e9c",
+        "tam": 205646683,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.6/MamutExpres-0.6.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.6/MamutExpres-0.6.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.6/MamutExpres-0.6.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.7/MamutExpres-0.7.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.7/MamutExpres-0.7.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.7/MamutExpres-0.7.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.6/mamut-0.6-pc.zip",
-        "sha256": "a694399e9b9d8a16b6f34bdba72a54b8705491c7c1042a0f5cfba8b6406fc24c",
-        "tam": 163462124,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.7/mamut-0.7-pc.zip",
+        "sha256": "3f9eef3261b4f19bfa477416711f638df3bf0dab76c7a6b5962eea28e3d7e793",
+        "tam": 163488340,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.6/mamut-0.6-pc.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.6/mamut-0.6-pc.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.7/mamut-0.7-pc.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.7/mamut-0.7-pc.zip.parte01"
         ]
       },
-      "notas": "Ahora se empieza a oscuras: buscas tus huellas, ves cómo se juega, se sortean las tribus, eliges cavernícola y pruebas a cocinar antes de ir a tu mesa. La espátula se coge de verdad y la comida se deja o se tira en la piedra con la mano. Se sirve en platos, en la repisa, delante del animal que lo ha pedido: cada uno lleva su pedido encima. Alimentos nuevos: coco y pescado, que se pesca con arpón. La boca de la cueva es mucho más grande y el dinosaurio mete la cabeza dentro. Los animales andan de verdad, están mejor proporcionados y no atraviesan la repisa. El fuego tiene volumen, la leña vuela y prende, y las chispas rebotan. El paisaje de fuera es más realista. Al final, un podio enseña quién ha ganado.",
+      "notas": "Arreglo importante: se ha quitado lo que podía hacer parpadear la imagen con fuerza al empezar a salir los pedidos. El fuego es mucho más ligero, sigue teniendo volumen y ahora se ven los troncos. Las cosas se agarran solo con el gatillo; el botón de agarre no hace nada. Si juega una sola persona en una sala pequeña, sale la cueva entera de 8x8 y se mueve con el joystick. El pedido del mamut ya no se queda detrás de su pelo. PlayBox apunta en el diario de la partida a qué velocidad va el juego.",
       "juego": {
         "id": "mamut",
         "nombre": "Mamut Exprés",
@@ -2934,7 +2934,7 @@
           }
         ]
       },
-      "firma": "YeImtXyleC07oa/h/3pPM4c+FdBjOhjKz/ItnSXICZ8+orp8A4aMOppmklfyA1JnnsfpbCra5sAkuT05zGHXBA=="
+      "firma": "a+k9nqAoa8qlVOhuuuzK8KNdgvkpNgzXkDkntmc1073iphQy/QA5LhpAjxmvPlZpLjYQOuCxty4ss+ZqBnCODw=="
     },
     {
       "id": "dirtyaliens",

@@ -462,6 +462,12 @@
   ],
   "mamut": [
    {
+    "version": "0.7",
+    "code": 7,
+    "fecha": "2026-12-29",
+    "notas": "Arreglo importante: se ha quitado lo que podía hacer parpadear la imagen con fuerza al empezar a salir los pedidos. El fuego es mucho más ligero, sigue teniendo volumen y ahora se ven los troncos. Las cosas se agarran solo con el gatillo; el botón de agarre no hace nada. Si juega una sola persona en una sala pequeña, sale la cueva entera de 8x8 y se mueve con el joystick. El pedido del mamut ya no se queda detrás de su pelo. PlayBox apunta en el diario de la partida a qué velocidad va el juego."
+   },
+   {
     "version": "0.6",
     "code": 6,
     "fecha": "2026-12-29",
