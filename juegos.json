@@ -2802,27 +2802,28 @@
     },
     {
       "id": "mamut",
-      "version": "0.4",
-      "code": 4,
+      "version": "0.5",
+      "code": 5,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.4/MamutExpres-0.4.apk",
-        "sha256": "a42f82b69321154ebd2baabddb69aab00e4d76a9cd9fcc87feeb936d49d2ae4a",
-        "tam": 172304953,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.5/MamutExpres-0.5.apk",
+        "sha256": "4c752b8e9d5f30b9d47c6a66b8ea7688e25f0b2b69dc955311311e6f5ed12fa0",
+        "tam": 199163664,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.4/MamutExpres-0.4.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.4/MamutExpres-0.4.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.5/MamutExpres-0.5.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.5/MamutExpres-0.5.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.5/MamutExpres-0.5.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.4/mamut-0.4-pc.zip",
-        "sha256": "a0ce81828852260dfebf31d139cae5d36c0b7852f3d7ef64fe40c561131775b9",
-        "tam": 128418295,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.5/mamut-0.5-pc.zip",
+        "sha256": "7f16389cc21f367a30b07b900688b856d68285db276ee6590a577ef47a91189d",
+        "tam": 157135506,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.4/mamut-0.4-pc.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.4/mamut-0.4-pc.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.5/mamut-0.5-pc.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.5/mamut-0.5-pc.zip.parte01"
         ]
       },
-      "notas": "Arreglado lo que se veía roto en las gafas: los triángulos negros al mirar afuera y la comida que no aparecía al ponerla en la losa.",
+      "notas": "Seis animales nuevos en 3D con boca, dientes y ojos de verdad; un tigre dientes de sable y un perezoso en lugar del armadillo y el sapo, y un T-Rex más grande al final. Cueva mucho más alta y profunda, pensada para 8x8. Mesa de trabajo para cada tribu, con la maza, el hacha y carteles de los pasos: el huevo y el pernil enteros ya no sacan una herramienta, te avisa de cuál va primero. Fuego nuevo debajo de la losa, con brasas y chispas. La raya de lanzar es blanca.",
       "juego": {
         "id": "mamut",
         "nombre": "Mamut Exprés",
@@ -2932,7 +2933,7 @@
           }
         ]
       },
-      "firma": "ynsz1zCo55L1a5zx2lCk97KCoY1u6yFdLyXJGycaHpoX+trzsJEZNQbELgJLLCBvO3J5EmFhzxUF+01fFO6BAA=="
+      "firma": "cFyCvbSmRlDYUKqhZvE7dikFG2jL/XxHxz8Z/fNCPELdn23rMhSQ775IFx+yKn2bm9LnoxRXFJLnzeyH8XM4Ag=="
     }
   ]
 }
