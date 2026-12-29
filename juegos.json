@@ -2804,28 +2804,28 @@
     },
     {
       "id": "mamut",
-      "version": "0.8",
-      "code": 8,
+      "version": "0.9",
+      "code": 9,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.8/MamutExpres-0.8.apk",
-        "sha256": "eeeb8b5ff0739e33376ada2ccfef7758cf6d5c7e354749cbaa0970594e22cc82",
-        "tam": 207421787,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9.apk",
+        "sha256": "d72b8f65f2f127b91d5171e294bc7394cd876af332a55254aacfbdf6900ada26",
+        "tam": 209434392,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.8/MamutExpres-0.8.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.8/MamutExpres-0.8.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.8/MamutExpres-0.8.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.8/mamut-0.8-pc.zip",
-        "sha256": "5449e921a0eb687e81fefc0fd9ed0baf807796e5ae1883d5fc96a05708d79390",
-        "tam": 166934615,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9-PC.zip",
+        "sha256": "707a5e95f1bdf19e1cdad52eaaaec7d720663eb586388627629681dac1923b8e",
+        "tam": 166246777,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.8/mamut-0.8-pc.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.8/mamut-0.8-pc.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9-PC.zip.parte01"
         ]
       },
-      "notas": "Los ocho cavernícolas, rehechos con volumen: se ven bien por delante, de lado y por detrás, y la ropa sigue a las piernas. Tres platos nuevos en los puestos del fondo: salchichas al palo (gíralas sobre la llama), zumo (aplasta la fruta con la mano) y miel (duerme a las abejas con humo). A veces piden dos cosas a la vez: 2 puntos más si van en el mismo plato. Las figuras del podio ya se ven bien de cara, el dinosaurio se va antes de que baje la tablilla de premios y ningún animal se mete en el muro.",
+      "notas": "Los ocho cavernícolas, con la cabeza redonda por detrás, orejas, cuello, pelo en 3D y manos nuevas. El pedido se ve entero encima de la repisa y los animales ya no se meten en ella. Termómetro para ver cuánto le falta a la comida. La salchicha va siempre clavada en el palo y se puede soltar. Miel más clara: antorcha de humo ya encendida junto a la colmena. Cestas trenzadas, platos de piedra y pernil gigante colgado de una vara. El pájaro corre en su rueda, a la vista. Al fondo, un comedor con tragaperras. Palmeras y plantas nuevas.",
       "juego": {
         "id": "mamut",
         "nombre": "Mamut Exprés",
@@ -2935,7 +2935,7 @@
           }
         ]
       },
-      "firma": "9PhaADZUcMGGPFTnK1Q0AuZDvo6bHrgOq5e3bXA6XttRKmrQmAU5F9xdWSwpjHlgGi7PDjAPgahqfpHGOXgxCA=="
+      "firma": "j39Pw+eD7q6v5ZfaML+5FTfEHowg+F9eo8dtLctNf1UJD9sw6pfcC6BGxj2Jrj/qxpkmkmjFYCT5DttmhbgvBA=="
     },
     {
       "id": "dirtyaliens",
