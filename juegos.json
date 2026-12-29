@@ -1636,29 +1636,29 @@
     },
     {
       "id": "voltio",
-      "version": "0.13",
-      "code": 13,
+      "version": "0.14",
+      "code": 14,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13.apk",
-        "sha256": "51d21bf92d824857fa9b758147750ddfcb9c521534a34c236d6388aeae344edb",
-        "tam": 239391234,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14.apk",
+        "sha256": "f13afba03a7e5876f6b6be74bd7432362b31c29cefb044dd4e4e49a2290cbe56",
+        "tam": 240593751,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13-PC.zip",
-        "sha256": "469f0e54a6ee3fe19d59490d8b44b826b26b90b0f5fe1c51031d8d6c02150811",
-        "tam": 199413653,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14-PC.zip",
+        "sha256": "38028f281c6afd9e62467222b40a24e074d6e53b39133ea4d508a7c5642ebce6",
+        "tam": 200664214,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14-PC.zip.parte02"
         ]
       },
-      "notas": "El Templo tiene dos altares que suben: ponte encima, quédate quieto y te llevan por encima de los muros para disparar a los de abajo unos 20 segundos. Desde abajo también se le puede dar a quien está arriba. Cuando el altar baja, descansa un momento antes de volver a subir. Los robots de la máquina también suben y apuntan hacia arriba.",
+      "notas": "La Central tiene una pasarela a casi tres metros: subes en un montacargas, caminas de verdad por arriba y bajas por cualquiera de las dos puntas. Caben dos personas arriba, así que te puedes encontrar a un rival de cara. Con gente encima el generador se va cargando y a los 26 segundos descarga: hay que bajar antes. A veces sale un poder en lo alto de la pasarela. Las tres pistas de La Central son nuevas.",
       "juego": {
         "id": "voltio",
         "nombre": "Voltio",
@@ -1808,7 +1808,7 @@
           }
         ]
       },
-      "firma": "x2pHmPjh/KDZGsqtN/AvzQNmlxNuCpeyJLWlOcWkCBPZWeWRU3IOTL9E9j0PD0DIVE3su+F4ADqgHlAA5rQJBw=="
+      "firma": "OqBLIMP9qxt3dBNLgqlcOlDsFnXIedu2bEkYoYAD0RVFjJKWJxXwTHRjO2XhxUmm4CMSp/UbWUVVNKLtUFLkDA=="
     },
     {
       "id": "terror",

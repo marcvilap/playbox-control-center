@@ -1081,6 +1081,12 @@
   ],
   "voltio": [
    {
+    "version": "0.14",
+    "code": 14,
+    "fecha": "2026-12-29",
+    "notas": "La Central tiene una pasarela a casi tres metros: subes en un montacargas, caminas de verdad por arriba y bajas por cualquiera de las dos puntas. Caben dos personas arriba, así que te puedes encontrar a un rival de cara. Con gente encima el generador se va cargando y a los 26 segundos descarga: hay que bajar antes. A veces sale un poder en lo alto de la pasarela. Las tres pistas de La Central son nuevas."
+   },
+   {
     "version": "0.13",
     "code": 13,
     "fecha": "2026-12-29",
