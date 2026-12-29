@@ -2798,26 +2798,27 @@
     },
     {
       "id": "mamut",
-      "version": "0.1",
-      "code": 1,
+      "version": "0.2",
+      "code": 2,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.1/MamutExpres-0.1.apk",
-        "sha256": "576a626532d55df424d323909f0b9f7bedcaa333ffe2b56993417a41b9cc9c59",
-        "tam": 96592223,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.2/MamutExpres-0.2.apk",
+        "sha256": "c6054f0a04e397a5af12cb9ce5229b0159055e0acfb86b8c3ae00e1d05594cfd",
+        "tam": 170121861,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.1/MamutExpres-0.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.1/MamutExpres-0.1.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.2/MamutExpres-0.2.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.2/MamutExpres-0.2.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.1/MamutExpres-0.1-PC.zip",
-        "sha256": "c3e65b4aae4a263c0a6480f77f01fe411e5d5f4d692b10031693e1045714129d",
-        "tam": 53734347,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.2/mamut-0.2-pc.zip",
+        "sha256": "388bc34a314c1a5e895d41bee686af826a3729cddf60b5a11b39b06ed6334db1",
+        "tam": 126306022,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.1/MamutExpres-0.1-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.2/mamut-0.2-pc.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.2/mamut-0.2-pc.zip.parte01"
         ]
       },
-      "notas": "Juego nuevo. Una hamburguesería prehistórica de plastilina: coges huevos, carne y pan, los asas en el fuego y los lanzas a la boca del animal que lo ha pedido. De 4 a 8 personas se juega por tribus, azules contra naranjas; de 1 a 3, todos juntos contra el Grande, un dinosaurio que se acerca si no le das de comer. Se empieza a oscuras, chocando dos piedras hasta encender el fuego. Si dejas la carne demasiado rato, se quema y el animal la escupe. El pernil gigante se lleva entre dos, o con las dos manos. Una flecha dice a cada uno cuál es su siguiente paso. Al final sale una tablilla con los nombres y los premios.",
+      "notas": "El juego se parece mucho más a su carátula: la cueva, el fuego, el suelo, el valle con los volcanes, los cavernícolas, los animales y la comida son nuevos. El rótulo de MAMUT EXPRÉS cuelga en la boca de la cueva. Los animales se mueven de forma más suave. Las tablillas de los marcadores se leen mejor. Las reglas y la partida son las mismas.",
       "juego": {
         "id": "mamut",
         "nombre": "Mamut Exprés",
@@ -2927,7 +2928,7 @@
           }
         ]
       },
-      "firma": "CslUTBSTGRo80vliia8NOvF8aCUswhnSPfALMY7muN3aCAZMokdWZ8GZ/dZpgWTWOceFH7czvakhfmB21Wo0BQ=="
+      "firma": "czxCM26blkZXwANXJN9qpgLS9xTuuWq+95km6BETrbf0mPMeSbQwFT9Ye3muSMBgrprzVsanTQr0YLgvxJTXCg=="
     }
   ]
 }

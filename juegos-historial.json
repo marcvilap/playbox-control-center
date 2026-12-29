@@ -446,6 +446,12 @@
   ],
   "mamut": [
    {
+    "version": "0.2",
+    "code": 2,
+    "fecha": "2026-12-29",
+    "notas": "El juego se parece mucho más a su carátula: la cueva, el fuego, el suelo, el valle con los volcanes, los cavernícolas, los animales y la comida son nuevos. El rótulo de MAMUT EXPRÉS cuelga en la boca de la cueva. Los animales se mueven de forma más suave. Las tablillas de los marcadores se leen mejor. Las reglas y la partida son las mismas."
+   },
+   {
     "version": "0.1",
     "code": 1,
     "fecha": "2026-12-28",
