@@ -1,12 +1,12 @@
 {
-  "version": "0.9.112",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.112.exe",
-  "sha256": "1e5447a1a7d8b100bb6b0940305ed3134c8c0f7457a517a9e4d3865b9cf0e1f6",
-  "firma": "tBCUwTT91R1eAsAhVvTm7TFnxfzr+Z0h5uUMrTjjR9VzC12h+2qqwdVHNKYUlRO88kYJf5TgOs9lm+U8QXRxCg==",
-  "notas": "Carátulas de Terror y de sus diez juegos en la pestaña Juegos.",
+  "version": "0.9.114",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.114.exe",
+  "sha256": "ae4bba5b3e375662155b76470e2e677bad74332b429d482026bc4279d3cfbaff",
+  "firma": "gYqB0+9C/Frl+Ce6zrxLgeNS6vXyn6kHOPsXsBEB6+I0MAr5XLPDHpU6Mxpyia4PuNhOD10YueWdJD28kx3SBA==",
+  "notas": "Carátula de Mamut Exprés en la pestaña Juegos.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.112-mac",
-    "sha256": "42849a5e6a164acebf5d59e05e30f55bfce3260ced1f70cfa186486a494dd39a",
-    "firma": "NdOhBMbXfsyc0LKjL/yrpURkNT/tGzThRUEPx1XklzdYtpGiEe02cbqlnm7z36QiPa4Ji4jR4/22e72ThzB1CQ=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.114-mac",
+    "sha256": "5d95702f943f887c5bc66982df7e22d5d944f11695a80ea0e44dd5afec8db8bc",
+    "firma": "G8GwctgYgT+iJr8KNRqqteehRXW/VmNBilcuwdG/UhgkiZGKQZ2IRkMtHHeg90WDs9l/+CmEBp463kkhwQF6AA=="
   }
 }
