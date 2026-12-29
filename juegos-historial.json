@@ -1047,6 +1047,12 @@
   ],
   "voltio": [
    {
+    "version": "0.11",
+    "code": 11,
+    "fecha": "2026-12-29",
+    "notas": "El juego ya tiene principio y final. Se empieza a oscuras: cada uno busca sus pies en el suelo, se explica el juego, se sortean los equipos, se elige robot, se prueba el rayo y cada uno va a su puesto antes de que caiga el rayo y se monte el escenario. Los minutos que elijas son los de toda la partida y se reparten por igual entre los escenarios. Al acabar se cuentan los puntos, un rayo cae sobre el ganador y salen el podio, los premios y la tabla de todos."
+   },
+   {
     "version": "0.10",
     "code": 10,
     "fecha": "2026-12-29",
