@@ -1636,28 +1636,28 @@
     },
     {
       "id": "voltio",
-      "version": "0.8",
-      "code": 8,
+      "version": "0.9",
+      "code": 9,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.8/Voltio-0.8.apk",
-        "sha256": "e801ed9b0481737186a4b4dd20317e640ba32e67c6bd99270723c241c7db52fd",
-        "tam": 207601407,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.9/Voltio-0.9.apk",
+        "sha256": "8950034980da37f84e05fb91354be88de3e5ea36ff89f503b5dcb5d6c618030a",
+        "tam": 220792072,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.8/Voltio-0.8.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.8/Voltio-0.8.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.8/Voltio-0.8.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.9/Voltio-0.9.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.9/Voltio-0.9.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.9/Voltio-0.9.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.8/Voltio-0.8-PC.zip",
-        "sha256": "306e8d22655a2b76a4783ca9dc1f1d79912688db784b0eb15c1321b100d33256",
-        "tam": 160682025,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.9/Voltio-0.9-PC.zip",
+        "sha256": "b99d88d37524a63db4f4708a202f2884d6612f309b9a1d67ac0a9bf62216e0df",
+        "tam": 172396545,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.8/Voltio-0.8-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.8/Voltio-0.8-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.9/Voltio-0.9-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.9/Voltio-0.9-PC.zip.parte01"
         ]
       },
-      "notas": "La Nave, hecha entera de nuevo y con la calidad del templo: muros con taquillas, botellas de oxígeno, mangueras y pantallas encendidas. Alrededor hay una bodega espacial completa, con un gran mirador a un planeta con anillos, ojos de buey, una cápsula de escape, alarmas y carga que flota. El Metro y La Fábrica son los siguientes.",
+      "notas": "El Metro es un sitio nuevo, modelado pieza a pieza: andén, bóvedas, escaleras y trenes. En un extremo hay un vagón de verdad: entras por una puerta, sales por la otra y disparas por las ventanillas. Las puertas del vagón se abren y se cierran solas, con pitido y luz roja; nunca las dos a la vez ni con alguien en medio. La mitad de los poderes sale dentro del vagón.",
       "juego": {
         "id": "voltio",
         "nombre": "Voltio",
@@ -1803,7 +1803,7 @@
           }
         ]
       },
-      "firma": "ueiXrrlaIZxXKVyy2Ib0FJ1O/8OGMswmTPQmf/ADIjgmfPIuTCrfdusmP2/bE/5OHNaNz6HyEnhUOyScYOvpAw=="
+      "firma": "RxlmKYC9SC7UtehabFtjsm2nqzVURdpP9tvEorBGGTUOttmvWketuwKRkcxiV0dpcgAPQpEr1aBv/ffbAm3fBA=="
     },
     {
       "id": "terror",
