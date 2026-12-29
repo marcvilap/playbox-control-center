@@ -1636,28 +1636,29 @@
     },
     {
       "id": "voltio",
-      "version": "0.11",
-      "code": 11,
+      "version": "0.12",
+      "code": 12,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.11/Voltio-0.11.apk",
-        "sha256": "67386d9fde055db75a8dcf0f8531c5ce12b5a3f7229339f3fc487ff0219497ce",
-        "tam": 236100970,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12.apk",
+        "sha256": "441ffcdc9e38973c43972db60448f1eb395828c448d8f0968af803d09c30a852",
+        "tam": 238724186,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.11/Voltio-0.11.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.11/Voltio-0.11.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.11/Voltio-0.11.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.11/Voltio-0.11-PC.zip",
-        "sha256": "fa81ce59b3b3cd4af87de9db3991a8f647ff9877273b38854eef5eb830dc1c21",
-        "tam": 185996874,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12-PC.zip",
+        "sha256": "8b696d7f769d2c4101b9b4c2d804f4d9bc445ab4060cf1c5a36471f871ad269e",
+        "tam": 198750367,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.11/Voltio-0.11-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.11/Voltio-0.11-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12-PC.zip.parte02"
         ]
       },
-      "notas": "El juego ya tiene principio y final. Se empieza a oscuras: cada uno busca sus pies en el suelo, se explica el juego, se sortean los equipos, se elige robot, se prueba el rayo y cada uno va a su puesto antes de que caiga el rayo y se monte el escenario. Los minutos que elijas son los de toda la partida y se reparten por igual entre los escenarios. Al acabar se cuentan los puntos, un rayo cae sobre el ganador y salen el podio, los premios y la tabla de todos.",
+      "notas": "El Templo tiene árboles enteros, con ramas, copa y palmeras. El escenario se elige a la vista en PlayBox y también en la gafa cuando se juega solo. Pausa para todos manteniendo el botón de menú, y salir de la partida desde ahí. El monitor puede pausar, saltar y reiniciar desde PlayBox.",
       "juego": {
         "id": "voltio",
         "nombre": "Voltio",
@@ -1665,6 +1666,29 @@
         "prefijo": "VO",
         "exePC": "Voltio.exe",
         "opciones": [
+          {
+            "clave": "kit",
+            "nombre": "Escenario",
+            "valores": [
+              "recorrido",
+              "templo",
+              "central",
+              "nave",
+              "metro",
+              "fabrica",
+              "estadio"
+            ],
+            "etiquetas": [
+              "Los seis seguidos",
+              "El Templo",
+              "La Central",
+              "La Nave",
+              "El Metro",
+              "La Fábrica",
+              "El Estadio"
+            ],
+            "defecto": "recorrido"
+          },
           {
             "clave": "modo",
             "nombre": "Modo de juego",
@@ -1679,8 +1703,8 @@
             "defecto": "equipos"
           },
           {
-            "clave": "minutos",
-            "nombre": "Minutos de toda la partida (se reparten por igual)",
+            "clave": "duracion",
+            "nombre": "Duración de toda la partida",
             "valores": [
               "10",
               "12",
@@ -1698,29 +1722,6 @@
               "30 min"
             ],
             "defecto": "20"
-          },
-          {
-            "clave": "sitio",
-            "nombre": "Escenario",
-            "valores": [
-              "recorrido",
-              "templo",
-              "central",
-              "nave",
-              "metro",
-              "fabrica",
-              "estadio"
-            ],
-            "etiquetas": [
-              "Recorrido: los seis",
-              "El Templo",
-              "La Central",
-              "La Nave",
-              "El Metro",
-              "La Fábrica",
-              "El Estadio"
-            ],
-            "defecto": "recorrido"
           },
           {
             "clave": "ninos",
@@ -1807,7 +1808,7 @@
           }
         ]
       },
-      "firma": "SsisLmMk2VtF9oxYGdOfr94XzmlB4rJTHoulgZ+5GVr+DVjD8g9rV6I6VnMy6/aE9ele0OYv0kBUmOEmBKNaAw=="
+      "firma": "xx8PfUmzAI8gpEkzub1OWHtgRMI4eFMzee94NjConlyZwErbogNIFApQsHX77tVMTQRbm16i+vn/odID5qaDAw=="
     },
     {
       "id": "terror",

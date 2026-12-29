@@ -1053,6 +1053,12 @@
   ],
   "voltio": [
    {
+    "version": "0.12",
+    "code": 12,
+    "fecha": "2026-12-29",
+    "notas": "El Templo tiene árboles enteros, con ramas, copa y palmeras. El escenario se elige a la vista en PlayBox y también en la gafa cuando se juega solo. Pausa para todos manteniendo el botón de menú, y salir de la partida desde ahí. El monitor puede pausar, saltar y reiniciar desde PlayBox."
+   },
+   {
     "version": "0.11",
     "code": 11,
     "fecha": "2026-12-29",
