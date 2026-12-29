@@ -1035,6 +1035,12 @@
   ],
   "voltio": [
    {
+    "version": "0.10",
+    "code": 10,
+    "fecha": "2026-12-29",
+    "notas": "La Fábrica es un sitio nuevo, modelado pieza a pieza: estanterías de cinco metros, la cinta donde se montan los robots, muelles, carretilla y oficina. Cuatro brazos amarillos sueldan sin parar y los robots recién hechos pasan colgados del carril. Con esta, La Central, La Nave, El Metro y La Fábrica están rehechos."
+   },
+   {
     "version": "0.9",
     "code": 9,
     "fecha": "2026-12-29",
