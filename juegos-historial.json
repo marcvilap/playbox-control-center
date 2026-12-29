@@ -1099,6 +1099,12 @@
   ],
   "voltio": [
    {
+    "version": "0.16",
+    "code": 16,
+    "fecha": "2026-12-29",
+    "notas": "Quitado lo que podía dejar la imagen a saltos y parpadeando muy fuerte en mitad de la partida: el juego ya no cambia la resolución mientras se juega. Si las gafas van justas, quita adornos de fuera de la pista. PlayBox apunta a qué velocidad va cada escenario."
+   },
+   {
     "version": "0.15",
     "code": 15,
     "fecha": "2026-12-29",
