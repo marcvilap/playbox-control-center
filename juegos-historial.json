@@ -1111,6 +1111,12 @@
   ],
   "voltio": [
    {
+    "version": "0.17",
+    "code": 17,
+    "fecha": "2026-12-29",
+    "notas": "El Estadio estrena la media pista: avisa, sube metro y medio con todos los que estén en ella y se dispara de una mitad a otra; luego baja y sube la otra. Muros nuevos en El Estadio: pantallas LED, altavoces, focos, cristal con neón, torres de aluminio y cajas de gira. Tres pistas nuevas en El Estadio, pensadas para verse entre las dos alturas. En La Central, el poder que sale en la pasarela ya se ve a su altura."
+   },
+   {
     "version": "0.16",
     "code": 16,
     "fecha": "2026-12-29",
