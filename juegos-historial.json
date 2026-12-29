@@ -24,6 +24,12 @@
   ],
   "dirtyaliens": [
    {
+    "version": "0.3",
+    "code": 3,
+    "fecha": "2026-12-29",
+    "notas": "El camino entero, en gris: se anda de verdad por los 17 sitios, desde Little Italy hasta el otro planeta, en una sala de 8 x 8. Una flecha en el suelo dice hacia dónde ir. Con A o X se pasa al sitio siguiente y con B o Y al anterior. En las opciones se elige entre el camino y el bicho del chándal. El bicho lleva manos nuevas, saluda mejor, tiene la cara más limpia y ya no tuerce la cabeza al girarse."
+   },
+   {
     "version": "0.1",
     "code": 1,
     "fecha": "2026-12-29",

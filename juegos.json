@@ -2939,35 +2939,49 @@
     },
     {
       "id": "dirtyaliens",
-      "version": "0.1",
-      "code": 1,
+      "version": "0.3",
+      "code": 3,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.1/DirtyAliens-0.1.apk",
-        "sha256": "ee69febdbe1c3fe133c9f1cec8caa896627ac4ec7ae181e9f1e4379a5b16d248",
-        "tam": 133599637,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.3/DirtyAliens-0.3.apk",
+        "sha256": "b9ca02a158d7844c21c575466e75472e9b197e6dde63e253efcb4a7963b8a847",
+        "tam": 134663429,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.1/DirtyAliens-0.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.1/DirtyAliens-0.1.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.3/DirtyAliens-0.3.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.3/DirtyAliens-0.3.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.1/DirtyAliens-0.1-PC.zip",
-        "sha256": "21ca6c3094eba27beeb4e2c0c16cf17ac7a8cfb749a340a0277b267a7128fdbb",
-        "tam": 89938276,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.3/DirtyAliens-0.3-PC.zip",
+        "sha256": "1f797e9f90bfd88a18492a8be1fd46df75e468d09b9989c5d2acefc4035b7175",
+        "tam": 90494680,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.1/DirtyAliens-0.1-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.3/DirtyAliens-0.3-PC.zip.parte00"
         ]
       },
-      "notas": "Muestra de un solo bicho, el del chándal, para ver si el realismo llega en las gafas: se gira, saluda, se baja la cremallera, saca dos brazos verdes, se ríe y se acerca. Gatillo: pasa a lo siguiente. A o X: añade otro bicho (hasta 12) y un cartel dice si va fluido. B o Y: quita uno. Todavía sin voz.",
+      "notas": "El camino entero, en gris: se anda de verdad por los 17 sitios, desde Little Italy hasta el otro planeta, en una sala de 8 x 8. Una flecha en el suelo dice hacia dónde ir. Con A o X se pasa al sitio siguiente y con B o Y al anterior. En las opciones se elige entre el camino y el bicho del chándal. El bicho lleva manos nuevas, saluda mejor, tiene la cara más limpia y ya no tuerce la cabeza al girarse.",
       "juego": {
         "id": "dirtyaliens",
         "nombre": "Dirty Aliens (muestra)",
         "paquete": "es.playbox.dirtyaliens",
         "prefijo": "DA",
         "exePC": "DirtyAliens.exe",
-        "opciones": []
+        "opciones": [
+          {
+            "clave": "ver",
+            "nombre": "Qué quieres ver",
+            "valores": [
+              "camino",
+              "bicho"
+            ],
+            "etiquetas": [
+              "El camino entero, en gris",
+              "El bicho del chándal"
+            ],
+            "defecto": "camino"
+          }
+        ]
       },
-      "firma": "y3HWSeL+Q8dYGs1DPUCuoct0cykCvzuWQPSkvYlOXcZW2mxdCErmX+DerJWxVxfi1J88Xuikq4fDeFOzFMmcDw=="
+      "firma": "4ufMP+XImyuF1Aa+Ba0CC3d8ujF2isJNDdmTHDNNlv0U29TreVga05mu93nU0uD7v/bdn3vkjI5yAxCVSwrMBg=="
     },
     {
       "id": "cencerros",
