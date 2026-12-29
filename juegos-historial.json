@@ -210,6 +210,12 @@
   ],
   "gallina": [
    {
+    "version": "0.10",
+    "code": 10,
+    "fecha": "2026-12-29",
+    "notas": "La mano pegajosa cuelga de tu mano y se balancea, ya no sale encogida. Desde el globo se ve un pueblo de caramelo con su parque de atracciones, y te acercas a él al caer. Globo nuevo por fuera y por dentro, con otros iguales volando, una avioneta y pájaros. Sol nuevo, lomas de hierba del mismo tono que el fondo y sombras suaves. El viaje en globo dura un poco más. Tiempos más equilibrados: robar pasa de casi 10 minutos a 4 y medio, y la partida normal es de 10 minutos."
+   },
+   {
     "version": "0.9",
     "code": 9,
     "fecha": "2026-12-27",

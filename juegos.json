@@ -1517,26 +1517,27 @@
     },
     {
       "id": "gallina",
-      "version": "0.9",
-      "code": 9,
+      "version": "0.10",
+      "code": 10,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.9/Gallina-0.9.apk",
-        "sha256": "b96804276bb7bf130fba70c9adea027df8ab4ac8adc70260de89727a9e263054",
-        "tam": 131262101,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.10/Gallina-0.10.apk",
+        "sha256": "a7268d7bc8b0c6c0d3e1acfbb05578e1b3de76ae0418d5b8b7982d695b331bde",
+        "tam": 148562888,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.9/Gallina-0.9.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.9/Gallina-0.9.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.10/Gallina-0.10.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.10/Gallina-0.10.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.9/Gallina-0.9-PC.zip",
-        "sha256": "d564dd1b7c9d443ca8883e2e7aa59a3c4e257c620e6da2ab9536d5a21a7ed934",
-        "tam": 88748925,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.10/Gallina-0.10-PC.zip",
+        "sha256": "46e12ec45a430d9cbb57734611fedc61ff2b5e6fd55c3c7f7084c65626f1772a",
+        "tam": 105886785,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.9/Gallina-0.9-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.10/Gallina-0.10-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.10/Gallina-0.10-PC.zip.parte01"
         ]
       },
-      "notas": "Pollo nuevo: pelo fino y nítido, ojos y pico limpios y alas de plumas. De momento, el pollo de antes está enfrente, al otro lado de la granja y al mismo tamaño, para compararlos.",
+      "notas": "La mano pegajosa cuelga de tu mano y se balancea, ya no sale encogida. Desde el globo se ve un pueblo de caramelo con su parque de atracciones, y te acercas a él al caer. Globo nuevo por fuera y por dentro, con otros iguales volando, una avioneta y pájaros. Sol nuevo, lomas de hierba del mismo tono que el fondo y sombras suaves. El viaje en globo dura un poco más. Tiempos más equilibrados: robar pasa de casi 10 minutos a 4 y medio, y la partida normal es de 10 minutos.",
       "juego": {
         "id": "gallina",
         "nombre": "Crazy Pollo",
@@ -1562,15 +1563,15 @@
             "nombre": "Duración",
             "valores": [
               "8",
-              "12",
-              "15"
+              "10",
+              "12"
             ],
             "etiquetas": [
               "8 min",
-              "12 min",
-              "15 min"
+              "10 min",
+              "12 min"
             ],
-            "defecto": "15"
+            "defecto": "10"
           },
           {
             "clave": "ninos",
@@ -1632,7 +1633,7 @@
           }
         ]
       },
-      "firma": "JEi+szwQ0BW83v+bBL3hFVGxSPRCUSFNvmS/i7WivF5ngb2o/jinFLKk32K7YYfpJE6QU3p+b4FxKZsDIpNdAA=="
+      "firma": "tQ0Z8jcVesUqSjSELIIQGWCnqG6w4i8uXS+RH8BAn+OP1A1lzt9LLMw4p1A7NXjtVb83uEFqiiPFVSelGlxgCQ=="
     },
     {
       "id": "voltio",
