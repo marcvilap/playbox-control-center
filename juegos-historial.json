@@ -446,6 +446,12 @@
   ],
   "mamut": [
    {
+    "version": "0.4",
+    "code": 4,
+    "fecha": "2026-12-29",
+    "notas": "Arreglado lo que se veía roto en las gafas: los triángulos negros al mirar afuera y la comida que no aparecía al ponerla en la losa."
+   },
+   {
     "version": "0.3",
     "code": 3,
     "fecha": "2026-12-29",

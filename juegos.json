@@ -2798,27 +2798,27 @@
     },
     {
       "id": "mamut",
-      "version": "0.3",
-      "code": 3,
+      "version": "0.4",
+      "code": 4,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.3/MamutExpres-0.3.apk",
-        "sha256": "d8ebacb99b751ec618258fc980e6c5cbced41b9e9d52428aa5595fc6df694c4b",
-        "tam": 172305029,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.4/MamutExpres-0.4.apk",
+        "sha256": "a42f82b69321154ebd2baabddb69aab00e4d76a9cd9fcc87feeb936d49d2ae4a",
+        "tam": 172304953,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.3/MamutExpres-0.3.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.3/MamutExpres-0.3.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.4/MamutExpres-0.4.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.4/MamutExpres-0.4.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.3/mamut-0.3-pc.zip",
-        "sha256": "82fc2a4ce744cf84c299b53a3e4cd0626ea077211e3c7204363e5eb8ea0fdef2",
-        "tam": 128418266,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.4/mamut-0.4-pc.zip",
+        "sha256": "a0ce81828852260dfebf31d139cae5d36c0b7852f3d7ef64fe40c561131775b9",
+        "tam": 128418295,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.3/mamut-0.3-pc.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.3/mamut-0.3-pc.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.4/mamut-0.4-pc.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.4/mamut-0.4-pc.zip.parte01"
         ]
       },
-      "notas": "Los cavernícolas tienen espalda de verdad: pañuelo anudado, costuras y pelaje (antes se les veía el pecho pintado por detrás). El horno del fondo es el de la carátula, con su arco de piedra y la repisa. Las antorchas del fondo arden en su sitio. La leña, los cacharros y el dodo de la rueda se ven mejor y el fondo de la cueva está más iluminado.",
+      "notas": "Arreglado lo que se veía roto en las gafas: los triángulos negros al mirar afuera y la comida que no aparecía al ponerla en la losa.",
       "juego": {
         "id": "mamut",
         "nombre": "Mamut Exprés",
@@ -2928,7 +2928,7 @@
           }
         ]
       },
-      "firma": "jp2x0SrlMqzPjBh4UZlo+VecmyRhRCGRAXNyplWcInr+xsF8/MeatkG0pgbsCiphVDgNoTjSBujteMTkwLV4CQ=="
+      "firma": "ynsz1zCo55L1a5zx2lCk97KCoY1u6yFdLyXJGycaHpoX+trzsJEZNQbELgJLLCBvO3J5EmFhzxUF+01fFO6BAA=="
     }
   ]
 }
