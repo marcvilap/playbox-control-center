@@ -1093,6 +1093,12 @@
   ],
   "voltio": [
    {
+    "version": "0.15",
+    "code": 15,
+    "fecha": "2026-12-29",
+    "notas": "La Fábrica: cuatro prensas en el suelo que suben y bajan por turnos, dos por equipo. Pitan y se encienden antes de moverse. Si te quedas encima subes a dos metros y disparas por encima de los muros durante ocho segundos; si están vacías suben igual y sirven de muro. Si alguien está a medias, la prensa espera. Los robots también se suben."
+   },
+   {
     "version": "0.14",
     "code": 14,
     "fecha": "2026-12-29",

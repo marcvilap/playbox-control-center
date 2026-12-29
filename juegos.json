@@ -1637,29 +1637,29 @@
     },
     {
       "id": "voltio",
-      "version": "0.14",
-      "code": 14,
+      "version": "0.15",
+      "code": 15,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14.apk",
-        "sha256": "f13afba03a7e5876f6b6be74bd7432362b31c29cefb044dd4e4e49a2290cbe56",
-        "tam": 240593751,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.15/Voltio-0.15.apk",
+        "sha256": "cfcb57cdced6ccf80885bea3125d6d256d6b209b12baa19c338514faa41266ca",
+        "tam": 241186175,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.15/Voltio-0.15.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.15/Voltio-0.15.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.15/Voltio-0.15.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14-PC.zip",
-        "sha256": "38028f281c6afd9e62467222b40a24e074d6e53b39133ea4d508a7c5642ebce6",
-        "tam": 200664214,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.15/Voltio-0.15-PC.zip",
+        "sha256": "a1a483563d308bb09fbe504f7f4915426f233f4eeaa1d97d69136645c9a78489",
+        "tam": 201262139,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.14/Voltio-0.14-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.15/Voltio-0.15-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.15/Voltio-0.15-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.15/Voltio-0.15-PC.zip.parte02"
         ]
       },
-      "notas": "La Central tiene una pasarela a casi tres metros: subes en un montacargas, caminas de verdad por arriba y bajas por cualquiera de las dos puntas. Caben dos personas arriba, así que te puedes encontrar a un rival de cara. Con gente encima el generador se va cargando y a los 26 segundos descarga: hay que bajar antes. A veces sale un poder en lo alto de la pasarela. Las tres pistas de La Central son nuevas.",
+      "notas": "La Fábrica: cuatro prensas en el suelo que suben y bajan por turnos, dos por equipo. Pitan y se encienden antes de moverse. Si te quedas encima subes a dos metros y disparas por encima de los muros durante ocho segundos; si están vacías suben igual y sirven de muro. Si alguien está a medias, la prensa espera. Los robots también se suben.",
       "juego": {
         "id": "voltio",
         "nombre": "Voltio",
@@ -1809,7 +1809,7 @@
           }
         ]
       },
-      "firma": "OqBLIMP9qxt3dBNLgqlcOlDsFnXIedu2bEkYoYAD0RVFjJKWJxXwTHRjO2XhxUmm4CMSp/UbWUVVNKLtUFLkDA=="
+      "firma": "o7hrx6L6SYVA2FFr+RN2dp+19Doxji4EUDKGgg2/DNds6DaKDJ3eLXbBTyFGLD75gZBNlstccDFddej1a/2QCQ=="
     },
     {
       "id": "terror",
