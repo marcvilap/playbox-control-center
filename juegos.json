@@ -2935,6 +2935,38 @@
         ]
       },
       "firma": "YeImtXyleC07oa/h/3pPM4c+FdBjOhjKz/ItnSXICZ8+orp8A4aMOppmklfyA1JnnsfpbCra5sAkuT05zGHXBA=="
+    },
+    {
+      "id": "dirtyaliens",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.1/DirtyAliens-0.1.apk",
+        "sha256": "ee69febdbe1c3fe133c9f1cec8caa896627ac4ec7ae181e9f1e4379a5b16d248",
+        "tam": 133599637,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.1/DirtyAliens-0.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.1/DirtyAliens-0.1.apk.parte01"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.1/DirtyAliens-0.1-PC.zip",
+        "sha256": "21ca6c3094eba27beeb4e2c0c16cf17ac7a8cfb749a340a0277b267a7128fdbb",
+        "tam": 89938276,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.1/DirtyAliens-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Muestra de un solo bicho, el del chándal, para ver si el realismo llega en las gafas: se gira, saluda, se baja la cremallera, saca dos brazos verdes, se ríe y se acerca. Gatillo: pasa a lo siguiente. A o X: añade otro bicho (hasta 12) y un cartel dice si va fluido. B o Y: quita uno. Todavía sin voz.",
+      "juego": {
+        "id": "dirtyaliens",
+        "nombre": "Dirty Aliens (muestra)",
+        "paquete": "es.playbox.dirtyaliens",
+        "prefijo": "DA",
+        "exePC": "DirtyAliens.exe",
+        "opciones": []
+      },
+      "firma": "y3HWSeL+Q8dYGs1DPUCuoct0cykCvzuWQPSkvYlOXcZW2mxdCErmX+DerJWxVxfi1J88Xuikq4fDeFOzFMmcDw=="
     }
   ]
 }

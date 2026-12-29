@@ -1,12 +1,12 @@
 {
-  "version": "0.9.114",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.114.exe",
-  "sha256": "ae4bba5b3e375662155b76470e2e677bad74332b429d482026bc4279d3cfbaff",
-  "firma": "gYqB0+9C/Frl+Ce6zrxLgeNS6vXyn6kHOPsXsBEB6+I0MAr5XLPDHpU6Mxpyia4PuNhOD10YueWdJD28kx3SBA==",
-  "notas": "Carátula de Mamut Exprés en la pestaña Juegos.",
+  "version": "0.9.115",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.115.exe",
+  "sha256": "e80c5b9afc3259185f770773e5930cb3e56454f93d119d9c094f08de4906156b",
+  "firma": "zoAY0EYmXAka3syGuzqsXC4nQGGjdri3hL7v+FD38B62lJNSZE9AU1Wbniic3fLCem9p10Ww+LqsIGnC31IOCQ==",
+  "notas": "Carátula de Dirty Aliens en la pestaña Juegos.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.114-mac",
-    "sha256": "5d95702f943f887c5bc66982df7e22d5d944f11695a80ea0e44dd5afec8db8bc",
-    "firma": "G8GwctgYgT+iJr8KNRqqteehRXW/VmNBilcuwdG/UhgkiZGKQZ2IRkMtHHeg90WDs9l/+CmEBp463kkhwQF6AA=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.115-mac",
+    "sha256": "1e2ce89c1f1f68e619fb9d2c3c42166be5d0ac700ab72f3aa0213ceca943d077",
+    "firma": "J5n5BHC74tKDM86H1yk/0X1qO0MmP9hpUBAc34fMSmV5Y/zDwZa6ke6fM64JWTzVirlKoMQ8+YD5MEFx4bOZCw=="
   }
 }

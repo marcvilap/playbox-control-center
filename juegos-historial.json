@@ -8,6 +8,14 @@
     "notas": "Juego nuevo. Una gala con las balas a cámara lenta: bolas de cristal que ves venir y que rebotan en las paredes. Esquívalas con el cuerpo o desvíalas con la bandeja de la otra mano. Cuando suena «¡acción!», todas van de golpe cinco veces más rápido durante un momento. Por equipos o todos contra todos, práctica al empezar y rivales de la máquina si falta gente."
    }
   ],
+  "dirtyaliens": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-29",
+    "notas": "Muestra de un solo bicho, el del chándal, para ver si el realismo llega en las gafas: se gira, saluda, se baja la cremallera, saca dos brazos verdes, se ríe y se acerca. Gatillo: pasa a lo siguiente. A o X: añade otro bicho (hasta 12) y un cartel dice si va fluido. B o Y: quita uno. Todavía sin voz."
+   }
+  ],
   "doorsclosing": [
    {
     "version": "0.16",
