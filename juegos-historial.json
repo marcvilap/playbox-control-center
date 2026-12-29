@@ -10,6 +10,12 @@
   ],
   "cencerros": [
    {
+    "version": "0.1.1",
+    "code": 2,
+    "fecha": "2026-12-29",
+    "notas": "Vuelve el teletransporte: joystick adelante, apuntas al suelo y al soltarlo saltas; a los lados giras. En una sala pequeña y con una sola gafa se enciende solo y sale la cocina grande. No se puede saltar encima de la lumbre ni a través de la pared. La puerta de la casa espera a que hayáis entrado todos antes de cerrarse."
+   },
+   {
     "version": "0.1",
     "code": 1,
     "fecha": "2026-12-29",
