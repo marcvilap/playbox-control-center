@@ -1053,6 +1053,12 @@
   ],
   "voltio": [
    {
+    "version": "0.13",
+    "code": 13,
+    "fecha": "2026-12-29",
+    "notas": "El Templo tiene dos altares que suben: ponte encima, quédate quieto y te llevan por encima de los muros para disparar a los de abajo unos 20 segundos. Desde abajo también se le puede dar a quien está arriba. Cuando el altar baja, descansa un momento antes de volver a subir. Los robots de la máquina también suben y apuntan hacia arriba."
+   },
+   {
     "version": "0.12",
     "code": 12,
     "fecha": "2026-12-29",

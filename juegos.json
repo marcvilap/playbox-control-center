@@ -1636,29 +1636,29 @@
     },
     {
       "id": "voltio",
-      "version": "0.12",
-      "code": 12,
+      "version": "0.13",
+      "code": 13,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12.apk",
-        "sha256": "441ffcdc9e38973c43972db60448f1eb395828c448d8f0968af803d09c30a852",
-        "tam": 238724186,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13.apk",
+        "sha256": "51d21bf92d824857fa9b758147750ddfcb9c521534a34c236d6388aeae344edb",
+        "tam": 239391234,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12-PC.zip",
-        "sha256": "8b696d7f769d2c4101b9b4c2d804f4d9bc445ab4060cf1c5a36471f871ad269e",
-        "tam": 198750367,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13-PC.zip",
+        "sha256": "469f0e54a6ee3fe19d59490d8b44b826b26b90b0f5fe1c51031d8d6c02150811",
+        "tam": 199413653,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.12/Voltio-0.12-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.13/Voltio-0.13-PC.zip.parte02"
         ]
       },
-      "notas": "El Templo tiene árboles enteros, con ramas, copa y palmeras. El escenario se elige a la vista en PlayBox y también en la gafa cuando se juega solo. Pausa para todos manteniendo el botón de menú, y salir de la partida desde ahí. El monitor puede pausar, saltar y reiniciar desde PlayBox.",
+      "notas": "El Templo tiene dos altares que suben: ponte encima, quédate quieto y te llevan por encima de los muros para disparar a los de abajo unos 20 segundos. Desde abajo también se le puede dar a quien está arriba. Cuando el altar baja, descansa un momento antes de volver a subir. Los robots de la máquina también suben y apuntan hacia arriba.",
       "juego": {
         "id": "voltio",
         "nombre": "Voltio",
@@ -1808,7 +1808,7 @@
           }
         ]
       },
-      "firma": "xx8PfUmzAI8gpEkzub1OWHtgRMI4eFMzee94NjConlyZwErbogNIFApQsHX77tVMTQRbm16i+vn/odID5qaDAw=="
+      "firma": "x2pHmPjh/KDZGsqtN/AvzQNmlxNuCpeyJLWlOcWkCBPZWeWRU3IOTL9E9j0PD0DIVE3su+F4ADqgHlAA5rQJBw=="
     },
     {
       "id": "terror",
