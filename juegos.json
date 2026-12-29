@@ -2967,6 +2967,98 @@
         "opciones": []
       },
       "firma": "y3HWSeL+Q8dYGs1DPUCuoct0cykCvzuWQPSkvYlOXcZW2mxdCErmX+DerJWxVxfi1J88Xuikq4fDeFOzFMmcDw=="
+    },
+    {
+      "id": "cencerros",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.1/Cencerros-0.1.apk",
+        "sha256": "6388ac5dd23e04a75e71a1c7fc9c846028272cc61fbe27b21e6cf4154980be57",
+        "tam": 165023980,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.1/Cencerros-0.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.1/Cencerros-0.1.apk.parte01"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.1/Cencerros-0.1-PC.zip",
+        "sha256": "d982d980511051c514ed8665af3cd85ef9511fe96870b4e6736871641d7c7903",
+        "tam": 122208715,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.1/Cencerros-0.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.1/Cencerros-0.1-PC.zip.parte01"
+        ]
+      },
+      "notas": "Juego nuevo de miedo para adultos, de 1 a 8 personas. Está la primera estancia, la cocina (unos tres minutos y medio): coges tu cencerro de la pared y te lo cuelgas, y suena de verdad al moverte. Cierras los postigos, apagas el candil y aguantas callado mientras ocho mozos dan la vuelta a la casa. También hay una prueba de oído: suenan diez cencerros a tu alrededor y señalas de dónde viene cada uno. En pruebas: todavía no se ha jugado en gafas.",
+      "juego": {
+        "id": "cencerros",
+        "nombre": "Cencerros",
+        "paquete": "es.playbox.cencerros",
+        "prefijo": "CE",
+        "exePC": "Cencerros.exe",
+        "opciones": [
+          {
+            "clave": "modo",
+            "nombre": "Qué jugar",
+            "valores": [
+              "cocina",
+              "oido"
+            ],
+            "etiquetas": [
+              "La cocina",
+              "Prueba de oído"
+            ],
+            "defecto": "cocina"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "prueba8",
+            "nombre": "Pista de 8 x 8 con teletransporte (prueba)",
+            "valores": [
+              "no",
+              "si"
+            ],
+            "etiquetas": [
+              "No",
+              "Sí"
+            ],
+            "defecto": "no"
+          }
+        ]
+      },
+      "firma": "ruoeJXUD0CRuglyDjGh2mNvsX5hWyQZMq/HO9IAovxtzKVmtNvCnPPZ/a4Y47WlC2eOjSi8d/m7YpvwT7sbeDQ=="
     }
   ]
 }
