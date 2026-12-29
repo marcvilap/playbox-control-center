@@ -446,6 +446,12 @@
   ],
   "mamut": [
    {
+    "version": "0.6",
+    "code": 6,
+    "fecha": "2026-12-29",
+    "notas": "Ahora se empieza a oscuras: buscas tus huellas, ves cómo se juega, se sortean las tribus, eliges cavernícola y pruebas a cocinar antes de ir a tu mesa. La espátula se coge de verdad y la comida se deja o se tira en la piedra con la mano. Se sirve en platos, en la repisa, delante del animal que lo ha pedido: cada uno lleva su pedido encima. Alimentos nuevos: coco y pescado, que se pesca con arpón. La boca de la cueva es mucho más grande y el dinosaurio mete la cabeza dentro. Los animales andan de verdad, están mejor proporcionados y no atraviesan la repisa. El fuego tiene volumen, la leña vuela y prende, y las chispas rebotan. El paisaje de fuera es más realista. Al final, un podio enseña quién ha ganado."
+   },
+   {
     "version": "0.5",
     "code": 5,
     "fecha": "2026-12-29",
