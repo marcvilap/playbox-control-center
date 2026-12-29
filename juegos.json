@@ -2985,27 +2985,28 @@
     },
     {
       "id": "cencerros",
-      "version": "0.1.1",
-      "code": 2,
+      "version": "0.2.0",
+      "code": 3,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.1.1/Cencerros-0.1.1.apk",
-        "sha256": "1fe9cfa1f2bfc5b27fba6530adfca53255f6427dbe1ef5deee8699c2f6c8f532",
-        "tam": 165030077,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.0/Cencerros-0.2.0.apk",
+        "sha256": "9240a745116c5fd1c4b2ea49c9317c63e45e59f47b13a7555211c7dfabea25fc",
+        "tam": 208370986,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.1.1/Cencerros-0.1.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.1.1/Cencerros-0.1.1.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.0/Cencerros-0.2.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.0/Cencerros-0.2.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.0/Cencerros-0.2.0.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.1.1/Cencerros-0.1.1-PC.zip",
-        "sha256": "609022abc17cbfb595ca4f59b9d9ab5c72dfac210c9e02f24501704ea60f021d",
-        "tam": 123743944,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.0/Cencerros-0.2.0-PC.zip",
+        "sha256": "f7a9d68bdcbc29891767efe31b669852e879ce3c59fc3b31c0314f8655a6afe6",
+        "tam": 165167981,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.1.1/Cencerros-0.1.1-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.1.1/Cencerros-0.1.1-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.0/Cencerros-0.2.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.0/Cencerros-0.2.0-PC.zip.parte01"
         ]
       },
-      "notas": "Vuelve el teletransporte: joystick adelante, apuntas al suelo y al soltarlo saltas; a los lados giras. En una sala pequeña y con una sola gafa se enciende solo y sale la cocina grande. No se puede saltar encima de la lumbre ni a través de la pared. La puerta de la casa espera a que hayáis entrado todos antes de cerrarse.",
+      "notas": "Modo nuevo «Por la rendija (prueba)»: empieza de pie en la nieve, delante de la casa, y luego hay que arrimarse a una ventana y mirar por el hueco del postigo. Pasan ocho hombres con cencerros a un metro de la ventana y después viene El Callado, que se para y te mira; termina con un portazo. Sin voz. Sirve para una gafa o varias, y la tele enseña la escena. La cocina de siempre no cambia.",
       "juego": {
         "id": "cencerros",
         "nombre": "Cencerros",
@@ -3018,10 +3019,12 @@
             "nombre": "Qué jugar",
             "valores": [
               "cocina",
+              "rendija",
               "oido"
             ],
             "etiquetas": [
               "La cocina",
+              "Por la rendija (prueba)",
               "Prueba de oído"
             ],
             "defecto": "cocina"
@@ -3073,7 +3076,7 @@
           }
         ]
       },
-      "firma": "O2Y4JA3ru/GtFcmRU4BJWGpS7pWspJ3OjlHjN9KH7EUBjw5cKGLMhoxp8wulscgF/He+NzIHJDqdwNULxCVJCw=="
+      "firma": "F/HTSxaKtcU1+50XGmXDVuwcNQOYbSdLxxQp44VNcvezN5qIsxl9jTgvmVoyuJ4DShxmUSQmuceCGoBDlY5PBQ=="
     }
   ]
 }
