@@ -3033,28 +3033,29 @@
     },
     {
       "id": "cencerros",
-      "version": "0.3.0",
-      "code": 5,
+      "version": "0.4.0",
+      "code": 6,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0.apk",
-        "sha256": "46adda391ff4d5654df56d06b2f99b2fc4e7c921585942d0ea1f14dfffdd503c",
-        "tam": 228528033,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0.apk",
+        "sha256": "b12adf3b25c0ce38ead9e119f4f2db2e938db5eea55d7a2ed6435f9074153bb2",
+        "tam": 240245339,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0-PC.zip",
-        "sha256": "87c57b55da548f0d84173e764c13248c189dfe3a2e2c8d0f21a94aed46e0ea31",
-        "tam": 185295779,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0-PC.zip",
+        "sha256": "29db0498f8710c487de6036bf5116cabe02dd8b07e915b49d5fc2f6985c90697",
+        "tam": 196981497,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0-PC.zip.parte02"
         ]
       },
-      "notas": "Una sola historia, de principio a fin: coges tu cencerro y aprendes a taparlo. Miras por el hueco de la ventana. Una mano entra buscando y hay que empujarla fuera, primero por una ventana y luego por la otra. El farol da la vuelta a la casa: que no te dé la luz. Portazo a la espalda, y El Callado aparece dentro. Coge a uno, y hay que sacudir los cencerros para que lo suelte.",
+      "notas": "Alguien te susurra al oído lo que hay que hacer: ya no hay letreros. El cencerro va siempre en tu mano: abierta suena, apretada se calla. A la mano que entra por la ventana hay que quemarla: coge un palo ardiendo de la lumbre y acércaselo. El Callado ahora se ve llegar: se para en la puerta, enciende el farol, viene hacia ti y se te pone cara a cara; agita el cencerro para que te suelte. Al irse se apaga la luz, y cada vez que vuelve está más lejos, quieto, mirándote. Y no te des la vuelta. Todos andan de forma más natural y pisan justo en el suelo, en la casa y en la nieve.",
       "juego": {
         "id": "cencerros",
         "nombre": "Cencerros",
@@ -3109,7 +3110,7 @@
           }
         ]
       },
-      "firma": "4rhHj/Ddnlo7hq8N/DvfI0Ek5DNXHEy7zg15XkSh+zuWkKuwCEtcjLEESFmNmQ3/CH0RYpE5zTlqDSkBcEGHCQ=="
+      "firma": "6NLPCDbcEHP026VFtrOav9PAlnds5H8nsnipTOXBnZbQxhwNub14Hs8ov16lxsBzeOIxZwFjJNcryjYZAmdpBg=="
     },
     {
       "id": "expedicion",

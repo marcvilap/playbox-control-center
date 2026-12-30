@@ -10,6 +10,12 @@
   ],
   "cencerros": [
    {
+    "version": "0.4.0",
+    "code": 6,
+    "fecha": "2026-12-30",
+    "notas": "Alguien te susurra al oído lo que hay que hacer: ya no hay letreros. El cencerro va siempre en tu mano: abierta suena, apretada se calla. A la mano que entra por la ventana hay que quemarla: coge un palo ardiendo de la lumbre y acércaselo. El Callado ahora se ve llegar: se para en la puerta, enciende el farol, viene hacia ti y se te pone cara a cara; agita el cencerro para que te suelte. Al irse se apaga la luz, y cada vez que vuelve está más lejos, quieto, mirándote. Y no te des la vuelta. Todos andan de forma más natural y pisan justo en el suelo, en la casa y en la nieve."
+   },
+   {
     "version": "0.3.0",
     "code": 5,
     "fecha": "2026-12-30",
