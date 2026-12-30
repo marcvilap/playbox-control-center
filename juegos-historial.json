@@ -1165,6 +1165,12 @@
   ],
   "voltio": [
    {
+    "version": "0.19",
+    "code": 19,
+    "fecha": "2026-12-30",
+    "notas": "En La Nave, el suelo del centro se hunde cada poco: si estás encima, bajas con él y solo te asoma la cabeza por el borde. Con el foso abierto puedes entrar y salir andando; dentro, levanta la mano para disparar por encima del borde. Suena una alarma y se encienden las luces antes de hundirse. Con el foso abierto, el poder sale abajo. Cuánto se hunde depende del jugador más bajito, para que los niños también vean."
+   },
+   {
     "version": "0.18",
     "code": 18,
     "fecha": "2026-12-30",
