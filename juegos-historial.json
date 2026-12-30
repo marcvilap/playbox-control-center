@@ -1139,6 +1139,12 @@
   ],
   "terror": [
    {
+    "version": "0.4",
+    "code": 4,
+    "fecha": "2026-12-30",
+    "notas": "Quitada la causa más probable del parpadeo fuerte que podía salir en las gafas si el juego iba justo de fuerza. En el menú, Matadero dice bien los fusibles que hay que encontrar: siete. En Cencerros, el aviso de la ventana ya no pide correr."
+   },
+   {
     "version": "0.2",
     "code": 2,
     "fecha": "2026-12-28",

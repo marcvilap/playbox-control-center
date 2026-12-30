@@ -1839,26 +1839,26 @@
     },
     {
       "id": "terror",
-      "version": "0.2",
-      "code": 2,
+      "version": "0.4",
+      "code": 4,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.2/Terror-0.2.apk",
-        "sha256": "fd10076c6219f1d442a968c492db4169f2930fc1cf94e739686916200ac8ea7d",
-        "tam": 102957557,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.4/Terror-0.4.apk",
+        "sha256": "50a19370f4166c0d65675dadce4cad5a55e2155e3549db58a1d35ee608b8c4a9",
+        "tam": 102957185,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.2/Terror-0.2.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.2/Terror-0.2.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.4/Terror-0.4.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.4/Terror-0.4.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.2/Terror-0.2-PC.zip",
-        "sha256": "702bb9580545052f7ac6e3b8db6f9083e5ca4e1d27825aa5bed4cea468746736",
-        "tam": 60174884,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.4/Terror-0.4-PC.zip",
+        "sha256": "f3ce132fdf0b072a65cced13336f40d346ef548e25e199e212d9bef4543b596f",
+        "tam": 65069861,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.2/Terror-0.2-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/terror/0.4/Terror-0.4-PC.zip.parte00"
         ]
       },
-      "notas": "Si abres Terror directamente en las gafas, sale un menú con los diez juegos y eliges apuntando; antes empezaba siempre Somos nueve. Si el juego se ha quedado abierto de antes, cambia solo a la partida que lances desde PlayBox. Al acabar jugando solo, vuelves al menú.",
+      "notas": "Quitada la causa más probable del parpadeo fuerte que podía salir en las gafas si el juego iba justo de fuerza. En el menú, Matadero dice bien los fusibles que hay que encontrar: siete. En Cencerros, el aviso de la ventana ya no pide correr.",
       "juego": {
         "id": "terror",
         "nombre": "Terror",
@@ -2008,7 +2008,7 @@
           }
         ]
       },
-      "firma": "LIhp9PxkicQpscjdIg8Y0Rg54PO78eQIwtnHZidwjUTTM4VBjWH/lcN0mDPjCvcud/BMp8e0MAbPnliNl9igBw=="
+      "firma": "EPNnDqWNiehItOt3XjujcqTNzCh9TnA2fPNaeJYI86QhS0MlDrokH+uyWXoGSxiWZ6sJDHlyiHXQHyAw5OBFCg=="
     },
     {
       "id": "reventar",
