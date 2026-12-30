@@ -30,6 +30,12 @@
   ],
   "dirtyaliens": [
    {
+    "version": "0.6",
+    "code": 6,
+    "fecha": "2026-12-30",
+    "notas": "Ya se puede jugar juntos, hasta diez a la vez: cada uno se ve como un personaje distinto de la banda, con su nombre encima, y ve moverse a los demás. El dinero es de cada uno: quien remata cobra entero y quien ayudó, la mitad; al final sale la clasificación. En la tele se ve la partida detrás de los jugadores. Letreros nuevos, morados y verdes. La azotea ya no se transparenta y los bichos que caen con paraguas se estrellan contra el suelo si les das en el aire."
+   },
+   {
     "version": "0.5",
     "code": 5,
     "fecha": "2026-12-30",
