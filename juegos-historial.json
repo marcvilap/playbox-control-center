@@ -174,6 +174,12 @@
   ],
   "expedicion": [
    {
+    "version": "0.2.1",
+    "code": 3,
+    "fecha": "2026-12-30",
+    "notas": "El volcán, rehecho entero en 3D: es el mismo en el campamento, en la erupción y 1, 10 y 100 años después. Ríos de lava, humo, rayos y hoguera en vivo. Cámara de lava nueva, con cascadas y lago. Corrige la 0.2, en la que la cámara de lava no se veía en las gafas."
+   },
+   {
     "version": "0.2",
     "code": 2,
     "fecha": "2026-12-30",
