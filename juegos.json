@@ -2965,35 +2965,35 @@
     },
     {
       "id": "dirtyaliens",
-      "version": "0.6",
-      "code": 6,
+      "version": "0.7",
+      "code": 7,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6.apk",
-        "sha256": "1877615c899ea45d764595d91a310139d132f2e54f696f29b74351151c473f77",
-        "tam": 519637937,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7.apk",
+        "sha256": "50b1c20c06294e65206a3002eaacadf74e722b7db4a8e32525477f189ffa2437",
+        "tam": 519638157,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6.apk.parte03",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6.apk.parte04",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6.apk.parte05"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7.apk.parte03",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7.apk.parte04",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7.apk.parte05"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6-pc.zip",
-        "sha256": "d1d5432670837cf3c8e9867d731abc7eb5bf9aae32a783494f7d977af10b3cab",
-        "tam": 476200540,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7-pc.zip",
+        "sha256": "9fc93f63588762d1ba437439f0ad14ca715e19320ea13efe970d4ba3bec5a08a",
+        "tam": 476200801,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6-pc.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6-pc.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6-pc.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6-pc.zip.parte03",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6-pc.zip.parte04",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.6/DirtyAliens-0.6-pc.zip.parte05"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7-pc.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7-pc.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7-pc.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7-pc.zip.parte03",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7-pc.zip.parte04",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.7/DirtyAliens-0.7-pc.zip.parte05"
         ]
       },
-      "notas": "Ya se puede jugar juntos, hasta diez a la vez: cada uno se ve como un personaje distinto de la banda, con su nombre encima, y ve moverse a los demás. El dinero es de cada uno: quien remata cobra entero y quien ayudó, la mitad; al final sale la clasificación. En la tele se ve la partida detrás de los jugadores. Letreros nuevos, morados y verdes. La azotea ya no se transparenta y los bichos que caen con paraguas se estrellan contra el suelo si les das en el aire.",
+      "notas": "Los letreros pasan de lila a verde, como la baba de los bichos. Las huellas del suelo son amarillas, como los taxis, y se ponen verdes al pisarlas.",
       "juego": {
         "id": "dirtyaliens",
         "nombre": "Dirty Aliens (muestra)",
@@ -3016,7 +3016,7 @@
           }
         ]
       },
-      "firma": "Yyuc5ky8DljAl/Q9lfXzJ0k6Fl0RG+eRmw7a91BKPhWX35m8TK/93YDXO7xR/rYKarHx/ZfiTprReatmheR2Ag=="
+      "firma": "EY1VT0UAdTjJd3cakdEv+bw+gaUaFp0IXeORVsMtBq3qr6hzwK7gZo/n71x56ave81uVEbeUSfY58rvD5THaCw=="
     },
     {
       "id": "cencerros",

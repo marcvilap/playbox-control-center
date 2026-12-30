@@ -36,6 +36,12 @@
   ],
   "dirtyaliens": [
    {
+    "version": "0.7",
+    "code": 7,
+    "fecha": "2026-12-30",
+    "notas": "Los letreros pasan de lila a verde, como la baba de los bichos. Las huellas del suelo son amarillas, como los taxis, y se ponen verdes al pisarlas."
+   },
+   {
     "version": "0.6",
     "code": 6,
     "fecha": "2026-12-30",
