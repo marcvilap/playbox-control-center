@@ -1147,6 +1147,12 @@
   ],
   "voltio": [
    {
+    "version": "0.18",
+    "code": 18,
+    "fecha": "2026-12-30",
+    "notas": "En la pista de 8 x 8, las puertas, los soles y las cajas que se mueven están ya en el mismo sitio en todas las gafas: antes alguna puerta o algún altar no respondía. El monitor puede dirigir la partida desde el ordenador (con PlayBox 0.9.117): la ve en directo desde arriba y puede pausar a todos, sumar minutos, reiniciar la ronda, pasar a la siguiente o revivir a un jugador. Si la tele se abre con la partida en pausa, ya se ve el escenario."
+   },
+   {
     "version": "0.17",
     "code": 17,
     "fecha": "2026-12-29",

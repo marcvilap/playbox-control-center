@@ -1663,29 +1663,29 @@
     },
     {
       "id": "voltio",
-      "version": "0.17",
-      "code": 17,
+      "version": "0.18",
+      "code": 18,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.17/Voltio-0.17.apk",
-        "sha256": "39965cfc25d0d64782d5307e51641651be4f7b0a755c21468b8df7b72c071f0e",
-        "tam": 257528889,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.18/Voltio-0.18.apk",
+        "sha256": "43a9bc4d825a7160461019b204d875047d141b1d2b18565f756acb1d72ec9836",
+        "tam": 257556171,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.17/Voltio-0.17.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.17/Voltio-0.17.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.17/Voltio-0.17.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.18/Voltio-0.18.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.18/Voltio-0.18.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.18/Voltio-0.18.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.17/Voltio-0.17-PC.zip",
-        "sha256": "24fd64a665a86a156e29082d5d31d6a9c5f03480c87e40e824e1825e134eb869",
-        "tam": 217580473,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.18/Voltio-0.18-PC.zip",
+        "sha256": "087f1ab6d7b0fcb4885c55585a4efed50787aea4073ac693148ddef9e991fe12",
+        "tam": 205922936,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.17/Voltio-0.17-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.17/Voltio-0.17-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.17/Voltio-0.17-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.18/Voltio-0.18-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.18/Voltio-0.18-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/voltio/0.18/Voltio-0.18-PC.zip.parte02"
         ]
       },
-      "notas": "El Estadio estrena la media pista: avisa, sube metro y medio con todos los que estén en ella y se dispara de una mitad a otra; luego baja y sube la otra. Muros nuevos en El Estadio: pantallas LED, altavoces, focos, cristal con neón, torres de aluminio y cajas de gira. Tres pistas nuevas en El Estadio, pensadas para verse entre las dos alturas. En La Central, el poder que sale en la pasarela ya se ve a su altura.",
+      "notas": "En la pista de 8 x 8, las puertas, los soles y las cajas que se mueven están ya en el mismo sitio en todas las gafas: antes alguna puerta o algún altar no respondía. El monitor puede dirigir la partida desde el ordenador (con PlayBox 0.9.117): la ve en directo desde arriba y puede pausar a todos, sumar minutos, reiniciar la ronda, pasar a la siguiente o revivir a un jugador. Si la tele se abre con la partida en pausa, ya se ve el escenario.",
       "juego": {
         "id": "voltio",
         "nombre": "Voltio",
@@ -1835,7 +1835,7 @@
           }
         ]
       },
-      "firma": "1IpAusgF+vlDpNSqA49aU3ubOLXhf1jtbV97chAJGRig50Bm/Xucrht0LefyIL6ERqSxfQy8JSeBNbQXKvhBAA=="
+      "firma": "eDopxtlw0NMjuN/XLoa3wvHlrG2NRTFBYfCdNsfQAcSMsTc5YZL9bW3sKaYqsTUim3eea9KMuFs38Yr2x8e1Bg=="
     },
     {
       "id": "terror",
