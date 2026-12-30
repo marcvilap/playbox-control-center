@@ -1,12 +1,12 @@
 {
-  "version": "0.9.115",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.115.exe",
-  "sha256": "e80c5b9afc3259185f770773e5930cb3e56454f93d119d9c094f08de4906156b",
-  "firma": "zoAY0EYmXAka3syGuzqsXC4nQGGjdri3hL7v+FD38B62lJNSZE9AU1Wbniic3fLCem9p10Ww+LqsIGnC31IOCQ==",
-  "notas": "Carátula de Dirty Aliens en la pestaña Juegos.",
+  "version": "0.9.116",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.116.exe",
+  "sha256": "c07f1e38999baaa93ce692c3671b5779fd12bc1114cb46925650e92a4953d023",
+  "firma": "kt/a3qfH8UWhp7/FVq2UG7KAkTm5dNWRk2N2SS7ai+K9c4BbIxo5NDG7FPCGPHHMMYLdnP7wjsgC/zqoPsASAw==",
+  "notas": "Carátula nueva de Dirty Aliens y carátula de Cencerros en la pestaña Juegos.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.115-mac",
-    "sha256": "1e2ce89c1f1f68e619fb9d2c3c42166be5d0ac700ab72f3aa0213ceca943d077",
-    "firma": "J5n5BHC74tKDM86H1yk/0X1qO0MmP9hpUBAc34fMSmV5Y/zDwZa6ke6fM64JWTzVirlKoMQ8+YD5MEFx4bOZCw=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.116-mac",
+    "sha256": "7c8e7951bcef4a7a1e73d41eb16440fa09fabd916136384c4d39dd96a4ef5403",
+    "firma": "tIJnnVnjWk3DHrqB1NdO05M0G9nbc9j7a3SbXfBm9z5lWID95AGA4m4fA5pz4q6x+XcztaXF9ATJjdsu0l33Cw=="
   }
 }
