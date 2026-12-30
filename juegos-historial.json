@@ -10,6 +10,12 @@
   ],
   "cencerros": [
    {
+    "version": "0.2.1",
+    "code": 4,
+    "fecha": "2026-12-29",
+    "notas": "Por la rendija: El Callado viene andando desde el bosque, todos pisan el sendero, nieve más real, el hueco es más pequeño y hay un chillido en el susto."
+   },
+   {
     "version": "0.2.0",
     "code": 3,
     "fecha": "2026-12-29",
