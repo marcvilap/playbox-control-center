@@ -1,12 +1,12 @@
 {
-  "version": "0.9.116",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.116.exe",
-  "sha256": "c07f1e38999baaa93ce692c3671b5779fd12bc1114cb46925650e92a4953d023",
-  "firma": "kt/a3qfH8UWhp7/FVq2UG7KAkTm5dNWRk2N2SS7ai+K9c4BbIxo5NDG7FPCGPHHMMYLdnP7wjsgC/zqoPsASAw==",
-  "notas": "Carátula nueva de Dirty Aliens y carátula de Cencerros en la pestaña Juegos.",
+  "version": "0.9.117",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.117.exe",
+  "sha256": "3ead977462ae964bb3b816728668a356417bc25802c2d5c72ce94a7c96746f56",
+  "firma": "uS5e1QZkE3CXmVQ5G9AvoxvQFd4DDY5t8Xmchs5aJgjDfiK08p1nflwomoQDdvxR5f/ep4qpQDDg/BZJpUFgDg==",
+  "notas": "Control de la partida para el monitor: con Voltio se abre solo al empezar, con la partida en directo vista desde arriba y botones para pausar a todos, sumar minutos, reiniciar o pasar de ronda, revivir a un jugador y cerrar. La sala de este ordenador: en Ajustes se eligen una vez las medidas y el teletransporte y valen para todos los juegos que lo permiten.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.116-mac",
-    "sha256": "7c8e7951bcef4a7a1e73d41eb16440fa09fabd916136384c4d39dd96a4ef5403",
-    "firma": "tIJnnVnjWk3DHrqB1NdO05M0G9nbc9j7a3SbXfBm9z5lWID95AGA4m4fA5pz4q6x+XcztaXF9ATJjdsu0l33Cw=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.117-mac",
+    "sha256": "5723c0ffa917e9942e6131464b92b8200550e89a0ed9b3483a25d2e41a917ed1",
+    "firma": "pIeGKZXFUod8eFIeSUt+dM6v8tT1GxzRAfElWAcJiPRGXqADHb8UytKCq/VvngWHKrN4Nmyiw6vpbu61sb8sAg=="
   }
 }
