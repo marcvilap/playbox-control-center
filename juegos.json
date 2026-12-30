@@ -3113,27 +3113,28 @@
     },
     {
       "id": "expedicion",
-      "version": "0.1",
-      "code": 1,
+      "version": "0.2",
+      "code": 2,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.1/Expedicion-0.1.apk",
-        "sha256": "4573403aed55930105c75877390038336dcded4bec7aaaf0513c8bbfa7e8dd7f",
-        "tam": 157515201,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2/Expedicion-0.2.apk",
+        "sha256": "e0d66ba5508701009cc0edff775020fbe506f4b60451ab8e419bbe42f427f179",
+        "tam": 197289077,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.1/Expedicion-0.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.1/Expedicion-0.1.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2/Expedicion-0.2.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2/Expedicion-0.2.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2/Expedicion-0.2.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.1/Expedicion-0.1-PC.zip",
-        "sha256": "1e357910f4f1fbd34c00d7c48ea4a1b1c761de60beddf10abdaae4d0b9bf83df",
-        "tam": 110205074,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2/Expedicion-0.2-PC.zip",
+        "sha256": "8c0eeb0ea9107794f496cf0296500eb1850b5907599325af14eb9726ec4d9fe0",
+        "tam": 151271192,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.1/Expedicion-0.1-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.1/Expedicion-0.1-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2/Expedicion-0.2-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2/Expedicion-0.2-PC.zip.parte01"
         ]
       },
-      "notas": "Juego nuevo: Expedición al volcán, fuera de AULIA VR y con todo el aspecto de su carátula. Tus compañeros se ven como los cuatro exploradores, con casco, mochila y manos. El dron guía es el de la carátula: parpadea, te mira y mueve la boca al hablar. La plataforma lleva la barandilla amarilla y la palanca de tambor. Sala de espera en el campamento, con el título delante del volcán. Panel del Game Master: pausar, pista, siguiente capítulo e imagen en directo. Mismas pruebas que en AULIA VR, que sigue igual. Sin probar todavía en gafas.",
+      "notas": "El volcán, por fuera y por dentro, hecho nuevo en 3D y con el doble de nitidez. Es la misma montaña en toda la aventura: el campamento de noche, la erupción y los paisajes de 1, 10 y 100 años. Los ríos de lava bajan de verdad, el humo se mueve, el cráter lanza lava y en la erupción caen rayos. Campamento con hoguera y bombillas, y el pueblo iluminado en el valle. Cámara de lava nueva: columnas de basalto, cascadas, un lago vivo, cristales gigantes y un haz de luz de la noche. Sin probar todavía en gafas.",
       "juego": {
         "id": "expedicion",
         "nombre": "Expedición al volcán",
@@ -3216,7 +3217,7 @@
           }
         ]
       },
-      "firma": "+U9hcVU2uT+8L8wOrdvMyeVXGcO5qMihtjDDOsFZtox5zbjjmAz0+JKpV4yQd/gvTtwU8dzs6QIGuKR8qlR3AA=="
+      "firma": "4LufJwnmhAbgQtWS1fAVigXyNwiB5h/nPGc84H6DYVgyKJ01QxaY37scifTMoKzwecLUqS6MmIHpmCXZW9PfBA=="
     }
   ]
 }
