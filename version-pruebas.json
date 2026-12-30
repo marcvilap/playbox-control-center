@@ -1,12 +1,12 @@
 {
-  "version": "0.9.117",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.117.exe",
-  "sha256": "3ead977462ae964bb3b816728668a356417bc25802c2d5c72ce94a7c96746f56",
-  "firma": "uS5e1QZkE3CXmVQ5G9AvoxvQFd4DDY5t8Xmchs5aJgjDfiK08p1nflwomoQDdvxR5f/ep4qpQDDg/BZJpUFgDg==",
-  "notas": "Control de la partida para el monitor: con Voltio se abre solo al empezar, con la partida en directo vista desde arriba y botones para pausar a todos, sumar minutos, reiniciar o pasar de ronda, revivir a un jugador y cerrar. La sala de este ordenador: en Ajustes se eligen una vez las medidas y el teletransporte y valen para todos los juegos que lo permiten.",
+  "version": "0.9.118",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.118.exe",
+  "sha256": "1f5973c20d9e10e24c6da16f51e8d3a8731d808d7e75cbf0f98d216d9a20aa32",
+  "firma": "dGfuJNbO5v7S5vquWYvKnUr+9+5IPoN/GVkXVwBqNs721XU6FstlV56WkDckqq/tCetyPIHizRh8KqAxYmwMDQ==",
+  "notas": "Primer paso del sistema de licencias, en el canal de pruebas y sin obligar a nada: cada ordenador se puede vincular con un codigo del centro (Ajustes, Licencia) y, cuando el centro sea cliente, se cobra por minuto de jugador con el primer minuto de cada partida gratis; La Feria y las pausas no cuentan. Se ve el estado y los minutos que quedan. Sin vincular, todo sigue igual que antes.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.117-mac",
-    "sha256": "5723c0ffa917e9942e6131464b92b8200550e89a0ed9b3483a25d2e41a917ed1",
-    "firma": "pIeGKZXFUod8eFIeSUt+dM6v8tT1GxzRAfElWAcJiPRGXqADHb8UytKCq/VvngWHKrN4Nmyiw6vpbu61sb8sAg=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.118-mac",
+    "sha256": "00ba2391024f88606e0c6ee5e436090107b178bc9f97cb55027022e9968cd9d2",
+    "firma": "zBlbw8p4GNkMPOaeGHXvEBO7exDyqwFCCgNfkMid0HT85wzrtS1tTS1SuOmuFR0O+mlUNBWVLemyy3drBkZnCA=="
   }
 }
