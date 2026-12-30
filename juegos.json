@@ -1517,27 +1517,27 @@
     },
     {
       "id": "gallina",
-      "version": "0.10",
-      "code": 10,
+      "version": "0.12",
+      "code": 12,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.10/Gallina-0.10.apk",
-        "sha256": "a7268d7bc8b0c6c0d3e1acfbb05578e1b3de76ae0418d5b8b7982d695b331bde",
-        "tam": 148562888,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12/Gallina-0.12.apk",
+        "sha256": "945fa3c48ecd36735488463d9877074a78b7c5c8698c8f95b7132275a1d512e4",
+        "tam": 155947233,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.10/Gallina-0.10.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.10/Gallina-0.10.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12/Gallina-0.12.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12/Gallina-0.12.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.10/Gallina-0.10-PC.zip",
-        "sha256": "46e12ec45a430d9cbb57734611fedc61ff2b5e6fd55c3c7f7084c65626f1772a",
-        "tam": 105886785,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12/Gallina-0.12-PC.zip",
+        "sha256": "0454b20e21b203afddc885fd10931b26a71ac25ebb21db268993bd2314720c79",
+        "tam": 112424976,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.10/Gallina-0.10-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.10/Gallina-0.10-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12/Gallina-0.12-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12/Gallina-0.12-PC.zip.parte01"
         ]
       },
-      "notas": "La mano pegajosa cuelga de tu mano y se balancea, ya no sale encogida. Desde el globo se ve un pueblo de caramelo con su parque de atracciones, y te acercas a él al caer. Globo nuevo por fuera y por dentro, con otros iguales volando, una avioneta y pájaros. Sol nuevo, lomas de hierba del mismo tono que el fondo y sombras suaves. El viaje en globo dura un poco más. Tiempos más equilibrados: robar pasa de casi 10 minutos a 4 y medio, y la partida normal es de 10 minutos.",
+      "notas": "Al empezar hay un sorteo que te dice si eres azul o naranja, y la cesta te marca tu lado. Eliges entre cinco personajes y su color, y te ves en un espejo. La historia y el juego se explican en tierra, antes de despegar, y el vuelo queda libre para mirar abajo. El laberinto está dentro de un castillo de piedra, con vidrieras y antorchas. Los huevos salen de una catapulta y a veces bajan en paracaídas con premio. Al acabar de robar llega la pasarela de las nubes, con mazos y rodillos, hasta el globo. Cada bicho lleva encima los puntos que vale y se marca a quién disparar. Cuando la gallina mira, avisa de que pares, de por qué te cae el huevo y de cuándo puedes moverte. Césped, bichos y sol nuevos, y final con más confeti y música.",
       "juego": {
         "id": "gallina",
         "nombre": "Crazy Pollo",
@@ -1548,6 +1548,19 @@
           {
             "clave": "aventura",
             "nombre": "Empezar con la aventura (globo y laberinto)",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "pasarela",
+            "nombre": "Acabar con la pasarela en las alturas (se ve el pueblo desde arriba)",
             "valores": [
               "si",
               "no"
@@ -1600,6 +1613,19 @@
             "defecto": "no"
           },
           {
+            "clave": "pistola",
+            "nombre": "Pistola de gelatina en la otra mano",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No: mano libre, se defiende con la pegajosa"
+            ],
+            "defecto": "si"
+          },
+          {
             "clave": "espacio",
             "nombre": "Espacio",
             "valores": [
@@ -1633,7 +1659,7 @@
           }
         ]
       },
-      "firma": "tQ0Z8jcVesUqSjSELIIQGWCnqG6w4i8uXS+RH8BAn+OP1A1lzt9LLMw4p1A7NXjtVb83uEFqiiPFVSelGlxgCQ=="
+      "firma": "nKMC2ASpKdtLRly/EnyFqSvC4k9WtKgmmLiVfK9aKQxqL0Bgnf/4/qcdctCorbljBVc3b78xPiLc3o4Wr7BDDg=="
     },
     {
       "id": "voltio",

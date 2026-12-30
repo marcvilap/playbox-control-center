@@ -246,6 +246,12 @@
   ],
   "gallina": [
    {
+    "version": "0.12",
+    "code": 12,
+    "fecha": "2026-12-30",
+    "notas": "Al empezar hay un sorteo que te dice si eres azul o naranja, y la cesta te marca tu lado. Eliges entre cinco personajes y su color, y te ves en un espejo. La historia y el juego se explican en tierra, antes de despegar, y el vuelo queda libre para mirar abajo. El laberinto está dentro de un castillo de piedra, con vidrieras y antorchas. Los huevos salen de una catapulta y a veces bajan en paracaídas con premio. Al acabar de robar llega la pasarela de las nubes, con mazos y rodillos, hasta el globo. Cada bicho lleva encima los puntos que vale y se marca a quién disparar. Cuando la gallina mira, avisa de que pares, de por qué te cae el huevo y de cuándo puedes moverte. Césped, bichos y sol nuevos, y final con más confeti y música."
+   },
+   {
     "version": "0.10",
     "code": 10,
     "fecha": "2026-12-29",
