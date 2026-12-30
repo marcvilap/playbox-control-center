@@ -2939,33 +2939,33 @@
     },
     {
       "id": "dirtyaliens",
-      "version": "0.4",
-      "code": 4,
+      "version": "0.5",
+      "code": 5,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.4/DirtyAliens-0.4.apk",
-        "sha256": "fa1e9c86b746684b2b5bc1d205280e77b2a39226c6048efd00fae828e12227ae",
-        "tam": 450729150,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.5/DirtyAliens-0.5.apk",
+        "sha256": "78ff8ba8714155aae01a8fcf856e1ccf3fa02ea856e09e8e7e7a1c659cb3b1b4",
+        "tam": 452798244,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.4/DirtyAliens-0.4.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.4/DirtyAliens-0.4.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.4/DirtyAliens-0.4.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.4/DirtyAliens-0.4.apk.parte03",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.4/DirtyAliens-0.4.apk.parte04"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.5/DirtyAliens-0.5.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.5/DirtyAliens-0.5.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.5/DirtyAliens-0.5.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.5/DirtyAliens-0.5.apk.parte03",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.5/DirtyAliens-0.5.apk.parte04"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.4/DirtyAliens-0.4-pc.zip",
-        "sha256": "7109e088f7f2ec5fc30f12480b1189b027e0876596c172273025afa49964afa9",
-        "tam": 405796329,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.5/DirtyAliens-0.5-pc.zip",
+        "sha256": "acc242dddef1383891075379665b85bbf20b462f49f8278088bae4b16865a320",
+        "tam": 407858981,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.4/DirtyAliens-0.4-pc.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.4/DirtyAliens-0.4-pc.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.4/DirtyAliens-0.4-pc.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.4/DirtyAliens-0.4-pc.zip.parte03",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.4/DirtyAliens-0.4-pc.zip.parte04"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.5/DirtyAliens-0.5-pc.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.5/DirtyAliens-0.5-pc.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.5/DirtyAliens-0.5-pc.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.5/DirtyAliens-0.5-pc.zip.parte03",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/dirtyaliens/0.5/DirtyAliens-0.5-pc.zip.parte04"
         ]
       },
-      "notas": "El juego entero para uno: la calle de Little Italy, la trattoria, la azotea, la nave y el otro planeta, con aspecto de foto. Seis personajes que parecen personas hasta que les das. Coges la pistola de la mesa, cobras por cada bicho y compras armas en la máquina. Cinco peleas y el jefe final. Canción propia y ruido de Nueva York. Sin voz todavía y sin ver a los demás jugadores.",
+      "notas": "La calle está viva: pasan taxis y gente por la acera de enfrente, y a alguno se le va la cara. Mientras subes en el montacargas, el bicho del chándal baja al lado en un andamio y te saluda. Juego nuevo en la sala redonda: uno de los cinco es un bicho, fíjate y dispárale. Llevas guantes y agarras el arma de verdad. El tablón ya es de madera. Las paredes, más limpias. Ya no sale una pistola blanca flotando al empezar.",
       "juego": {
         "id": "dirtyaliens",
         "nombre": "Dirty Aliens (muestra)",
@@ -2988,7 +2988,7 @@
           }
         ]
       },
-      "firma": "8rTuFxvMTIEkiQIuB4PTMRTnBBvvkdzqI58Vk6AbOPappnnuqwGSLB3/0IbhvSshpyMj8H5PM0QvD3XcwR8iCQ=="
+      "firma": "Y0G5yYJiLgHBCGdVihGFBvxnRVBtf+WGBegxnktjrnbDzkhy29SZZjdldaEEeq7d5sz1uuDtZz1BtGlzKocwDQ=="
     },
     {
       "id": "cencerros",
