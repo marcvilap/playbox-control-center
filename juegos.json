@@ -3033,28 +3033,28 @@
     },
     {
       "id": "cencerros",
-      "version": "0.2.1",
-      "code": 4,
+      "version": "0.3.0",
+      "code": 5,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.1/Cencerros-0.2.1.apk",
-        "sha256": "5f6785545bf4186e0667927bd82e11d6b6abd433a27c380c7dd772464bf587af",
-        "tam": 208385829,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0.apk",
+        "sha256": "46adda391ff4d5654df56d06b2f99b2fc4e7c921585942d0ea1f14dfffdd503c",
+        "tam": 228528033,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.1/Cencerros-0.2.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.1/Cencerros-0.2.1.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.1/Cencerros-0.2.1.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.1/Cencerros-0.2.1-PC.zip",
-        "sha256": "374e27b1673e4eace2fd4bf6aba18854a9119e5af77987a0d138f7b536ea408b",
-        "tam": 165177611,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0-PC.zip",
+        "sha256": "87c57b55da548f0d84173e764c13248c189dfe3a2e2c8d0f21a94aed46e0ea31",
+        "tam": 185295779,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.1/Cencerros-0.2.1-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.2.1/Cencerros-0.2.1-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.3.0/Cencerros-0.3.0-PC.zip.parte01"
         ]
       },
-      "notas": "Por la rendija: El Callado viene andando desde el bosque, todos pisan el sendero, nieve más real, el hueco es más pequeño y hay un chillido en el susto.",
+      "notas": "Una sola historia, de principio a fin: coges tu cencerro y aprendes a taparlo. Miras por el hueco de la ventana. Una mano entra buscando y hay que empujarla fuera, primero por una ventana y luego por la otra. El farol da la vuelta a la casa: que no te dé la luz. Portazo a la espalda, y El Callado aparece dentro. Coge a uno, y hay que sacudir los cencerros para que lo suelte.",
       "juego": {
         "id": "cencerros",
         "nombre": "Cencerros",
@@ -3062,21 +3062,6 @@
         "prefijo": "CE",
         "exePC": "Cencerros.exe",
         "opciones": [
-          {
-            "clave": "modo",
-            "nombre": "Qué jugar",
-            "valores": [
-              "cocina",
-              "rendija",
-              "oido"
-            ],
-            "etiquetas": [
-              "La cocina",
-              "Por la rendija (prueba)",
-              "Prueba de oído"
-            ],
-            "defecto": "cocina"
-          },
           {
             "clave": "espacio",
             "nombre": "Espacio",
@@ -3124,7 +3109,7 @@
           }
         ]
       },
-      "firma": "6T2evIODCDX91xDcYJ+8M2O80Q6o2Zsaq+2yjrUlth2MqGke+KZBQJhzzzYyrEadbcYgycr+8KRTb41E4m08Bw=="
+      "firma": "4rhHj/Ddnlo7hq8N/DvfI0Ek5DNXHEy7zg15XkSh+zuWkKuwCEtcjLEESFmNmQ3/CH0RYpE5zTlqDSkBcEGHCQ=="
     },
     {
       "id": "expedicion",

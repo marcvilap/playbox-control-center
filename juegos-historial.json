@@ -10,6 +10,12 @@
   ],
   "cencerros": [
    {
+    "version": "0.3.0",
+    "code": 5,
+    "fecha": "2026-12-30",
+    "notas": "Una sola historia, de principio a fin: coges tu cencerro y aprendes a taparlo. Miras por el hueco de la ventana. Una mano entra buscando y hay que empujarla fuera, primero por una ventana y luego por la otra. El farol da la vuelta a la casa: que no te dé la luz. Portazo a la espalda, y El Callado aparece dentro. Coge a uno, y hay que sacudir los cencerros para que lo suelte."
+   },
+   {
     "version": "0.2.1",
     "code": 4,
     "fecha": "2026-12-29",
