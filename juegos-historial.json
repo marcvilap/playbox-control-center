@@ -522,6 +522,12 @@
   ],
   "mamut": [
    {
+    "version": "0.10",
+    "code": 10,
+    "fecha": "2026-12-30",
+    "notas": "Menú por platos: entrantes (coco y salchicha), primero (huevo y pescado), segundo (chuletón y hamburguesa) y postre (zumo y miel). Entre un plato y otro, la mesa de cada tribu da media vuelta con los productos nuevos y la piedra del centro salta y cae limpia. Para volver a lo de antes, en las opciones: Menú, «Como siempre». Caras nuevas del mamut y del rinoceronte. Piernas, pies y botas nuevos en los ocho cavernícolas."
+   },
+   {
     "version": "0.9",
     "code": 9,
     "fecha": "2026-12-30",

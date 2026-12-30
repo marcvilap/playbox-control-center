@@ -2830,28 +2830,28 @@
     },
     {
       "id": "mamut",
-      "version": "0.9",
-      "code": 9,
+      "version": "0.10",
+      "code": 10,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9.apk",
-        "sha256": "d72b8f65f2f127b91d5171e294bc7394cd876af332a55254aacfbdf6900ada26",
-        "tam": 209434392,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10.apk",
+        "sha256": "31f9a7c7594b4f1a1e4023742b6ffe0f12519c5a572a6e9288009c0f26c265cc",
+        "tam": 214901025,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9-PC.zip",
-        "sha256": "707a5e95f1bdf19e1cdad52eaaaec7d720663eb586388627629681dac1923b8e",
-        "tam": 166246777,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10-PC.zip",
+        "sha256": "5813b6da148e5c91c1d147ec5bd0362127eaa779eabd80e126ada58119c26f6b",
+        "tam": 172653160,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.9/MamutExpres-0.9-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10-PC.zip.parte01"
         ]
       },
-      "notas": "Los ocho cavernícolas, con la cabeza redonda por detrás, orejas, cuello, pelo en 3D y manos nuevas. El pedido se ve entero encima de la repisa y los animales ya no se meten en ella. Termómetro para ver cuánto le falta a la comida. La salchicha va siempre clavada en el palo y se puede soltar. Miel más clara: antorcha de humo ya encendida junto a la colmena. Cestas trenzadas, platos de piedra y pernil gigante colgado de una vara. El pájaro corre en su rueda, a la vista. Al fondo, un comedor con tragaperras. Palmeras y plantas nuevas.",
+      "notas": "Menú por platos: entrantes (coco y salchicha), primero (huevo y pescado), segundo (chuletón y hamburguesa) y postre (zumo y miel). Entre un plato y otro, la mesa de cada tribu da media vuelta con los productos nuevos y la piedra del centro salta y cae limpia. Para volver a lo de antes, en las opciones: Menú, «Como siempre». Caras nuevas del mamut y del rinoceronte. Piernas, pies y botas nuevos en los ocho cavernícolas.",
       "juego": {
         "id": "mamut",
         "nombre": "Mamut Exprés",
@@ -2873,6 +2873,19 @@
               "Todos juntos"
             ],
             "defecto": "auto"
+          },
+          {
+            "clave": "menu",
+            "nombre": "Menú",
+            "valores": [
+              "platos",
+              "siempre"
+            ],
+            "etiquetas": [
+              "Por platos: entrantes, primero, segundo y postre (las mesas dan la vuelta)",
+              "Como siempre: todo a la vez"
+            ],
+            "defecto": "platos"
           },
           {
             "clave": "duracion",
@@ -2961,7 +2974,7 @@
           }
         ]
       },
-      "firma": "j39Pw+eD7q6v5ZfaML+5FTfEHowg+F9eo8dtLctNf1UJD9sw6pfcC6BGxj2Jrj/qxpkmkmjFYCT5DttmhbgvBA=="
+      "firma": "oE4ab4Es6/VJLrHzh/spVbIDWvrSGYD01OF0kroYn6etP+i7rxIOn79G5sEHeKCDYqfWL+sqeL3rp0oKZnZSAQ=="
     },
     {
       "id": "dirtyaliens",
