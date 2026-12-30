@@ -3125,6 +3125,113 @@
         ]
       },
       "firma": "6T2evIODCDX91xDcYJ+8M2O80Q6o2Zsaq+2yjrUlth2MqGke+KZBQJhzzzYyrEadbcYgycr+8KRTb41E4m08Bw=="
+    },
+    {
+      "id": "expedicion",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.1/Expedicion-0.1.apk",
+        "sha256": "4573403aed55930105c75877390038336dcded4bec7aaaf0513c8bbfa7e8dd7f",
+        "tam": 157515201,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.1/Expedicion-0.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.1/Expedicion-0.1.apk.parte01"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.1/Expedicion-0.1-PC.zip",
+        "sha256": "1e357910f4f1fbd34c00d7c48ea4a1b1c761de60beddf10abdaae4d0b9bf83df",
+        "tam": 110205074,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.1/Expedicion-0.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.1/Expedicion-0.1-PC.zip.parte01"
+        ]
+      },
+      "notas": "Juego nuevo: Expedición al volcán, fuera de AULIA VR y con todo el aspecto de su carátula. Tus compañeros se ven como los cuatro exploradores, con casco, mochila y manos. El dron guía es el de la carátula: parpadea, te mira y mueve la boca al hablar. La plataforma lleva la barandilla amarilla y la palanca de tambor. Sala de espera en el campamento, con el título delante del volcán. Panel del Game Master: pausar, pista, siguiente capítulo e imagen en directo. Mismas pruebas que en AULIA VR, que sigue igual. Sin probar todavía en gafas.",
+      "juego": {
+        "id": "expedicion",
+        "nombre": "Expedición al volcán",
+        "paquete": "es.playbox.expedicion",
+        "actividad": "com.godot.game.GodotApp",
+        "prefijo": "EV",
+        "exePC": "Expedicion.exe",
+        "opciones": [
+          {
+            "clave": "idioma",
+            "nombre": "Idioma",
+            "valores": [
+              "es",
+              "ca",
+              "en"
+            ],
+            "etiquetas": [
+              "Castellano",
+              "Català",
+              "English (solo texto)"
+            ],
+            "defecto": "es"
+          },
+          {
+            "clave": "bots",
+            "nombre": "Compañeros simulados",
+            "valores": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "etiquetas": [
+              "Ninguno",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "defecto": "0"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Medidas de la sala",
+            "valores": [
+              "auto",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "Las que lean las gafas",
+              "4 × 4 m",
+              "6 × 6 m",
+              "8 × 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Lo normal del juego",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          }
+        ]
+      },
+      "firma": "+U9hcVU2uT+8L8wOrdvMyeVXGcO5qMihtjDDOsFZtox5zbjjmAz0+JKpV4yQd/gvTtwU8dzs6QIGuKR8qlR3AA=="
     }
   ]
 }

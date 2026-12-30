@@ -166,6 +166,14 @@
     "notas": "Juego nuevo: robos planta a planta en un hotel de lujo, de 1 a 8 jugadores. Coge lo que puedas y vuelve al ascensor antes de que se cierre."
    }
   ],
+  "expedicion": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-30",
+    "notas": "Juego nuevo: Expedición al volcán, fuera de AULIA VR y con todo el aspecto de su carátula. Tus compañeros se ven como los cuatro exploradores, con casco, mochila y manos. El dron guía es el de la carátula: parpadea, te mira y mueve la boca al hablar. La plataforma lleva la barandilla amarilla y la palanca de tambor. Sala de espera en el campamento, con el título delante del volcán. Panel del Game Master: pausar, pista, siguiente capítulo e imagen en directo. Mismas pruebas que en AULIA VR, que sigue igual. Sin probar todavía en gafas."
+   }
+  ],
   "feria": [
    {
     "version": "0.12",
