@@ -964,6 +964,12 @@
   ],
   "patas": [
    {
+    "version": "0.4.1",
+    "code": 5,
+    "fecha": "2026-12-31",
+    "notas": "Los compañeros ya no desaparecen cuando los miras cerca del borde de la sala."
+   },
+   {
     "version": "0.4",
     "code": 4,
     "fecha": "2026-12-31",

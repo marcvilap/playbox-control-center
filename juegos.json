@@ -3247,27 +3247,27 @@
     },
     {
       "id": "patas",
-      "version": "0.4",
-      "code": 4,
+      "version": "0.4.1",
+      "code": 5,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4/PatasArriba.apk",
-        "sha256": "7a5270489e7e64102a59d06c7f5a869212101cd3c0efb9bad6575c0215b49714",
-        "tam": 164011423,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4.1/PatasArriba.apk",
+        "sha256": "2a58bad7ec6e3e9ca589ca16817b0ef1baf17162e702278415939f475c87ad20",
+        "tam": 164011543,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4/PatasArriba.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4/PatasArriba.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4.1/PatasArriba.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4.1/PatasArriba.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4/PatasArriba-0.4-PC.zip",
-        "sha256": "d2b2c3e93693559961cb987cb8893a4cf301193a7c64092f775083e0dd76f8c0",
-        "tam": 117822258,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4.1/PatasArriba-0.4.1-PC.zip",
+        "sha256": "6278a8e10992c2ef8decf5e84778238ea37fc5241dfe26cf5c53572ce86f071d",
+        "tam": 118396818,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4/PatasArriba-0.4-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4/PatasArriba-0.4-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4.1/PatasArriba-0.4.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4.1/PatasArriba-0.4.1-PC.zip.parte01"
         ]
       },
-      "notas": "Cada escenario tiene ahora su propia planta y ya no son dos salas con vosotros en medio. Recepción: el ascensor queda en el centro, con la recepción, la biblioteca, el bar y el vestíbulo alrededor. Planta 13: un pasillo que hace una ese, con habitaciones a los lados, y termina en la suite. Cocinas: el comedor está en una esquina y la cocina lo rodea, con ventanillas y una cámara frigorífica. Hay paredes y puertas donde jugáis: tapan la vista y paran los tiros, y los zombis dan la vuelta por las puertas. Antes de abrir el ascensor, unas marcas naranjas en el suelo enseñan dónde va a salir cada pared. Si un compañero está pegado al otro lado de una pared, se ve su silueta para no chocar.",
+      "notas": "Los compañeros ya no desaparecen cuando los miras cerca del borde de la sala.",
       "juego": {
         "id": "patas",
         "nombre": "Patas arriba",
@@ -3362,7 +3362,7 @@
           }
         ]
       },
-      "firma": "2EjW2BOx3chGAFZ2zbavit+1X5Tu2TTWi5I1pTGd1WuZWeBbOdk/kaaHm3cRaUW1cmZSo2HuJyeq7yOJaG6nAQ=="
+      "firma": "ubHy5nkIxTUshl/bo3IoMqFFMZTpV3F6e4NjwMXo/FmxDoLvoCxaSTDS/ujyNwEmCW1xJ2VMbgBQJGA2UBlpAA=="
     },
     {
       "id": "espanta",
