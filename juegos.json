@@ -3224,27 +3224,27 @@
     },
     {
       "id": "patas",
-      "version": "0.3",
-      "code": 3,
+      "version": "0.4",
+      "code": 4,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.3/PatasArriba.apk",
-        "sha256": "d06605b78db9c160140938b6f66aba97989e3c43e3bfe11abe71b8d9473dc13d",
-        "tam": 155953469,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4/PatasArriba.apk",
+        "sha256": "7a5270489e7e64102a59d06c7f5a869212101cd3c0efb9bad6575c0215b49714",
+        "tam": 164011423,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.3/PatasArriba.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.3/PatasArriba.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4/PatasArriba.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4/PatasArriba.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.3/PatasArriba-0.3-PC.zip",
-        "sha256": "ffb6651ccfead34844c2a4d3fc8b7d90d2b0e2c6407fc7c7044afd8ff6079144",
-        "tam": 110577561,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4/PatasArriba-0.4-PC.zip",
+        "sha256": "d2b2c3e93693559961cb987cb8893a4cf301193a7c64092f775083e0dd76f8c0",
+        "tam": 117822258,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.3/PatasArriba-0.3-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.3/PatasArriba-0.3-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4/PatasArriba-0.4-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.4/PatasArriba-0.4-PC.zip.parte01"
         ]
       },
-      "notas": "Un, dos, tres, zombi: cada diez segundos se va la luz un momento, se oye arrastrar piedra y las estatuas aparecen más cerca. Las estatuas se distinguen mejor de los zombis que se mueven. El cartel de la comanda va siempre delante y ya no se corta con las paredes. Si hay jugadores en el suelo, vienen menos zombis hasta que se levantan. Durante el director ya no sale el aviso de que queda un minuto.",
+      "notas": "Cada escenario tiene ahora su propia planta y ya no son dos salas con vosotros en medio. Recepción: el ascensor queda en el centro, con la recepción, la biblioteca, el bar y el vestíbulo alrededor. Planta 13: un pasillo que hace una ese, con habitaciones a los lados, y termina en la suite. Cocinas: el comedor está en una esquina y la cocina lo rodea, con ventanillas y una cámara frigorífica. Hay paredes y puertas donde jugáis: tapan la vista y paran los tiros, y los zombis dan la vuelta por las puertas. Antes de abrir el ascensor, unas marcas naranjas en el suelo enseñan dónde va a salir cada pared. Si un compañero está pegado al otro lado de una pared, se ve su silueta para no chocar.",
       "juego": {
         "id": "patas",
         "nombre": "Patas arriba",
@@ -3263,9 +3263,9 @@
             ],
             "etiquetas": [
               "Los tres (una horda en cada uno)",
-              "1 · Recepción y bar",
-              "2 · Planta 13",
-              "3 · Cocinas y comedor"
+              "1 · Recepción, biblioteca y bar",
+              "2 · Planta 13: pasillos y suite",
+              "3 · Comedor y cocinas"
             ],
             "defecto": "todos"
           },
@@ -3339,7 +3339,7 @@
           }
         ]
       },
-      "firma": "x6e3hKoCTZ8fioQF5Y204KsR/C4zl3rLnPMjhYy9zrrLAdE8vJBsghbHW/o9MBAMdjsj+JeEH7Ndf7iF1IjGCg=="
+      "firma": "2EjW2BOx3chGAFZ2zbavit+1X5Tu2TTWi5I1pTGd1WuZWeBbOdk/kaaHm3cRaUW1cmZSo2HuJyeq7yOJaG6nAQ=="
     },
     {
       "id": "espanta",

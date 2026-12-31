@@ -932,6 +932,12 @@
   ],
   "patas": [
    {
+    "version": "0.4",
+    "code": 4,
+    "fecha": "2026-12-31",
+    "notas": "Cada escenario tiene ahora su propia planta y ya no son dos salas con vosotros en medio. Recepción: el ascensor queda en el centro, con la recepción, la biblioteca, el bar y el vestíbulo alrededor. Planta 13: un pasillo que hace una ese, con habitaciones a los lados, y termina en la suite. Cocinas: el comedor está en una esquina y la cocina lo rodea, con ventanillas y una cámara frigorífica. Hay paredes y puertas donde jugáis: tapan la vista y paran los tiros, y los zombis dan la vuelta por las puertas. Antes de abrir el ascensor, unas marcas naranjas en el suelo enseñan dónde va a salir cada pared. Si un compañero está pegado al otro lado de una pared, se ve su silueta para no chocar."
+   },
+   {
     "version": "0.3",
     "code": 3,
     "fecha": "2026-12-31",
