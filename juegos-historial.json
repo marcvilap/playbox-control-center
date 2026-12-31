@@ -206,6 +206,12 @@
   ],
   "espanta": [
    {
+    "version": "0.3.1",
+    "code": 4,
+    "fecha": "2026-12-31",
+    "notas": "Los compañeros ya no desaparecen al mirarlos cerca del borde en salas grandes."
+   },
+   {
     "version": "0.3",
     "code": 3,
     "fecha": "2026-12-31",

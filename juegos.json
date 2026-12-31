@@ -3343,27 +3343,26 @@
     },
     {
       "id": "espanta",
-      "version": "0.3",
-      "code": 3,
+      "version": "0.3.1",
+      "code": 4,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3/Espantapajaros.apk",
-        "sha256": "db22e51a32158108c3bdd0f0831f6d2add76d7ae6187784af0405065493f5c7b",
-        "tam": 134137674,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3.1/Espantapajaros.apk",
+        "sha256": "4078c15eec39353f2a722e7ebbdd2f82cd23a9f7a42137cf6b27d7e33471ce49",
+        "tam": 134137774,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3/Espantapajaros.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3/Espantapajaros.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3.1/Espantapajaros.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3.1/Espantapajaros.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3/Espantapajaros-0.3-PC.zip",
-        "sha256": "919a4b3cfb08cf7446fef2ef47ac49c5d38951d2c25ce36a13bf2ac40908e22c",
-        "tam": 95917919,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3.1/Espantapajaros-0.3.1-PC.zip",
+        "sha256": "0018824cf5733694daef660e76bba824dc459a978edca5faaee39a553ed069c2",
+        "tam": 91127558,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3/Espantapajaros-0.3-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3/Espantapajaros-0.3-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3.1/Espantapajaros-0.3.1-PC.zip.parte00"
         ]
       },
-      "notas": "Un susto distinto en cada oleada, y otro cuando ya parece que todo ha acabado (antes, solo los había en la primera).\nDos veces por partida se apagan todos los faroles unos segundos y solo se ven ojos.\nSi tu farol se apaga, los espantapájaros se acercan hasta un metro; al volver la luz, retroceden.\nLa música se calla antes de cada susto, y cada ruido sale de alguien que está ahí.\nNiebla baja, ojos que miran desde el maíz y el maíz mucho más cerca.\nGuantes de cuero, sin el «!» amarillo, y los corazones solo salen cuando cambian.\n«¡Que no te vea!» es otro juego: cuando el gigante no mira, los de trapo andan hacia ti.\nEl granjero te dice al oído qué hay que hacer; el cartel solo sale si nadie lo hace.\nNueva opción «Miedo» (poco, normal o mucho), aparte de la dificultad, que se puede cambiar desde el panel a media partida.\nJugando uno o dos, menos espantapájaros que mirar en «¿Cuál está vivo?», y al vivo se le oye respirar.",
+      "notas": "Los compañeros ya no desaparecen al mirarlos cerca del borde en salas grandes.",
       "juego": {
         "id": "espanta",
         "nombre": "Espantapájaros",
@@ -3473,7 +3472,7 @@
           }
         ]
       },
-      "firma": "2it5biJI0XKAWcPFYd23PYxKFHxza3f28PNTTPutg+oz8g2qiLXhhTrwgu/hvJNYNpBS6K33nLtu0TFOFL7iDg=="
+      "firma": "KuQc2wqCQNliEPpfvkVCyjfLxFE1nw8EERMS/vu2N52phF6MH86njVDdi6rt6kJNP3qrulxtITE0JIjeXlUoDw=="
     },
     {
       "id": "viamuerta",
