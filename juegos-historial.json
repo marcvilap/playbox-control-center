@@ -1259,6 +1259,14 @@
     "notas": "Primera versión. Diez juegos de miedo para adultos, de 2 a 8 personas: Somos nueve, Shhh, Turno de noche, La sesión, Matadero, Cencerros, Fosa, No abras, En directo y Que no se apague. Se elige cuál al preparar la partida. Todavía sin probar en gafas."
    }
   ],
+  "viamuerta": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-31",
+    "notas": "Juego nuevo para adultos (16+): un vagón de metro parado en un túnel y zombis pegados a los cristales.\nSi aciertas, la bala hace un agujerito; si fallas, el cristal se agrieta, y a la tercera grieta entran.\nNueve oleadas en tres vagones, cada una con su juego: puertas que empujar, linternas, zombis dormidos, trampillas y una manivela que arranca el tren.\nEl revisor solo cae con el sol: al final hay que romper todos los cristales."
+   }
+  ],
   "voltio": [
    {
     "version": "0.19",

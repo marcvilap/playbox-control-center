@@ -3458,6 +3458,126 @@
         ]
       },
       "firma": "Sc3j7SPIOtOJ9UPXrcrBMzAC8DbID827al2phJ834UYvIHDrS2gvxpCK26L0NsAz22bHha0++f5EHlDI833uAg=="
+    },
+    {
+      "id": "viamuerta",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta.apk",
+        "sha256": "c290eb83940f1e1810f5391f3a3445e199b968a3a63f4343f13524b6060b50fb",
+        "tam": 191043490,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta.apk.parte02"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta-0.1-PC.zip",
+        "sha256": "ffda490a369761218cd2067ec03fec576191d2b6dbb522fb328582b374436df0",
+        "tam": 144878707,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta-0.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta-0.1-PC.zip.parte01"
+        ]
+      },
+      "notas": "Juego nuevo para adultos (16+): un vagón de metro parado en un túnel y zombis pegados a los cristales.\nSi aciertas, la bala hace un agujerito; si fallas, el cristal se agrieta, y a la tercera grieta entran.\nNueve oleadas en tres vagones, cada una con su juego: puertas que empujar, linternas, zombis dormidos, trampillas y una manivela que arranca el tren.\nEl revisor solo cae con el sol: al final hay que romper todos los cristales.",
+      "juego": {
+        "id": "viamuerta",
+        "nombre": "Vía muerta",
+        "paquete": "es.playbox.viamuerta",
+        "prefijo": "VM",
+        "exePC": "ViaMuerta.exe",
+        "opciones": [
+          {
+            "clave": "escenario",
+            "nombre": "Escenario",
+            "valores": [
+              "todos",
+              "1",
+              "2",
+              "3"
+            ],
+            "etiquetas": [
+              "Los tres (hasta salir del túnel)",
+              "1 · El vagón",
+              "2 · El otro tren (a oscuras)",
+              "3 · La cabina"
+            ],
+            "defecto": "todos"
+          },
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "8",
+              "10",
+              "12",
+              "15"
+            ],
+            "etiquetas": [
+              "8 min",
+              "10 min",
+              "12 min",
+              "15 min"
+            ],
+            "defecto": "12"
+          },
+          {
+            "clave": "miedo",
+            "nombre": "Dificultad",
+            "valores": [
+              "facil",
+              "normal",
+              "valientes"
+            ],
+            "etiquetas": [
+              "Fácil",
+              "Normal",
+              "Para valientes"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "2x4",
+              "3x3",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "2 x 4 m",
+              "3 x 3 m",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          }
+        ]
+      },
+      "firma": "CvGapJ7a8n/yqOebEZlJ5LeoG/tQv0Z41jBuWk4aG+HaXW5YcT2FNxzGquh+g1ZeZbuntpu//2Z8zZRIEmfuBg=="
     }
   ]
 }
