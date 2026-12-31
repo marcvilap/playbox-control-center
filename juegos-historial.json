@@ -560,6 +560,12 @@
   ],
   "mamut": [
    {
+    "version": "0.11",
+    "code": 11,
+    "fecha": "2026-12-31",
+    "notas": "Se llama Mammoth Express. Música nueva, con una versión para cada plato y un redoble en el cambio de mesa. Tres platos en cada tanda: entran palomitas que se cazan al vuelo, sopa, pizza y helado. Un horno de pizza junto a cada mesa. El Grande apaga el fuego con un estornudo: ¡achús! El pollo cacarea y su cuerda llega a la rueda. El pernil gigante pesa de verdad cuando se lleva entre dos. Mejores el mamut, el perezoso, el tigre y el Grande, que ya no cruzan los matorrales ni se traspasan."
+   },
+   {
     "version": "0.10",
     "code": 10,
     "fecha": "2026-12-30",

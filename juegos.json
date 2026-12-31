@@ -2831,31 +2831,31 @@
     },
     {
       "id": "mamut",
-      "version": "0.10",
-      "code": 10,
+      "version": "0.11",
+      "code": 11,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10.apk",
-        "sha256": "31f9a7c7594b4f1a1e4023742b6ffe0f12519c5a572a6e9288009c0f26c265cc",
-        "tam": 214901025,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.11/MammothExpress-0.11.apk",
+        "sha256": "0994bc884996caef9ab073087f086d3e2b65dddcd765008dc81aed2769b6aef5",
+        "tam": 226784275,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.11/MammothExpress-0.11.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.11/MammothExpress-0.11.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.11/MammothExpress-0.11.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10-PC.zip",
-        "sha256": "5813b6da148e5c91c1d147ec5bd0362127eaa779eabd80e126ada58119c26f6b",
-        "tam": 172653160,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.11/MammothExpress-0.11-PC.zip",
+        "sha256": "a1aeecb30eed9ce1337578a053ba0723096ffa126c203fe94f5d9eb8b5c0fc36",
+        "tam": 183122306,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.10/MamutExpres-0.10-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.11/MammothExpress-0.11-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/mamut/0.11/MammothExpress-0.11-PC.zip.parte01"
         ]
       },
-      "notas": "Menú por platos: entrantes (coco y salchicha), primero (huevo y pescado), segundo (chuletón y hamburguesa) y postre (zumo y miel). Entre un plato y otro, la mesa de cada tribu da media vuelta con los productos nuevos y la piedra del centro salta y cae limpia. Para volver a lo de antes, en las opciones: Menú, «Como siempre». Caras nuevas del mamut y del rinoceronte. Piernas, pies y botas nuevos en los ocho cavernícolas.",
+      "notas": "Se llama Mammoth Express. Música nueva, con una versión para cada plato y un redoble en el cambio de mesa. Tres platos en cada tanda: entran palomitas que se cazan al vuelo, sopa, pizza y helado. Un horno de pizza junto a cada mesa. El Grande apaga el fuego con un estornudo: ¡achús! El pollo cacarea y su cuerda llega a la rueda. El pernil gigante pesa de verdad cuando se lleva entre dos. Mejores el mamut, el perezoso, el tigre y el Grande, que ya no cruzan los matorrales ni se traspasan.",
       "juego": {
         "id": "mamut",
-        "nombre": "Mamut Exprés",
+        "nombre": "Mammoth Express",
         "paquete": "es.playbox.mamut",
         "prefijo": "MX",
         "exePC": "MamutExpres.exe",
@@ -2975,7 +2975,7 @@
           }
         ]
       },
-      "firma": "oE4ab4Es6/VJLrHzh/spVbIDWvrSGYD01OF0kroYn6etP+i7rxIOn79G5sEHeKCDYqfWL+sqeL3rp0oKZnZSAQ=="
+      "firma": "mmEMNch1kdXEIzxRsjqyYMTSxpq6ahzoXUa90X9qJBA63Cj8wU/zqIfAJjuZAcaXNkT3nAjxqs3S9PdVpG38Dg=="
     },
     {
       "id": "dirtyaliens",
