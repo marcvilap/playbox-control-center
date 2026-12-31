@@ -894,6 +894,12 @@
   ],
   "patas": [
    {
+    "version": "0.2",
+    "code": 2,
+    "fecha": "2026-12-31",
+    "notas": "Ahora son nueve oleadas y cada una se juega de una manera: se han colado, al ladrón, patas arriba, a oscuras, un dos tres zombi, que no se apaguen las velas, marchando, guerra de tartas y el director. ¡Al ladrón!: los botones roban las maletas del montón y hay que pararlos antes de que lleguen a la puerta. ¡Patas arriba!: el botón rojo tarda en cargarse y, cuando se le da, los zombis se quedan de pie en el techo hasta el final de la oleada. A oscuras: se va la luz y las armas alumbran como linternas. Un, dos, tres, zombi: son estatuas que solo se mueven si nadie las mira. Las velas: las camareras las apagan a soplidos y se encienden acercando la mano. ¡Marchando!: solo valen los zombis que pide la comanda, que llevan una flecha encima. Guerra de tartas: todos con un lanzatartas; si te dan, te limpias la cara con la mano. El director se esconde en los cuadros, luego le da la vuelta al hotel y al final hay que dispararle todos a la vez; ahora siempre cae. El botón rojo sale una vez por ronda, en vez de cada medio minuto. En el ascensor cada uno elige una de tres maletas y esa arma es suya toda la planta. Hay más zombis a la vista y casi nunca se queda uno sin nadie a quien disparar. Las cinco estrellas dependen de cómo ha ido cada oleada; antes salían siempre todas. El que va ganando lleva una corona. El Game Master puede pasar a la siguiente oleada."
+   },
+   {
     "version": "0.1",
     "code": 1,
     "fecha": "2026-12-31",
