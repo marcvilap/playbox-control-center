@@ -3343,26 +3343,26 @@
     },
     {
       "id": "espanta",
-      "version": "0.1",
-      "code": 1,
+      "version": "0.2",
+      "code": 2,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.1/Espantapajaros.apk",
-        "sha256": "073692894022c189eae3edb04427d15cb4a48cd30a1013df3364a110183939a9",
-        "tam": 132565821,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.2/Espantapajaros.apk",
+        "sha256": "b9bbc1bc3bb6d4f73785f9ab43c91729cead582c1d66e0ed07958caf9b610498",
+        "tam": 132566141,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.1/Espantapajaros.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.1/Espantapajaros.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.2/Espantapajaros.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.2/Espantapajaros.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.1/Espantapajaros-0.1-PC.zip",
-        "sha256": "e879bfb4da3382c67e949598ad4e6d6f25708964efee2a63efa6ddead9ea1549",
-        "tam": 94370050,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.2/Espantapajaros-0.2-PC.zip",
+        "sha256": "4cecd93bb1696ef575a3d08824a389338d95d54b41f0dede66f92d0ffefa907d",
+        "tam": 94370472,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.1/Espantapajaros-0.1-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.2/Espantapajaros-0.2-PC.zip.parte00"
         ]
       },
-      "notas": "Juego nuevo: aguantad en un maizal, de noche, hasta que cante el gallo. Doce minutos en tres sitios: el claro, el laberinto y la granja.\nUn farol en una mano y el arma en la otra: de cerca los frena, levantado por encima de los ojos los ciega.\nSi se te apaga el farol, júntalo con el de un compañero y vuelve a prender.\n¿Cuál está vivo?: acércales el farol; al de verdad le brillan los ojos. Si disparas a uno de trapo, está lleno de cuervos.\nEl maíz se aparta por donde vienen: si les das antes de que salgan, valen el doble.\nEn el laberinto el maíz crece dentro de la sala: hay que encender calabazas, coger mazorcas de oro sin que os vea el gigante y esquivar una cosechadora.\nEn la granja, cabezas de calabaza que hay que cegar, una estampida y el Espantagigantes, que se hace palomitas cuando levantáis todos el farol y sale el sol.\nEntre sitio y sitio eliges arma: palomitera, pararrayos o desgranadora.\nCon panel del Game Master: encender los faroles, soltar cuervos, un relámpago, pasar de oleada.",
+      "notas": "Los avisos, los rayos de las armas y el resplandor de los faroles se ven también con el cielo detrás (en la 0.1 desaparecían).\nJugando uno solo: el farol vuelve a los 5 segundos, hay menos cuervos y más tiempo para encontrar al que está vivo.",
       "juego": {
         "id": "espanta",
         "nombre": "Espantapájaros",
@@ -3457,7 +3457,7 @@
           }
         ]
       },
-      "firma": "91OyEQuC0UwPcQ1LmKmmPcQAl3tMnbHpAWclnF4/uFZszhHRemP6V6vD5Cv+nkqdkqhYweR7B288w3vtjs6DDA=="
+      "firma": "Sc3j7SPIOtOJ9UPXrcrBMzAC8DbID827al2phJ834UYvIHDrS2gvxpCK26L0NsAz22bHha0++f5EHlDI833uAg=="
     }
   ]
 }
