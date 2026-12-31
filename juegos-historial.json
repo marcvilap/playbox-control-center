@@ -892,6 +892,14 @@
     "notas": "Primera versión que se lleva entera desde PlayBox (25 minijuegos + aventura del faraón, en equipo)"
    }
   ],
+  "patas": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-31",
+    "notas": "Juego nuevo. Shooter de zombis en equipo, para niños, en un hotel encantado: tres rondas en tres escenarios (recepción y bar, planta 13, cocinas y comedor), con dos habitaciones cada uno, y el ascensor en medio. Dispara al botón rojo del techo y se le da la vuelta a la gravedad: los zombis se caen al techo. Un pistolón en cada mano y, en las maletas con globos, cuatro armas más: plumas, chispazo, pompas y canicas. Cinco zombis distintos: huésped, camarera, botones, cocinero y el director, que es el jefe final. En PlayBox se puede elegir un solo escenario, la duración y cuánto miedo da."
+   }
+  ],
   "peluqueria": [
    {
     "version": "0.19",

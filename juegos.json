@@ -3219,6 +3219,125 @@
         ]
       },
       "firma": "gyj8tM7b692ans0IIQw8aoIymiJ4JaiI/HSUXXDxWWYpD7cXsRnVXA8x3jzJd8YinUWFzlRCqEKRHKWLS0NYCQ=="
+    },
+    {
+      "id": "patas",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.1/PatasArriba.apk",
+        "sha256": "c142e447b5f59e9bd9eed586c9cae71906895a0f15a42d58507709a1a963d0b1",
+        "tam": 154866521,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.1/PatasArriba.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.1/PatasArriba.apk.parte01"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.1/PatasArriba-0.1-PC.zip",
+        "sha256": "5fb92f8188fac0c5c8feff7f937e99e094e5c2751a47f6e40652a349439df61d",
+        "tam": 109835635,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.1/PatasArriba-0.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/patas/0.1/PatasArriba-0.1-PC.zip.parte01"
+        ]
+      },
+      "notas": "Juego nuevo. Shooter de zombis en equipo, para niños, en un hotel encantado: tres rondas en tres escenarios (recepción y bar, planta 13, cocinas y comedor), con dos habitaciones cada uno, y el ascensor en medio. Dispara al botón rojo del techo y se le da la vuelta a la gravedad: los zombis se caen al techo. Un pistolón en cada mano y, en las maletas con globos, cuatro armas más: plumas, chispazo, pompas y canicas. Cinco zombis distintos: huésped, camarera, botones, cocinero y el director, que es el jefe final. En PlayBox se puede elegir un solo escenario, la duración y cuánto miedo da.",
+      "juego": {
+        "id": "patas",
+        "nombre": "Patas arriba",
+        "paquete": "es.playbox.patas",
+        "prefijo": "PA",
+        "exePC": "PatasArriba.exe",
+        "opciones": [
+          {
+            "clave": "escenario",
+            "nombre": "Escenario",
+            "valores": [
+              "todos",
+              "1",
+              "2",
+              "3"
+            ],
+            "etiquetas": [
+              "Los tres (una horda en cada uno)",
+              "1 · Recepción y bar",
+              "2 · Planta 13",
+              "3 · Cocinas y comedor"
+            ],
+            "defecto": "todos"
+          },
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "8",
+              "10",
+              "12",
+              "15"
+            ],
+            "etiquetas": [
+              "8 min",
+              "10 min",
+              "12 min",
+              "15 min"
+            ],
+            "defecto": "12"
+          },
+          {
+            "clave": "miedo",
+            "nombre": "Dificultad",
+            "valores": [
+              "facil",
+              "normal",
+              "valientes"
+            ],
+            "etiquetas": [
+              "Fácil (peques)",
+              "Normal",
+              "Para valientes"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "2x4",
+              "3x3",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "2 x 4 m",
+              "3 x 3 m",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          }
+        ]
+      },
+      "firma": "Bh2FTfFQ4gD8bQPsAeLwjEFJS/4qoAWmZnNL3ti37g1zJBLqUKw+UX259LAwWPPsz6GRVDNQJNKTuu+LZ7uKBg=="
     }
   ]
 }
