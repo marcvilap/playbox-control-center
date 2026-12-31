@@ -10,6 +10,12 @@
   ],
   "cebo": [
    {
+    "version": "0.2",
+    "code": 2,
+    "fecha": "2026-12-31",
+    "notas": "En una esquina de la sala, el compañero que tienes al lado ya no desaparece al mirarlo."
+   },
+   {
     "version": "0.1",
     "code": 1,
     "fecha": "2026-12-31",
