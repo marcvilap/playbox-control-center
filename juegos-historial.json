@@ -894,6 +894,12 @@
   ],
   "patas": [
    {
+    "version": "0.3",
+    "code": 3,
+    "fecha": "2026-12-31",
+    "notas": "Un, dos, tres, zombi: cada diez segundos se va la luz un momento, se oye arrastrar piedra y las estatuas aparecen más cerca. Las estatuas se distinguen mejor de los zombis que se mueven. El cartel de la comanda va siempre delante y ya no se corta con las paredes. Si hay jugadores en el suelo, vienen menos zombis hasta que se levantan. Durante el director ya no sale el aviso de que queda un minuto."
+   },
+   {
     "version": "0.2",
     "code": 2,
     "fecha": "2026-12-31",
