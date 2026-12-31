@@ -3343,26 +3343,27 @@
     },
     {
       "id": "espanta",
-      "version": "0.2",
-      "code": 2,
+      "version": "0.3",
+      "code": 3,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.2/Espantapajaros.apk",
-        "sha256": "b9bbc1bc3bb6d4f73785f9ab43c91729cead582c1d66e0ed07958caf9b610498",
-        "tam": 132566141,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3/Espantapajaros.apk",
+        "sha256": "db22e51a32158108c3bdd0f0831f6d2add76d7ae6187784af0405065493f5c7b",
+        "tam": 134137674,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.2/Espantapajaros.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.2/Espantapajaros.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3/Espantapajaros.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3/Espantapajaros.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.2/Espantapajaros-0.2-PC.zip",
-        "sha256": "4cecd93bb1696ef575a3d08824a389338d95d54b41f0dede66f92d0ffefa907d",
-        "tam": 94370472,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3/Espantapajaros-0.3-PC.zip",
+        "sha256": "919a4b3cfb08cf7446fef2ef47ac49c5d38951d2c25ce36a13bf2ac40908e22c",
+        "tam": 95917919,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.2/Espantapajaros-0.2-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3/Espantapajaros-0.3-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3/Espantapajaros-0.3-PC.zip.parte01"
         ]
       },
-      "notas": "Los avisos, los rayos de las armas y el resplandor de los faroles se ven también con el cielo detrás (en la 0.1 desaparecían).\nJugando uno solo: el farol vuelve a los 5 segundos, hay menos cuervos y más tiempo para encontrar al que está vivo.",
+      "notas": "Un susto distinto en cada oleada, y otro cuando ya parece que todo ha acabado (antes, solo los había en la primera).\nDos veces por partida se apagan todos los faroles unos segundos y solo se ven ojos.\nSi tu farol se apaga, los espantapájaros se acercan hasta un metro; al volver la luz, retroceden.\nLa música se calla antes de cada susto, y cada ruido sale de alguien que está ahí.\nNiebla baja, ojos que miran desde el maíz y el maíz mucho más cerca.\nGuantes de cuero, sin el «!» amarillo, y los corazones solo salen cuando cambian.\n«¡Que no te vea!» es otro juego: cuando el gigante no mira, los de trapo andan hacia ti.\nEl granjero te dice al oído qué hay que hacer; el cartel solo sale si nadie lo hace.\nNueva opción «Miedo» (poco, normal o mucho), aparte de la dificultad, que se puede cambiar desde el panel a media partida.\nJugando uno o dos, menos espantapájaros que mirar en «¿Cuál está vivo?», y al vivo se le oye respirar.",
       "juego": {
         "id": "espanta",
         "nombre": "Espantapájaros",
@@ -3420,6 +3421,21 @@
             "defecto": "normal"
           },
           {
+            "clave": "sustos",
+            "nombre": "Miedo",
+            "valores": [
+              "poco",
+              "normal",
+              "mucho"
+            ],
+            "etiquetas": [
+              "Poco (sin sustos de cerca)",
+              "Normal",
+              "Mucho"
+            ],
+            "defecto": "normal"
+          },
+          {
             "clave": "espacio",
             "nombre": "Espacio",
             "valores": [
@@ -3457,7 +3473,7 @@
           }
         ]
       },
-      "firma": "Sc3j7SPIOtOJ9UPXrcrBMzAC8DbID827al2phJ834UYvIHDrS2gvxpCK26L0NsAz22bHha0++f5EHlDI833uAg=="
+      "firma": "2it5biJI0XKAWcPFYd23PYxKFHxza3f28PNTTPutg+oz8g2qiLXhhTrwgu/hvJNYNpBS6K33nLtu0TFOFL7iDg=="
     },
     {
       "id": "viamuerta",

@@ -192,6 +192,12 @@
   ],
   "espanta": [
    {
+    "version": "0.3",
+    "code": 3,
+    "fecha": "2026-12-31",
+    "notas": "Un susto distinto en cada oleada, y otro cuando ya parece que todo ha acabado (antes, solo los había en la primera).\nDos veces por partida se apagan todos los faroles unos segundos y solo se ven ojos.\nSi tu farol se apaga, los espantapájaros se acercan hasta un metro; al volver la luz, retroceden.\nLa música se calla antes de cada susto, y cada ruido sale de alguien que está ahí.\nNiebla baja, ojos que miran desde el maíz y el maíz mucho más cerca.\nGuantes de cuero, sin el «!» amarillo, y los corazones solo salen cuando cambian.\n«¡Que no te vea!» es otro juego: cuando el gigante no mira, los de trapo andan hacia ti.\nEl granjero te dice al oído qué hay que hacer; el cartel solo sale si nadie lo hace.\nNueva opción «Miedo» (poco, normal o mucho), aparte de la dificultad, que se puede cambiar desde el panel a media partida.\nJugando uno o dos, menos espantapájaros que mirar en «¿Cuál está vivo?», y al vivo se le oye respirar."
+   },
+   {
     "version": "0.2",
     "code": 2,
     "fecha": "2026-12-31",
