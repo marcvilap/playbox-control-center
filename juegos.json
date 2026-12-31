@@ -3340,6 +3340,124 @@
         ]
       },
       "firma": "x6e3hKoCTZ8fioQF5Y204KsR/C4zl3rLnPMjhYy9zrrLAdE8vJBsghbHW/o9MBAMdjsj+JeEH7Ndf7iF1IjGCg=="
+    },
+    {
+      "id": "espanta",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.1/Espantapajaros.apk",
+        "sha256": "073692894022c189eae3edb04427d15cb4a48cd30a1013df3364a110183939a9",
+        "tam": 132565821,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.1/Espantapajaros.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.1/Espantapajaros.apk.parte01"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.1/Espantapajaros-0.1-PC.zip",
+        "sha256": "e879bfb4da3382c67e949598ad4e6d6f25708964efee2a63efa6ddead9ea1549",
+        "tam": 94370050,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.1/Espantapajaros-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Juego nuevo: aguantad en un maizal, de noche, hasta que cante el gallo. Doce minutos en tres sitios: el claro, el laberinto y la granja.\nUn farol en una mano y el arma en la otra: de cerca los frena, levantado por encima de los ojos los ciega.\nSi se te apaga el farol, júntalo con el de un compañero y vuelve a prender.\n¿Cuál está vivo?: acércales el farol; al de verdad le brillan los ojos. Si disparas a uno de trapo, está lleno de cuervos.\nEl maíz se aparta por donde vienen: si les das antes de que salgan, valen el doble.\nEn el laberinto el maíz crece dentro de la sala: hay que encender calabazas, coger mazorcas de oro sin que os vea el gigante y esquivar una cosechadora.\nEn la granja, cabezas de calabaza que hay que cegar, una estampida y el Espantagigantes, que se hace palomitas cuando levantáis todos el farol y sale el sol.\nEntre sitio y sitio eliges arma: palomitera, pararrayos o desgranadora.\nCon panel del Game Master: encender los faroles, soltar cuervos, un relámpago, pasar de oleada.",
+      "juego": {
+        "id": "espanta",
+        "nombre": "Espantapájaros",
+        "paquete": "es.playbox.espanta",
+        "prefijo": "EP",
+        "exePC": "Espantapajaros.exe",
+        "opciones": [
+          {
+            "clave": "escenario",
+            "nombre": "Escenario",
+            "valores": [
+              "todos",
+              "1",
+              "2",
+              "3"
+            ],
+            "etiquetas": [
+              "Los tres (de la noche al amanecer)",
+              "1 · El claro",
+              "2 · El laberinto",
+              "3 · La granja"
+            ],
+            "defecto": "todos"
+          },
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "8",
+              "10",
+              "12",
+              "15"
+            ],
+            "etiquetas": [
+              "8 min",
+              "10 min",
+              "12 min",
+              "15 min"
+            ],
+            "defecto": "12"
+          },
+          {
+            "clave": "miedo",
+            "nombre": "Dificultad",
+            "valores": [
+              "facil",
+              "normal",
+              "valientes"
+            ],
+            "etiquetas": [
+              "Fácil (peques)",
+              "Normal",
+              "Para valientes"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "2x4",
+              "3x3",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "2 x 4 m",
+              "3 x 3 m",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          }
+        ]
+      },
+      "firma": "91OyEQuC0UwPcQ1LmKmmPcQAl3tMnbHpAWclnF4/uFZszhHRemP6V6vD5Cv+nkqdkqhYweR7B288w3vtjs6DDA=="
     }
   ]
 }

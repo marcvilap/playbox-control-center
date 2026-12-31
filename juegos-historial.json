@@ -190,6 +190,14 @@
     "notas": "Juego nuevo: robos planta a planta en un hotel de lujo, de 1 a 8 jugadores. Coge lo que puedas y vuelve al ascensor antes de que se cierre."
    }
   ],
+  "espanta": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-31",
+    "notas": "Juego nuevo: aguantad en un maizal, de noche, hasta que cante el gallo. Doce minutos en tres sitios: el claro, el laberinto y la granja.\nUn farol en una mano y el arma en la otra: de cerca los frena, levantado por encima de los ojos los ciega.\nSi se te apaga el farol, júntalo con el de un compañero y vuelve a prender.\n¿Cuál está vivo?: acércales el farol; al de verdad le brillan los ojos. Si disparas a uno de trapo, está lleno de cuervos.\nEl maíz se aparta por donde vienen: si les das antes de que salgan, valen el doble.\nEn el laberinto el maíz crece dentro de la sala: hay que encender calabazas, coger mazorcas de oro sin que os vea el gigante y esquivar una cosechadora.\nEn la granja, cabezas de calabaza que hay que cegar, una estampida y el Espantagigantes, que se hace palomitas cuando levantáis todos el farol y sale el sol.\nEntre sitio y sitio eliges arma: palomitera, pararrayos o desgranadora.\nCon panel del Game Master: encender los faroles, soltar cuervos, un relámpago, pasar de oleada."
+   }
+  ],
   "expedicion": [
    {
     "version": "0.2.1",
