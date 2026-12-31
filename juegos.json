@@ -3477,28 +3477,28 @@
     },
     {
       "id": "viamuerta",
-      "version": "0.2",
-      "code": 2,
+      "version": "0.3",
+      "code": 3,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta.apk",
-        "sha256": "0f2addb0aea77162038c845350c408051afa83fd32b5840bc7a1c5d0c3536134",
-        "tam": 191043566,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta.apk",
+        "sha256": "cf9d2def743e6275126d87319b00a904c8f721a6748cac3220c808e481e1c15d",
+        "tam": 191043786,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta-0.2-PC.zip",
-        "sha256": "fd3bae1ee84c4f2d55ec477139d4f439ca221fdd001c9dd651cc1a400ff2b9a9",
-        "tam": 144881322,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta-0.3-PC.zip",
+        "sha256": "84c61c684760c4a466b3a3ede1c83e0aed68465df2d14e8d3b389d9b5c28e2cf",
+        "tam": 144880802,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta-0.2-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta-0.2-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta-0.3-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta-0.3-PC.zip.parte01"
         ]
       },
-      "notas": "Con varias linternas juntas la imagen ya no se quema: «A oscuras» vuelve a dar miedo. El sol del final deslumbra menos y se ven bien las caras.",
+      "notas": "El rayo de sol del final ya no lleva copos repetidos: ahora son motas de polvo sueltas.",
       "juego": {
         "id": "viamuerta",
         "nombre": "Vía muerta",
@@ -3593,7 +3593,7 @@
           }
         ]
       },
-      "firma": "29PgiaVZ5NqGcAaqMzkivIj/jTylj5r19HBHMs+2IFWwCGRsV3bctJTkccUMbExDF2+qOZ98wlEi/fdQNpCzBQ=="
+      "firma": "6wwvxVvcfvBcuzf6q3PA7F2pHYvpEC/JaFbrNbzpUWVQMV8MQ/8LO7w1IFNKVXtPY9wKoxgHrQBDLNYPJkIiDw=="
     },
     {
       "id": "cebo",

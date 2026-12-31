@@ -1275,6 +1275,12 @@
   ],
   "viamuerta": [
    {
+    "version": "0.3",
+    "code": 3,
+    "fecha": "2026-12-31",
+    "notas": "El rayo de sol del final ya no lleva copos repetidos: ahora son motas de polvo sueltas."
+   },
+   {
     "version": "0.2",
     "code": 2,
     "fecha": "2026-12-31",
