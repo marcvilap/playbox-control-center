@@ -10,6 +10,12 @@
   ],
   "cencerros": [
    {
+    "version": "0.7.0",
+    "code": 9,
+    "fecha": "2026-12-31",
+    "notas": "En la cocina hay dos mantas tendidas: poneos detrás para que la luz que busca no os pille. La cuadra ahora es un recorrido por pasillos de tablas, con flechas de tiza. Hay alguien andando al otro lado de las tablas. En la puerta cerrada, meted la mano por el agujero para levantar el pestillo. En la viga caída hay que agacharse. Cuando se apaguen los faroles, encended uno en la vela del fondo y pasad la llama de farol en farol. La tranca se levanta por las dos puntas. En el montacargas, El Callado sale agachado al borde y tira de la cuerda con las dos manos, y a vosotros os cuesta menos agarrarla. Dibujos de tiza, trapos rojos y una mano de luz enseñan lo que hay que hacer."
+   },
+   {
     "version": "0.6.0",
     "code": 8,
     "fecha": "2026-12-31",

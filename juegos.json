@@ -3034,30 +3034,30 @@
     },
     {
       "id": "cencerros",
-      "version": "0.6.0",
-      "code": 8,
+      "version": "0.7.0",
+      "code": 9,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0.apk",
-        "sha256": "8a2dfe4f3112076ccd9c836699e67934f4a2028315f2f5c0ffdef34dc6a63835",
-        "tam": 291911066,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.7.0/Cencerros-0.7.0.apk",
+        "sha256": "9af33de82472f8976f944eb98012bc2de4241ed2308cc87a5373d9a47bf4a716",
+        "tam": 297637317,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.7.0/Cencerros-0.7.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.7.0/Cencerros-0.7.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.7.0/Cencerros-0.7.0.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.7.0/Cencerros-0.7.0.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0-PC.zip",
-        "sha256": "c8e28556f664a564a4ff7000ca3557887b0764344e434b52307af18ff5906cc2",
-        "tam": 250058528,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.7.0/Cencerros-0.7.0-PC.zip",
+        "sha256": "971df787dc52f7c73321c0f73dc4e5fc98ad931a91b49c3fa9bb918cf1dd480c",
+        "tam": 253880091,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.7.0/Cencerros-0.7.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.7.0/Cencerros-0.7.0-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.7.0/Cencerros-0.7.0-PC.zip.parte02"
         ]
       },
-      "notas": "La historia sigue: después de la cocina despertáis a oscuras en la cuadra. Coged un farol y cruzad entre las pieles sin rozar los cencerros; si uno suena, tapadlo con la mano. Cuidado con las máscaras y con el capote que respira. En el rincón, agarrad las cuerdas y tirad hacia abajo, todos a la vez cuando él tire hacia arriba. En la cocina, la mano que entra por la ventana ahora se ilumina para que se vea a la primera. Y mientras él da la vuelta a la casa, un ojo mira por un agujero: no os mováis.",
+      "notas": "En la cocina hay dos mantas tendidas: poneos detrás para que la luz que busca no os pille. La cuadra ahora es un recorrido por pasillos de tablas, con flechas de tiza. Hay alguien andando al otro lado de las tablas. En la puerta cerrada, meted la mano por el agujero para levantar el pestillo. En la viga caída hay que agacharse. Cuando se apaguen los faroles, encended uno en la vela del fondo y pasad la llama de farol en farol. La tranca se levanta por las dos puntas. En el montacargas, El Callado sale agachado al borde y tira de la cuerda con las dos manos, y a vosotros os cuesta menos agarrarla. Dibujos de tiza, trapos rojos y una mano de luz enseñan lo que hay que hacer.",
       "juego": {
         "id": "cencerros",
         "nombre": "Cencerros",
@@ -3112,7 +3112,7 @@
           }
         ]
       },
-      "firma": "J5CmmwTeNFIz39z2Y6WpXqDHBDs5W7umoIjkEec0X0RsCVF/GICkTpVHC2aNaSVOSLshDQyrj4mOabtHeN3lBw=="
+      "firma": "Woyp+yOCWK2a6oUYZr3+FvMbRPPR43TxqxsLbfYXaTkNEaFND2hBxrp4fufyEfBWagKF+25PdphV9LKsArQhBg=="
     },
     {
       "id": "expedicion",
