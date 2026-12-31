@@ -24,6 +24,12 @@
   ],
   "cencerros": [
    {
+    "version": "0.8.0",
+    "code": 10,
+    "fecha": "2026-12-31",
+    "notas": "La historia ya está entera, de la cocina al amanecer. En la bodega, contestad con vuestro cencerro al que suena dentro de un tonel y callad cuando sean golpes. Uno coge el badajo de la campana y lo lleva a la espalda. En la ventisca hay que seguir la cuerda sin soltarla; si coge a uno, sonad todos. Desde ahí la regla cambia: va a por el que se calla. En la ermita, poneos una máscara y sonad al compás de los demás mientras pasa revista. En la torre, tirad de las cuerdas para subir y haced sonar los cencerros cuando se agarre al borde. Arriba, colgad el badajo y dad los doce toques todos a la vez. La opción «Empezar en» lleva directamente a la cuadra, la bodega, la ventisca, la ermita, la torre o la campana."
+   },
+   {
     "version": "0.7.0",
     "code": 9,
     "fecha": "2026-12-31",
