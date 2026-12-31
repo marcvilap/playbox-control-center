@@ -616,6 +616,12 @@
   ],
   "micromacro": [
    {
+    "version": "1.68.0",
+    "code": 90,
+    "fecha": "2026-12-31",
+    "notas": "El Secreto del Faraón, rehecho entero con los dibujos de la carátula y un robot que guía. Al llegar todo es arena: se aparta con las manos y aparece Egipto. En la compuerta tiran todos, unos de las asas y otros de las cuerdas, y el agua pasa entre los pies. El trigo crece al levantar los brazos y se siega con la hoz. Los jeroglíficos cobran vida y cada niño lleva su nombre en un cartucho de oro. Se tira del trineo al son de un tambor. Con cada bloque de la maqueta crece la gran pirámide. El pan se amasa, se hornea con pala y se reparte; al acabar se hace de noche y se encienden las antorchas. Hay que empujar juntos la puerta sellada y encender las lámparas a oscuras. Final en la barca de Ra, volando de noche sobre el valle, para poner la punta de oro. Los demás minijuegos no cambian. Las frases nuevas salen en texto, todavía sin voz."
+   },
+   {
     "version": "1.67.13",
     "code": 89,
     "fecha": "2026-12-14",
