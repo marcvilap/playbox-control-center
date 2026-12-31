@@ -3594,6 +3594,125 @@
         ]
       },
       "firma": "29PgiaVZ5NqGcAaqMzkivIj/jTylj5r19HBHMs+2IFWwCGRsV3bctJTkccUMbExDF2+qOZ98wlEi/fdQNpCzBQ=="
+    },
+    {
+      "id": "cebo",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.1/Cebo.apk",
+        "sha256": "e9cd595688c495aaec430d611a5d9ee046dd5c728f5a9f344dcba3cb1223f371",
+        "tam": 171765172,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.1/Cebo.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.1/Cebo.apk.parte01"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.1/Cebo-0.1-PC.zip",
+        "sha256": "f5afc91c3439e00d3e8b5bc42aee23292c4f271c12db656dbae1255dcb2023b7",
+        "tam": 127843430,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.1/Cebo-0.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.1/Cebo-0.1-PC.zip.parte01"
+        ]
+      },
+      "notas": "Juego nuevo de miedo (14+): un foco rojo cae sobre uno y todos los ahogados van a por él; los demás lo salvan antes de que cambie el foco.\nTres sitios seguidos: la piscina vacía, los vestuarios y la sala de calderas, con nueve rondas distintas.\nEn «Pásalo», el cebo toca a un compañero con la mano y el foco cambia de persona.\nEn «No te muevas», si el cebo se queda quieto los ahogados le huelen y pasan de largo.\nEn «Dos cebos» caen dos focos a la vez y hay que repartirse.\nEn las calderas, girando la válvula roja sale un chorro de vapor que los echa atrás.\nEn «¿A quién miran?» no hay foco: hay que mirar a los ahogados para saber quién es el cebo.\nAl final sale el Socorrista, con su pértiga y su silbato.\nEntre sitio y sitio cada uno elige arma disparándole: recortada, arpón, pistola de bengalas o clavadora.\nQuien aguanta de cebo gana puntos, y salvar al cebo da más que matar.\nDe 1 a 8 jugadores, de 2x4 a 8x8 metros; si juega uno solo, le acompañan dos de la máquina.",
+      "juego": {
+        "id": "cebo",
+        "nombre": "Cebo",
+        "paquete": "es.playbox.cebo",
+        "prefijo": "CB",
+        "exePC": "Cebo.exe",
+        "opciones": [
+          {
+            "clave": "escenario",
+            "nombre": "Escenario",
+            "valores": [
+              "todos",
+              "1",
+              "2",
+              "3"
+            ],
+            "etiquetas": [
+              "Los tres seguidos",
+              "1 · La piscina",
+              "2 · Los vestuarios",
+              "3 · Las calderas"
+            ],
+            "defecto": "todos"
+          },
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "8",
+              "10",
+              "12",
+              "15"
+            ],
+            "etiquetas": [
+              "8 min",
+              "10 min",
+              "12 min",
+              "15 min"
+            ],
+            "defecto": "12"
+          },
+          {
+            "clave": "miedo",
+            "nombre": "Dificultad",
+            "valores": [
+              "facil",
+              "normal",
+              "valientes"
+            ],
+            "etiquetas": [
+              "Suave (primera vez)",
+              "Normal",
+              "Para valientes"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "2x4",
+              "3x3",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "2 x 4 m",
+              "3 x 3 m",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          }
+        ]
+      },
+      "firma": "99aIi6o/bkrw9DoQ8Nmi1u5eXfhyzyigdZtzbLFRyVMZ4yu6V6NOj1LpRlk5CBeB490BSx6d7+z2fW9JpQknDQ=="
     }
   ]
 }

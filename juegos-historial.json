@@ -8,6 +8,14 @@
     "notas": "Juego nuevo. Una gala con las balas a cámara lenta: bolas de cristal que ves venir y que rebotan en las paredes. Esquívalas con el cuerpo o desvíalas con la bandeja de la otra mano. Cuando suena «¡acción!», todas van de golpe cinco veces más rápido durante un momento. Por equipos o todos contra todos, práctica al empezar y rivales de la máquina si falta gente."
    }
   ],
+  "cebo": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2026-12-31",
+    "notas": "Juego nuevo de miedo (14+): un foco rojo cae sobre uno y todos los ahogados van a por él; los demás lo salvan antes de que cambie el foco.\nTres sitios seguidos: la piscina vacía, los vestuarios y la sala de calderas, con nueve rondas distintas.\nEn «Pásalo», el cebo toca a un compañero con la mano y el foco cambia de persona.\nEn «No te muevas», si el cebo se queda quieto los ahogados le huelen y pasan de largo.\nEn «Dos cebos» caen dos focos a la vez y hay que repartirse.\nEn las calderas, girando la válvula roja sale un chorro de vapor que los echa atrás.\nEn «¿A quién miran?» no hay foco: hay que mirar a los ahogados para saber quién es el cebo.\nAl final sale el Socorrista, con su pértiga y su silbato.\nEntre sitio y sitio cada uno elige arma disparándole: recortada, arpón, pistola de bengalas o clavadora.\nQuien aguanta de cebo gana puntos, y salvar al cebo da más que matar.\nDe 1 a 8 jugadores, de 2x4 a 8x8 metros; si juega uno solo, le acompañan dos de la máquina."
+   }
+  ],
   "cencerros": [
    {
     "version": "0.7.0",
