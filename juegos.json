@@ -3034,29 +3034,30 @@
     },
     {
       "id": "cencerros",
-      "version": "0.4.0",
-      "code": 6,
+      "version": "0.6.0",
+      "code": 8,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0.apk",
-        "sha256": "b12adf3b25c0ce38ead9e119f4f2db2e938db5eea55d7a2ed6435f9074153bb2",
-        "tam": 240245339,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0.apk",
+        "sha256": "8a2dfe4f3112076ccd9c836699e67934f4a2028315f2f5c0ffdef34dc6a63835",
+        "tam": 291911066,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0-PC.zip",
-        "sha256": "29db0498f8710c487de6036bf5116cabe02dd8b07e915b49d5fc2f6985c90697",
-        "tam": 196981497,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0-PC.zip",
+        "sha256": "c8e28556f664a564a4ff7000ca3557887b0764344e434b52307af18ff5906cc2",
+        "tam": 250058528,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.4.0/Cencerros-0.4.0-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.6.0/Cencerros-0.6.0-PC.zip.parte02"
         ]
       },
-      "notas": "Alguien te susurra al oído lo que hay que hacer: ya no hay letreros. El cencerro va siempre en tu mano: abierta suena, apretada se calla. A la mano que entra por la ventana hay que quemarla: coge un palo ardiendo de la lumbre y acércaselo. El Callado ahora se ve llegar: se para en la puerta, enciende el farol, viene hacia ti y se te pone cara a cara; agita el cencerro para que te suelte. Al irse se apaga la luz, y cada vez que vuelve está más lejos, quieto, mirándote. Y no te des la vuelta. Todos andan de forma más natural y pisan justo en el suelo, en la casa y en la nieve.",
+      "notas": "La historia sigue: después de la cocina despertáis a oscuras en la cuadra. Coged un farol y cruzad entre las pieles sin rozar los cencerros; si uno suena, tapadlo con la mano. Cuidado con las máscaras y con el capote que respira. En el rincón, agarrad las cuerdas y tirad hacia abajo, todos a la vez cuando él tire hacia arriba. En la cocina, la mano que entra por la ventana ahora se ilumina para que se vea a la primera. Y mientras él da la vuelta a la casa, un ojo mira por un agujero: no os mováis.",
       "juego": {
         "id": "cencerros",
         "nombre": "Cencerros",
@@ -3111,7 +3112,7 @@
           }
         ]
       },
-      "firma": "6NLPCDbcEHP026VFtrOav9PAlnds5H8nsnipTOXBnZbQxhwNub14Hs8ov16lxsBzeOIxZwFjJNcryjYZAmdpBg=="
+      "firma": "J5CmmwTeNFIz39z2Y6WpXqDHBDs5W7umoIjkEec0X0RsCVF/GICkTpVHC2aNaSVOSLshDQyrj4mOabtHeN3lBw=="
     },
     {
       "id": "expedicion",
