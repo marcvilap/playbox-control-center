@@ -3461,28 +3461,28 @@
     },
     {
       "id": "viamuerta",
-      "version": "0.1",
-      "code": 1,
+      "version": "0.2",
+      "code": 2,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta.apk",
-        "sha256": "c290eb83940f1e1810f5391f3a3445e199b968a3a63f4343f13524b6060b50fb",
-        "tam": 191043490,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta.apk",
+        "sha256": "0f2addb0aea77162038c845350c408051afa83fd32b5840bc7a1c5d0c3536134",
+        "tam": 191043566,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta-0.1-PC.zip",
-        "sha256": "ffda490a369761218cd2067ec03fec576191d2b6dbb522fb328582b374436df0",
-        "tam": 144878707,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta-0.2-PC.zip",
+        "sha256": "fd3bae1ee84c4f2d55ec477139d4f439ca221fdd001c9dd651cc1a400ff2b9a9",
+        "tam": 144881322,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta-0.1-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.1/ViaMuerta-0.1-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta-0.2-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.2/ViaMuerta-0.2-PC.zip.parte01"
         ]
       },
-      "notas": "Juego nuevo para adultos (16+): un vagón de metro parado en un túnel y zombis pegados a los cristales.\nSi aciertas, la bala hace un agujerito; si fallas, el cristal se agrieta, y a la tercera grieta entran.\nNueve oleadas en tres vagones, cada una con su juego: puertas que empujar, linternas, zombis dormidos, trampillas y una manivela que arranca el tren.\nEl revisor solo cae con el sol: al final hay que romper todos los cristales.",
+      "notas": "Con varias linternas juntas la imagen ya no se quema: «A oscuras» vuelve a dar miedo. El sol del final deslumbra menos y se ven bien las caras.",
       "juego": {
         "id": "viamuerta",
         "nombre": "Vía muerta",
@@ -3577,7 +3577,7 @@
           }
         ]
       },
-      "firma": "CvGapJ7a8n/yqOebEZlJ5LeoG/tQv0Z41jBuWk4aG+HaXW5YcT2FNxzGquh+g1ZeZbuntpu//2Z8zZRIEmfuBg=="
+      "firma": "29PgiaVZ5NqGcAaqMzkivIj/jTylj5r19HBHMs+2IFWwCGRsV3bctJTkccUMbExDF2+qOZ98wlEi/fdQNpCzBQ=="
     }
   ]
 }

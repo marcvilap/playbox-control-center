@@ -1261,6 +1261,12 @@
   ],
   "viamuerta": [
    {
+    "version": "0.2",
+    "code": 2,
+    "fecha": "2026-12-31",
+    "notas": "Con varias linternas juntas la imagen ya no se quema: «A oscuras» vuelve a dar miedo. El sol del final deslumbra menos y se ven bien las caras."
+   },
+   {
     "version": "0.1",
     "code": 1,
     "fecha": "2026-12-31",
