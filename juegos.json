@@ -3500,28 +3500,29 @@
     },
     {
       "id": "viamuerta",
-      "version": "0.4",
-      "code": 4,
+      "version": "0.5",
+      "code": 5,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4.apk",
-        "sha256": "7375c81a08bcc86a905347619203fedfe8ec56f602a70568f620038c8c7983ef",
-        "tam": 198241883,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.5/ViaMuerta-0.5.apk",
+        "sha256": "0991f2bee0262c5569569dfb03dff22dbf5d2493bd348a8efe3d571a4971c6df",
+        "tam": 242019843,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.5/ViaMuerta-0.5.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.5/ViaMuerta-0.5.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.5/ViaMuerta-0.5.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4-PC.zip",
-        "sha256": "eb3233c553c1cc4d46506da4e2569e472381af2790f46e74dcba091710fe91fd",
-        "tam": 151670902,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.5/ViaMuerta-0.5-PC.zip",
+        "sha256": "d40df626a6b6a4d14b58f2697d9287fb8ba69eeb4ea6cba97b9706fd2147238e",
+        "tam": 195290602,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.5/ViaMuerta-0.5-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.5/ViaMuerta-0.5-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.5/ViaMuerta-0.5-PC.zip.parte02"
         ]
       },
-      "notas": "Las puertas se fuerzan de verdad: meten los dedos en la rendija, agarran las hojas y las abren a tirones, y ninguna mano atraviesa la puerta. Los del fondo entran a rastras o a cuatro patas, en fila. El cristal se agrieta con un dibujo nuevo y, al romperse, cae en pedazos. Un tiro a la cabeza es un muerto: la cabeza revienta y hay mucha más sangre en el suelo, en las paredes y en los cristales. Muchos más chillidos, también a lo lejos en el túnel. Los viajeros dormidos del otro tren ya no se solapan con el vagón. Los del techo arrancan la trampilla, asoman la cabeza, se cuelgan y caen; un cerco rojo avisa de por dónde. Rótulos nuevos en cada oleada, con su dibujo y por qué parada vais. La manivela lleva un aro que dice hacia dónde girar y cuánto falta. Entre tren y tren, el que dejáis se va y llega otro con sus faros. La cabina es distinta a los vagones. El viaje final se hace más despacio, con faros que alumbran el túnel, una estación por la que se pasa de largo y nada que os ataque. El tren para en la estación y ahí está el revisor: siempre a la cabeza, en tres partes, y al caer se abre la salida. Ya no se sale a la calle: se acaba en el andén.",
+      "notas": "El final es otro: el revisor se acerca a oscuras, os tira bombonas (dadles en el aire, o en sus manos), embiste (a tiros a la cabeza se le para) y se esfuma en la oscuridad. Se cuelga del morro y hay que aguantarle ahí hasta que llega otro tren de frente. Música nueva para el revisor y para la salida. El arma se cambia de mano con el botón A o X, y en la práctica se elige con cuál se empieza. El cristal se parte por sus grietas, los pedazos caen y se quedan en el suelo, y suena a cristal de verdad. Seis viajeros nuevos, y la del pelo largo con melena suelta. Los que entran por la ventana rota se cuelan de cabeza y se arrastran. Al entrar por las puertas ya no atraviesan la hoja ni el marco.",
       "juego": {
         "id": "viamuerta",
         "nombre": "Vía muerta",
@@ -3616,7 +3617,7 @@
           }
         ]
       },
-      "firma": "ei18ooz+0r/Hl8G4H/L0yvFLJLm96X0W/223JfVyN5jxo2dGVMWVOXkQnvsUma1Kfab3m6+J8PCjyL8KE0ACAw=="
+      "firma": "D27zwYa6TZVxEUTGPEpG8cFrcfv13ElXVBQzLVJ0pqiZVYlUiI9lT0iqELALukhWXOSOhMilZI+egFasY8pLDQ=="
     },
     {
       "id": "cebo",

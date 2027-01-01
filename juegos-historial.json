@@ -1341,6 +1341,12 @@
   ],
   "viamuerta": [
    {
+    "version": "0.5",
+    "code": 5,
+    "fecha": "2027-01-01",
+    "notas": "El final es otro: el revisor se acerca a oscuras, os tira bombonas (dadles en el aire, o en sus manos), embiste (a tiros a la cabeza se le para) y se esfuma en la oscuridad. Se cuelga del morro y hay que aguantarle ahí hasta que llega otro tren de frente. Música nueva para el revisor y para la salida. El arma se cambia de mano con el botón A o X, y en la práctica se elige con cuál se empieza. El cristal se parte por sus grietas, los pedazos caen y se quedan en el suelo, y suena a cristal de verdad. Seis viajeros nuevos, y la del pelo largo con melena suelta. Los que entran por la ventana rota se cuelan de cabeza y se arrastran. Al entrar por las puertas ya no atraviesan la hoja ni el marco."
+   },
+   {
     "version": "0.4",
     "code": 4,
     "fecha": "2027-01-01",
