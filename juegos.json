@@ -3500,28 +3500,28 @@
     },
     {
       "id": "viamuerta",
-      "version": "0.3",
-      "code": 3,
+      "version": "0.4",
+      "code": 4,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta.apk",
-        "sha256": "cf9d2def743e6275126d87319b00a904c8f721a6748cac3220c808e481e1c15d",
-        "tam": 191043786,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4.apk",
+        "sha256": "7375c81a08bcc86a905347619203fedfe8ec56f602a70568f620038c8c7983ef",
+        "tam": 198241883,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta-0.3-PC.zip",
-        "sha256": "84c61c684760c4a466b3a3ede1c83e0aed68465df2d14e8d3b389d9b5c28e2cf",
-        "tam": 144880802,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4-PC.zip",
+        "sha256": "eb3233c553c1cc4d46506da4e2569e472381af2790f46e74dcba091710fe91fd",
+        "tam": 151670902,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta-0.3-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.3/ViaMuerta-0.3-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/viamuerta/0.4/ViaMuerta-0.4-PC.zip.parte01"
         ]
       },
-      "notas": "El rayo de sol del final ya no lleva copos repetidos: ahora son motas de polvo sueltas.",
+      "notas": "Las puertas se fuerzan de verdad: meten los dedos en la rendija, agarran las hojas y las abren a tirones, y ninguna mano atraviesa la puerta. Los del fondo entran a rastras o a cuatro patas, en fila. El cristal se agrieta con un dibujo nuevo y, al romperse, cae en pedazos. Un tiro a la cabeza es un muerto: la cabeza revienta y hay mucha más sangre en el suelo, en las paredes y en los cristales. Muchos más chillidos, también a lo lejos en el túnel. Los viajeros dormidos del otro tren ya no se solapan con el vagón. Los del techo arrancan la trampilla, asoman la cabeza, se cuelgan y caen; un cerco rojo avisa de por dónde. Rótulos nuevos en cada oleada, con su dibujo y por qué parada vais. La manivela lleva un aro que dice hacia dónde girar y cuánto falta. Entre tren y tren, el que dejáis se va y llega otro con sus faros. La cabina es distinta a los vagones. El viaje final se hace más despacio, con faros que alumbran el túnel, una estación por la que se pasa de largo y nada que os ataque. El tren para en la estación y ahí está el revisor: siempre a la cabeza, en tres partes, y al caer se abre la salida. Ya no se sale a la calle: se acaba en el andén.",
       "juego": {
         "id": "viamuerta",
         "nombre": "Vía muerta",
@@ -3616,7 +3616,7 @@
           }
         ]
       },
-      "firma": "6wwvxVvcfvBcuzf6q3PA7F2pHYvpEC/JaFbrNbzpUWVQMV8MQ/8LO7w1IFNKVXtPY9wKoxgHrQBDLNYPJkIiDw=="
+      "firma": "ei18ooz+0r/Hl8G4H/L0yvFLJLm96X0W/223JfVyN5jxo2dGVMWVOXkQnvsUma1Kfab3m6+J8PCjyL8KE0ACAw=="
     },
     {
       "id": "cebo",

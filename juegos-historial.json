@@ -1323,6 +1323,12 @@
   ],
   "viamuerta": [
    {
+    "version": "0.4",
+    "code": 4,
+    "fecha": "2027-01-01",
+    "notas": "Las puertas se fuerzan de verdad: meten los dedos en la rendija, agarran las hojas y las abren a tirones, y ninguna mano atraviesa la puerta. Los del fondo entran a rastras o a cuatro patas, en fila. El cristal se agrieta con un dibujo nuevo y, al romperse, cae en pedazos. Un tiro a la cabeza es un muerto: la cabeza revienta y hay mucha más sangre en el suelo, en las paredes y en los cristales. Muchos más chillidos, también a lo lejos en el túnel. Los viajeros dormidos del otro tren ya no se solapan con el vagón. Los del techo arrancan la trampilla, asoman la cabeza, se cuelgan y caen; un cerco rojo avisa de por dónde. Rótulos nuevos en cada oleada, con su dibujo y por qué parada vais. La manivela lleva un aro que dice hacia dónde girar y cuánto falta. Entre tren y tren, el que dejáis se va y llega otro con sus faros. La cabina es distinta a los vagones. El viaje final se hace más despacio, con faros que alumbran el túnel, una estación por la que se pasa de largo y nada que os ataque. El tren para en la estación y ahí está el revisor: siempre a la cabeza, en tres partes, y al caer se abre la salida. Ya no se sale a la calle: se acaba en el andén."
+   },
+   {
     "version": "0.3",
     "code": 3,
     "fecha": "2026-12-31",
