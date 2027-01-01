@@ -10,6 +10,12 @@
   ],
   "cebo": [
    {
+    "version": "0.3",
+    "code": 3,
+    "fecha": "2027-01-01",
+    "notas": "Las cabezas revientan y hay algo de sangre (se puede quitar en las opciones). Un tiro en la cabeza basta. Ya no se dispara todo el rato: entre oleadas se buscan fusibles con linterna, se abre la taquilla que suena, se leen signos o se huye del foco. Ocho armas, cada una con su sonido: entran mágnum, soplete y palas. Doce personajes de tamaños y razas distintos, que andan mejor. Los que atacan llevan los ojos encendidos; los demás están grises. Columnas, taquillas y depósitos dentro de la sala. Cuando te toca ser el cebo te cae un rayo, y cuando te salvan te envuelve un escudo. Podio nuevo que sale del agua."
+   },
+   {
     "version": "0.2",
     "code": 2,
     "fecha": "2026-12-31",

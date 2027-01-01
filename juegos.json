@@ -3620,27 +3620,27 @@
     },
     {
       "id": "cebo",
-      "version": "0.2",
-      "code": 2,
+      "version": "0.3",
+      "code": 3,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.2/Cebo.apk",
-        "sha256": "54962d9b878dd02411285583f29d73baf84d3cd85bd9434d8c728918fdd83f30",
-        "tam": 171765272,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.3/Cebo.apk",
+        "sha256": "41554fc23159b86ae7bd02aa6fc2f37f1ffe296f405b945d12aaf477d96b1ee6",
+        "tam": 164303276,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.2/Cebo.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.2/Cebo.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.3/Cebo.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.3/Cebo.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.2/Cebo-0.2-PC.zip",
-        "sha256": "f143b2bdffcfc59070f56892b9b0d76847ecd5e610a902305d96cf93bf623f70",
-        "tam": 127842879,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.3/Cebo-0.3-PC.zip",
+        "sha256": "7c0e0476a5bcc1cc55128e3e5f6aab8fe56e51e692ae59bf1dabb820b20047e2",
+        "tam": 127214426,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.2/Cebo-0.2-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.2/Cebo-0.2-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.3/Cebo-0.3-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cebo/0.3/Cebo-0.3-PC.zip.parte01"
         ]
       },
-      "notas": "En una esquina de la sala, el compañero que tienes al lado ya no desaparece al mirarlo.",
+      "notas": "Las cabezas revientan y hay algo de sangre (se puede quitar en las opciones). Un tiro en la cabeza basta. Ya no se dispara todo el rato: entre oleadas se buscan fusibles con linterna, se abre la taquilla que suena, se leen signos o se huye del foco. Ocho armas, cada una con su sonido: entran mágnum, soplete y palas. Doce personajes de tamaños y razas distintos, que andan mejor. Los que atacan llevan los ojos encendidos; los demás están grises. Columnas, taquillas y depósitos dentro de la sala. Cuando te toca ser el cebo te cae un rayo, y cuando te salvan te envuelve un escudo. Podio nuevo que sale del agua.",
       "juego": {
         "id": "cebo",
         "nombre": "Cebo",
@@ -3698,6 +3698,19 @@
             "defecto": "normal"
           },
           {
+            "clave": "sangre",
+            "nombre": "Sangre",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí",
+              "No (agua sucia)"
+            ],
+            "defecto": "si"
+          },
+          {
             "clave": "espacio",
             "nombre": "Espacio",
             "valores": [
@@ -3735,7 +3748,7 @@
           }
         ]
       },
-      "firma": "5hLby0o7LWC8QNU4igugAI4+fMdbuJA2Qk7oCGl6NGSXJBqgR7yRcGDJlYzdjskta5aJDoO/OzmjFwtGJIH0Aw=="
+      "firma": "3F0WndlaTbhJPegnnEN4naE9AVS93CViS/hXUYPatpS9hfjZfMLMxvBWa6SETG8FSCwQGFf8FAYZofad0ZnvBQ=="
     }
   ]
 }
