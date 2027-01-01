@@ -3034,30 +3034,31 @@
     },
     {
       "id": "cencerros",
-      "version": "0.8.0",
-      "code": 10,
+      "version": "0.9.0",
+      "code": 11,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.8.0/Cencerros-0.8.0.apk",
-        "sha256": "c650f15496de2d88609cafe811d6553534f71b17fe67bc8d25b63e500a8ef047",
-        "tam": 323740724,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0.apk",
+        "sha256": "ed842afee214a20ea7f0ca4be610fb9519a746007d49d7e63cdff6a600cbf54f",
+        "tam": 329643982,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.8.0/Cencerros-0.8.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.8.0/Cencerros-0.8.0.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.8.0/Cencerros-0.8.0.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.8.0/Cencerros-0.8.0.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.8.0/Cencerros-0.8.0-PC.zip",
-        "sha256": "c43f081082e66a757eb0f7bc5f4fd5b27bc0e069621315192d45bb46b4ffb07e",
-        "tam": 278855552,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0-PC.zip",
+        "sha256": "d142fbf1ac32735d729e3ce85f26c0a5dee02a574ff7aea0cad4cfe11b108b13",
+        "tam": 287707451,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.8.0/Cencerros-0.8.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.8.0/Cencerros-0.8.0-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.8.0/Cencerros-0.8.0-PC.zip.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0-PC.zip.parte03"
         ]
       },
-      "notas": "La historia ya está entera, de la cocina al amanecer. En la bodega, contestad con vuestro cencerro al que suena dentro de un tonel y callad cuando sean golpes. Uno coge el badajo de la campana y lo lleva a la espalda. En la ventisca hay que seguir la cuerda sin soltarla; si coge a uno, sonad todos. Desde ahí la regla cambia: va a por el que se calla. En la ermita, poneos una máscara y sonad al compás de los demás mientras pasa revista. En la torre, tirad de las cuerdas para subir y haced sonar los cencerros cuando se agarre al borde. Arriba, colgad el badajo y dad los doce toques todos a la vez. La opción «Empezar en» lleva directamente a la cuadra, la bodega, la ventisca, la ermita, la torre o la campana.",
+      "notas": "En la ventisca, cada uno se queda a solas con él y a uno le susurra que lo ha elegido: desde ahí su cencerro suena a roto. Antes de la última campanada, señalad con el brazo estirado a quien creáis que ya no es de los vuestros. Hay dos finales, según acertéis o no. Quien falla acaba dentro de una piel colgada, a oscuras: buscad la que respira y sonad a su lado para sacarlo. Con dos personas, puede que no haya elegido a nadie: bajad la mano si creéis que el otro sigue siendo él. Las capas de los compañeros ya se ven enteras.",
       "juego": {
         "id": "cencerros",
         "nombre": "Cencerros",
@@ -3135,7 +3136,7 @@
           }
         ]
       },
-      "firma": "Kj6JBQTW0pCa8yzW5ug7T1A/zHvYH3crUiavNVkG33ZMOtExRn/fjUzitQ5A2gBQIR8Xt/2ieoaiz89hBbQqAQ=="
+      "firma": "NvmLsfTdW3pEZdAQkTUmCD7Nqb/yA4xAiNMKxY1HRo+eeXrlW5JdMbtFnzzwzhTMOhRzfFyeimMtkaTS5CtwDw=="
     },
     {
       "id": "expedicion",

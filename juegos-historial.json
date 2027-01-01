@@ -24,6 +24,12 @@
   ],
   "cencerros": [
    {
+    "version": "0.9.0",
+    "code": 11,
+    "fecha": "2027-01-01",
+    "notas": "En la ventisca, cada uno se queda a solas con él y a uno le susurra que lo ha elegido: desde ahí su cencerro suena a roto. Antes de la última campanada, señalad con el brazo estirado a quien creáis que ya no es de los vuestros. Hay dos finales, según acertéis o no. Quien falla acaba dentro de una piel colgada, a oscuras: buscad la que respira y sonad a su lado para sacarlo. Con dos personas, puede que no haya elegido a nadie: bajad la mano si creéis que el otro sigue siendo él. Las capas de los compañeros ya se ven enteras."
+   },
+   {
     "version": "0.8.0",
     "code": 10,
     "fecha": "2026-12-31",
