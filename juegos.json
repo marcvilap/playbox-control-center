@@ -3367,26 +3367,26 @@
     },
     {
       "id": "espanta",
-      "version": "0.3.1",
-      "code": 4,
+      "version": "0.4",
+      "code": 5,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3.1/Espantapajaros.apk",
-        "sha256": "4078c15eec39353f2a722e7ebbdd2f82cd23a9f7a42137cf6b27d7e33471ce49",
-        "tam": 134137774,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.4/Espantapajaros.apk",
+        "sha256": "b379ebff2921f70d60946f4d7f3b6a891fe85fcc86dfce0c05a020fe873a3f9e",
+        "tam": 138648287,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3.1/Espantapajaros.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3.1/Espantapajaros.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.4/Espantapajaros.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.4/Espantapajaros.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3.1/Espantapajaros-0.3.1-PC.zip",
-        "sha256": "0018824cf5733694daef660e76bba824dc459a978edca5faaee39a553ed069c2",
-        "tam": 91127558,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.4/Espantapajaros-0.4-PC.zip",
+        "sha256": "70c980549ed5c770fa2e580b252ed17d0cb0424d98264d349b97032aadad02d7",
+        "tam": 94186751,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.3.1/Espantapajaros-0.3.1-PC.zip.parte00"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/espanta/0.4/Espantapajaros-0.4-PC.zip.parte00"
         ]
       },
-      "notas": "Los compañeros ya no desaparecen al mirarlos cerca del borde en salas grandes.",
+      "notas": "La cosechadora corta todo el maíz por donde pasa, y la tira se queda cortada. El suelo es tierra con relieve: surcos, terrones, paja y charcos que reflejan. Los ojos del maíz son ojos de verdad, que te siguen y parpadean. Cuervos nuevos: pliegan las alas, te miran y sueltan plumas. El gigante busca palpando el suelo con la mano, dedo a dedo. Al empezar eliges con qué mano disparas, y luego se cambia con el botón A. Todos los carteles son ahora tablas viejas pintadas. El maíz se aparta cuando viene alguien por dentro.",
       "juego": {
         "id": "espanta",
         "nombre": "Espantapájaros",
@@ -3496,7 +3496,7 @@
           }
         ]
       },
-      "firma": "KuQc2wqCQNliEPpfvkVCyjfLxFE1nw8EERMS/vu2N52phF6MH86njVDdi6rt6kJNP3qrulxtITE0JIjeXlUoDw=="
+      "firma": "bZDRd3zrzhhpma8A7O+F3wWbjAD3PMPqqXqx83SkQrGsbRSf1etfpobZDPuFk3D6ZnI+FTjbS69RFUoEuVvrBA=="
     },
     {
       "id": "viamuerta",

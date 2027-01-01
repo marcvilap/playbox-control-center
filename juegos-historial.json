@@ -218,6 +218,12 @@
   ],
   "espanta": [
    {
+    "version": "0.4",
+    "code": 5,
+    "fecha": "2027-01-01",
+    "notas": "La cosechadora corta todo el maíz por donde pasa, y la tira se queda cortada. El suelo es tierra con relieve: surcos, terrones, paja y charcos que reflejan. Los ojos del maíz son ojos de verdad, que te siguen y parpadean. Cuervos nuevos: pliegan las alas, te miran y sueltan plumas. El gigante busca palpando el suelo con la mano, dedo a dedo. Al empezar eliges con qué mano disparas, y luego se cambia con el botón A. Todos los carteles son ahora tablas viejas pintadas. El maíz se aparta cuando viene alguien por dentro."
+   },
+   {
     "version": "0.3.1",
     "code": 4,
     "fecha": "2026-12-31",
