@@ -110,6 +110,14 @@
     "notas": "Juego nuevo de miedo para adultos, de 1 a 8 personas. Está la primera estancia, la cocina (unos tres minutos y medio): coges tu cencerro de la pared y te lo cuelgas, y suena de verdad al moverte. Cierras los postigos, apagas el candil y aguantas callado mientras ocho mozos dan la vuelta a la casa. También hay una prueba de oído: suenan diez cencerros a tu alrededor y señalas de dónde viene cada uno. En pruebas: todavía no se ha jugado en gafas."
    }
   ],
+  "cotillas": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2027-01-01",
+    "notas": "Juego nuevo, en versión de prueba: un quién es quién de tamaño natural en un patio de vecinos. Alguien se ha comido la tarta de la boda y los cuatro vecinos disimulan en sus ventanas. Buscáis pistas en los buzones, los tiestos y el cubo, bajáis con la mano la persiana de los que no pueden ser y, cuando solo queda una abierta, tocáis el timbre todos juntos. Hasta tres casos, con un culpable distinto cada vez."
+   }
+  ],
   "dirtyaliens": [
    {
     "version": "0.8",

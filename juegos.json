@@ -3882,6 +3882,89 @@
         ]
       },
       "firma": "Nu4aNmSq6KXn+O6NlThwYRol5bewRX4BbWRoL6Jkep3l/kyucc0k2Ws0EYFaMUdbMyhTHTrz5BtNLHg9zHSYCg=="
+    },
+    {
+      "id": "cotillas",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cotillas/0.1/Cotillas.apk",
+        "sha256": "9f3731454cd39fe733e35be8cb32edaf568aacb657462bba0da686cb52fadb24",
+        "tam": 93290937,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cotillas/0.1/Cotillas.apk.parte00"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cotillas/0.1/Cotillas-0.1-PC.zip",
+        "sha256": "fc241537d2dc69865a97d72975ec6f7ec3c6f01891dda5a840fb7e4731f1c5eb",
+        "tam": 50536671,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cotillas/0.1/Cotillas-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Juego nuevo, en versión de prueba: un quién es quién de tamaño natural en un patio de vecinos. Alguien se ha comido la tarta de la boda y los cuatro vecinos disimulan en sus ventanas. Buscáis pistas en los buzones, los tiestos y el cubo, bajáis con la mano la persiana de los que no pueden ser y, cuando solo queda una abierta, tocáis el timbre todos juntos. Hasta tres casos, con un culpable distinto cada vez.",
+      "juego": {
+        "id": "cotillas",
+        "nombre": "Cotillas",
+        "paquete": "es.playbox.cotillas",
+        "prefijo": "CO",
+        "exePC": "Cotillas.exe",
+        "opciones": [
+          {
+            "clave": "casos",
+            "nombre": "Casos",
+            "valores": [
+              "1",
+              "2",
+              "3"
+            ],
+            "etiquetas": [
+              "Uno (unos 3 min)",
+              "Dos (unos 5 min)",
+              "Tres (unos 7 min)"
+            ],
+            "defecto": "3"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "2x4",
+              "3x3",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "2 x 4 m",
+              "3 x 3 m",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          }
+        ]
+      },
+      "firma": "eNKcwRfXhUeksQUSngJvIL3SGyR7mtpXmUHrrrPRb5JqDnDwGvxXDG/Cojiy3T51QcK0njlFlmbW3FPG0eyDCg=="
     }
   ]
 }
