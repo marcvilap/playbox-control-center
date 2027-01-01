@@ -4098,6 +4098,151 @@
         ]
       },
       "firma": "+q1RV1Igq9LG8XllU8gK2cjeogc9BSh50Uxd3EbzN3FdOTUsGV+G03d4Hzs15unZWfcxG0lq0rxeg/Cd2GmoDA=="
+    },
+    {
+      "id": "hiphip",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/hiphip/0.1/HipHip.apk",
+        "sha256": "448e005f4b95559544507460230133e7aaad0581a92eadf05a01748a02cfcf1f",
+        "tam": 96973699,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/hiphip/0.1/HipHip.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/hiphip/0.1/HipHip.apk.parte01"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/hiphip/0.1/HipHip-0.1-PC.zip",
+        "sha256": "4032e0379928c9d40ea1376cfd19b66df3cc87735ad21bce2d79e2d1b0a2910f",
+        "tam": 54584840,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/hiphip/0.1/HipHip-0.1-PC.zip.parte00"
+        ]
+      },
+      "notas": "Juego nuevo de minijuegos para niños con una pandilla de monstruos. Bombo se ha comido su fiesta de cumpleaños y le ha dado hipo: cada ¡hip! suelta un juego. Seis pruebas: ¡Mi cola!, ¡Mi cara!, Suelo con hambre, Shhh…, ¡Que muerde! y Coro de eructos. Cada una se explica antes con una maqueta animada, tres pasos en un cristal y voz; los avisos y las etiquetas también son de cristal. A mitad de cada prueba llega el hipo y cambia algo. Al final, tres ¡hurras! con los brazos arriba, la tarta con las velas de todos y el podio.",
+      "juego": {
+        "id": "hiphip",
+        "nombre": "¡Hip hip!",
+        "paquete": "es.playbox.hiphip",
+        "prefijo": "HH",
+        "exePC": "HipHip.exe",
+        "opciones": [
+          {
+            "clave": "pruebas",
+            "nombre": "Pruebas",
+            "valores": [
+              "todas",
+              "cola",
+              "cara",
+              "suelo",
+              "shhh",
+              "dientes",
+              "coro"
+            ],
+            "etiquetas": [
+              "Todas, una detrás de otra",
+              "Solo ¡Mi cola! (tres veces)",
+              "Solo ¡Mi cara! (tres veces)",
+              "Solo Suelo con hambre (tres veces)",
+              "Solo Shhh… (tres veces)",
+              "Solo ¡Que muerde! (tres veces)",
+              "Solo Coro de eructos (tres veces)"
+            ],
+            "defecto": "todas"
+          },
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "8",
+              "10",
+              "12",
+              "15"
+            ],
+            "etiquetas": [
+              "8 min · cuatro pruebas",
+              "10 min · cinco pruebas",
+              "12 min · las seis",
+              "15 min · las seis, más largas"
+            ],
+            "defecto": "12"
+          },
+          {
+            "clave": "nivel",
+            "nombre": "Para quién",
+            "valores": [
+              "peques",
+              "normal"
+            ],
+            "etiquetas": [
+              "Los más pequeños (5 a 7 años)",
+              "A partir de 8"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "maquina",
+            "nombre": "Jugadores de la máquina",
+            "valores": [
+              "auto",
+              "no",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "etiquetas": [
+              "Los que hagan falta",
+              "Ninguno",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "2x4",
+              "3x3",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "2 x 4 m",
+              "3 x 3 m",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          }
+        ]
+      },
+      "firma": "pH+Td5zmYe9cqfKeSmjoQZgITrTlaczAoPRxEnzL04Rhu0O0QeeTD9YF8z67AmOqBoI7k5vI7n702iWE8r3QAw=="
     }
   ]
 }
