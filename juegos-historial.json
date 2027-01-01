@@ -692,6 +692,12 @@
   ],
   "micromacro": [
    {
+    "version": "1.68.1",
+    "code": 91,
+    "fecha": "2027-01-01",
+    "notas": "En El Secreto del Faraón, en salas grandes, los compañeros ya no desaparecen cuando los miras cerca de una esquina."
+   },
+   {
     "version": "1.68.0",
     "code": 90,
     "fecha": "2026-12-31",
