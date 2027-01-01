@@ -112,6 +112,12 @@
   ],
   "dirtyaliens": [
    {
+    "version": "0.8",
+    "code": 8,
+    "fecha": "2027-01-01",
+    "notas": "Todos los escenarios son ahora en 3D de verdad, con profundidad. Los bichos ya no disparan: vienen a cogerte, te gritan en la cara y se llevan tu dinero. El bicho raso, Tony, se repite y viene en grupo; el camarero, el cantante, el gordo, la señora de las perlas, el viejo y el jefe salen una sola vez, cada uno con su número y sus frases. Las peleas son más cortas y entre una y otra se busca algo fácil (una llave, tres números, una tarjeta) con las pistas de un pez disecado."
+   },
+   {
     "version": "0.7",
     "code": 7,
     "fecha": "2026-12-30",
