@@ -3034,31 +3034,31 @@
     },
     {
       "id": "cencerros",
-      "version": "0.9.0",
-      "code": 11,
+      "version": "0.10.0",
+      "code": 12,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0.apk",
-        "sha256": "ed842afee214a20ea7f0ca4be610fb9519a746007d49d7e63cdff6a600cbf54f",
-        "tam": 329643982,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0.apk",
+        "sha256": "41eef9cd98c75d9247fd421c0efe9e11cb16dbebff816162f15dabc64f3622a6",
+        "tam": 352098184,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0-PC.zip",
-        "sha256": "d142fbf1ac32735d729e3ce85f26c0a5dee02a574ff7aea0cad4cfe11b108b13",
-        "tam": 287707451,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0-PC.zip",
+        "sha256": "351864ab29f767a2b8e8733b54c1a390c92bd87a1bd1dc638ff2ced2a4263325",
+        "tam": 308244783,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.9.0/Cencerros-0.9.0-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0-PC.zip.parte03"
         ]
       },
-      "notas": "En la ventisca, cada uno se queda a solas con él y a uno le susurra que lo ha elegido: desde ahí su cencerro suena a roto. Antes de la última campanada, señalad con el brazo estirado a quien creáis que ya no es de los vuestros. Hay dos finales, según acertéis o no. Quien falla acaba dentro de una piel colgada, a oscuras: buscad la que respira y sonad a su lado para sacarlo. Con dos personas, puede que no haya elegido a nadie: bajad la mano si creéis que el otro sigue siendo él. Las capas de los compañeros ya se ven enteras.",
+      "notas": "Los sustos cambian de una partida a otra. En la torre, El Callado sube por una escalera de verdad y se asoma a miraros. Arriba hay campanario nuevo, con el badajo bien colgado, y el amanecer se ve sobre un valle nevado. En el laberinto, pieles, suelo y paredes con relieve; para meter la mano por el agujero, primero colgad el candil en el gancho de al lado. En la ventisca, seguid el único farol encendido: lleva hasta la ermita. En la ermita, un aro en el suelo marca cuándo sonar todos a la vez. El badajo se lleva colgado del cuello. Al final se explica mejor quién se ha quedado su cara.",
       "juego": {
         "id": "cencerros",
         "nombre": "Cencerros",
@@ -3136,7 +3136,7 @@
           }
         ]
       },
-      "firma": "NvmLsfTdW3pEZdAQkTUmCD7Nqb/yA4xAiNMKxY1HRo+eeXrlW5JdMbtFnzzwzhTMOhRzfFyeimMtkaTS5CtwDw=="
+      "firma": "dmzUMAKU/xO05N1EBO3yb4R1/gNle3xdE4evaO9ybnaLgCCOdPzET6YhVm68wXRDgFXCMtFLsg9/wHb9ePAbBg=="
     },
     {
       "id": "expedicion",

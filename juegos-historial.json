@@ -30,6 +30,12 @@
   ],
   "cencerros": [
    {
+    "version": "0.10.0",
+    "code": 12,
+    "fecha": "2027-01-01",
+    "notas": "Los sustos cambian de una partida a otra. En la torre, El Callado sube por una escalera de verdad y se asoma a miraros. Arriba hay campanario nuevo, con el badajo bien colgado, y el amanecer se ve sobre un valle nevado. En el laberinto, pieles, suelo y paredes con relieve; para meter la mano por el agujero, primero colgad el candil en el gancho de al lado. En la ventisca, seguid el único farol encendido: lleva hasta la ermita. En la ermita, un aro en el suelo marca cuándo sonar todos a la vez. El badajo se lleva colgado del cuello. Al final se explica mejor quién se ha quedado su cara."
+   },
+   {
     "version": "0.9.0",
     "code": 11,
     "fecha": "2027-01-01",
