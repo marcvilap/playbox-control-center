@@ -1518,27 +1518,27 @@
     },
     {
       "id": "gallina",
-      "version": "0.12",
-      "code": 12,
+      "version": "0.12.1",
+      "code": 13,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12/Gallina-0.12.apk",
-        "sha256": "945fa3c48ecd36735488463d9877074a78b7c5c8698c8f95b7132275a1d512e4",
-        "tam": 155947233,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12.1/Gallina-0.12.1.apk",
+        "sha256": "c477d915b795cb8ac2a5460793c261e915444b6126d10acb4179243f42e7b3da",
+        "tam": 155947097,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12/Gallina-0.12.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12/Gallina-0.12.apk.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12.1/Gallina-0.12.1.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12.1/Gallina-0.12.1.apk.parte01"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12/Gallina-0.12-PC.zip",
-        "sha256": "0454b20e21b203afddc885fd10931b26a71ac25ebb21db268993bd2314720c79",
-        "tam": 112424976,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12.1/Gallina-0.12.1-PC.zip",
+        "sha256": "df50b431aa2a5d9d7809fa6ba4eecc4451a548598991515ccf1faa29f8c11356",
+        "tam": 112423610,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12/Gallina-0.12-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12/Gallina-0.12-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12.1/Gallina-0.12.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/gallina/0.12.1/Gallina-0.12.1-PC.zip.parte01"
         ]
       },
-      "notas": "Al empezar hay un sorteo que te dice si eres azul o naranja, y la cesta te marca tu lado. Eliges entre cinco personajes y su color, y te ves en un espejo. La historia y el juego se explican en tierra, antes de despegar, y el vuelo queda libre para mirar abajo. El laberinto está dentro de un castillo de piedra, con vidrieras y antorchas. Los huevos salen de una catapulta y a veces bajan en paracaídas con premio. Al acabar de robar llega la pasarela de las nubes, con mazos y rodillos, hasta el globo. Cada bicho lleva encima los puntos que vale y se marca a quién disparar. Cuando la gallina mira, avisa de que pares, de por qué te cae el huevo y de cuándo puedes moverte. Césped, bichos y sol nuevos, y final con más confeti y música.",
+      "notas": "En salas grandes, los compañeros ya no desaparecen cuando los miras cerca de una esquina.",
       "juego": {
         "id": "gallina",
         "nombre": "Crazy Pollo",
@@ -1660,7 +1660,7 @@
           }
         ]
       },
-      "firma": "nKMC2ASpKdtLRly/EnyFqSvC4k9WtKgmmLiVfK9aKQxqL0Bgnf/4/qcdctCorbljBVc3b78xPiLc3o4Wr7BDDg=="
+      "firma": "2wasVcXRD4QRnrn1VCspkrwX2k6ixbN1cg9jNi2yTI7kcJqzfGhoHongxgyPOo6MniqFWQP6D4LYwFBOHhwIBA=="
     },
     {
       "id": "voltio",
@@ -3139,28 +3139,28 @@
     },
     {
       "id": "expedicion",
-      "version": "0.2.1",
-      "code": 3,
+      "version": "0.2.2",
+      "code": 4,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.1/Expedicion-0.2.1.apk",
-        "sha256": "809f9dd2522f04a6038f1c68250e9c64605668f3e54d13d2d2dc98c33b4f8dff",
-        "tam": 197268597,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.2/Expedicion-0.2.2.apk",
+        "sha256": "af7ed02d5e3b5784ce1460e142e0413e60f3ab2b8860f89300cd3e255a7db6bd",
+        "tam": 197268313,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.1/Expedicion-0.2.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.1/Expedicion-0.2.1.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.1/Expedicion-0.2.1.apk.parte02"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.2/Expedicion-0.2.2.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.2/Expedicion-0.2.2.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.2/Expedicion-0.2.2.apk.parte02"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.1/Expedicion-0.2.1-PC.zip",
-        "sha256": "6ad1398a16984fa1ddfc5fce2058b2b9006ac12a6e85a10c0247a86fd7a0d9f2",
-        "tam": 151245026,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.2/Expedicion-0.2.2-PC.zip",
+        "sha256": "61660f048f77d1e679d8a2cffa1271ec79a8f00205da4582dff0f2c1a4aa06d5",
+        "tam": 151245743,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.1/Expedicion-0.2.1-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.1/Expedicion-0.2.1-PC.zip.parte01"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.2/Expedicion-0.2.2-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/expedicion/0.2.2/Expedicion-0.2.2-PC.zip.parte01"
         ]
       },
-      "notas": "El volcán, rehecho entero en 3D: es el mismo en el campamento, en la erupción y 1, 10 y 100 años después. Ríos de lava, humo, rayos y hoguera en vivo. Cámara de lava nueva, con cascadas y lago. Corrige la 0.2, en la que la cámara de lava no se veía en las gafas.",
+      "notas": "En salas grandes, los compañeros ya no desaparecen cuando los miras cerca de una esquina.",
       "juego": {
         "id": "expedicion",
         "nombre": "Expedición al volcán",
@@ -3243,7 +3243,7 @@
           }
         ]
       },
-      "firma": "gyj8tM7b692ans0IIQw8aoIymiJ4JaiI/HSUXXDxWWYpD7cXsRnVXA8x3jzJd8YinUWFzlRCqEKRHKWLS0NYCQ=="
+      "firma": "fC10o955Uujbj/u6PMGIsbpyHhdm92oRUYjn1V6QhZl8XGFJNkyl0PVAY4CAIx4A28+EH1gxfPr+30nhvDVDCQ=="
     },
     {
       "id": "patas",

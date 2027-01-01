@@ -238,6 +238,12 @@
   ],
   "expedicion": [
    {
+    "version": "0.2.2",
+    "code": 4,
+    "fecha": "2027-01-01",
+    "notas": "En salas grandes, los compañeros ya no desaparecen cuando los miras cerca de una esquina."
+   },
+   {
     "version": "0.2.1",
     "code": 3,
     "fecha": "2026-12-30",
@@ -341,6 +347,12 @@
    }
   ],
   "gallina": [
+   {
+    "version": "0.12.1",
+    "code": 13,
+    "fecha": "2027-01-01",
+    "notas": "En salas grandes, los compañeros ya no desaparecen cuando los miras cerca de una esquina."
+   },
    {
     "version": "0.12",
     "code": 12,
