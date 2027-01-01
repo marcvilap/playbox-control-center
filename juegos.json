@@ -3764,6 +3764,123 @@
         ]
       },
       "firma": "3F0WndlaTbhJPegnnEN4naE9AVS93CViS/hXUYPatpS9hfjZfMLMxvBWa6SETG8FSCwQGFf8FAYZofad0ZnvBQ=="
+    },
+    {
+      "id": "buh",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/buh/0.1/Buh.apk",
+        "sha256": "2e98f4b936529f0205bdfb2e5bae2c89ae5910efac365e9251d190f0e754f7aa",
+        "tam": 142801394,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/buh/0.1/Buh.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/buh/0.1/Buh.apk.parte01"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/buh/0.1/Buh-0.1-PC.zip",
+        "sha256": "f8cf3bc3d12abeef9ba9af32e8f954575d193d2cf5773211464a538cd176fc2c",
+        "tam": 97760670,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/buh/0.1/Buh-0.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/buh/0.1/Buh-0.1-PC.zip.parte01"
+        ]
+      },
+      "notas": "Juego nuevo para los más pequeños: los que dan miedo son los niños. Os acercáis de puntillas, levantáis los dos brazos y ¡buh!: el monstruo suelta la bombilla que se ha comido y la casa se va encendiendo. Antes de empezar, cada uno elige su máscara delante del espejo y prueba dos sustos. Tres salas con dos juegos en cada una: salón, cocina y desván. Al final, a cada uno le crece una torre con los monstruos que ha asustado.",
+      "juego": {
+        "id": "buh",
+        "nombre": "¡Buh!",
+        "paquete": "es.playbox.buh",
+        "prefijo": "BU",
+        "exePC": "Buh.exe",
+        "opciones": [
+          {
+            "clave": "sala",
+            "nombre": "Salas",
+            "valores": [
+              "todas",
+              "1",
+              "2",
+              "3"
+            ],
+            "etiquetas": [
+              "Las tres, una detrás de otra",
+              "1 · El salón",
+              "2 · La cocina",
+              "3 · El desván"
+            ],
+            "defecto": "todas"
+          },
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "6",
+              "8",
+              "10",
+              "12"
+            ],
+            "etiquetas": [
+              "6 min",
+              "8 min",
+              "10 min",
+              "12 min"
+            ],
+            "defecto": "10"
+          },
+          {
+            "clave": "nivel",
+            "nombre": "Para quién",
+            "valores": [
+              "peques",
+              "normal"
+            ],
+            "etiquetas": [
+              "Los más pequeños (4 a 6 años)",
+              "A partir de 6"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "2x4",
+              "3x3",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "2 x 4 m",
+              "3 x 3 m",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          }
+        ]
+      },
+      "firma": "Nu4aNmSq6KXn+O6NlThwYRol5bewRX4BbWRoL6Jkep3l/kyucc0k2Ws0EYFaMUdbMyhTHTrz5BtNLHg9zHSYCg=="
     }
   ]
 }

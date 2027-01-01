@@ -1,5 +1,13 @@
 {
  "juegos": {
+  "buh": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2027-01-01",
+    "notas": "Juego nuevo para los más pequeños: los que dan miedo son los niños. Os acercáis de puntillas, levantáis los dos brazos y ¡buh!: el monstruo suelta la bombilla que se ha comido y la casa se va encendiendo. Antes de empezar, cada uno elige su máscara delante del espejo y prueba dos sustos. Tres salas con dos juegos en cada una: salón, cocina y desván. Al final, a cada uno le crece una torre con los monstruos que ha asustado."
+   }
+  ],
   "camaralenta": [
    {
     "version": "0.1",
