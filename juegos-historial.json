@@ -230,6 +230,12 @@
   ],
   "espanta": [
    {
+    "version": "0.5",
+    "code": 6,
+    "fecha": "2027-01-01",
+    "notas": "Al empezar, cada uno busca sus huellas a oscuras y el granjero cuenta la historia en un teatro de sombras. Escoges tu personaje entre seis, apuntando con el gatillo. Si te quedas sin luz, un cartel te dice con quién juntar el farol y unas chispas te llevan hasta él. El maíz de oro es nuevo: brilla, se arranca tirando y vuela al saco del marcador. En el final pones los pies en tus huellas y los cajones de madera te suben: gana quien llega más alto. El Game Master puede saltar la historia, y se puede quitar al lanzar la partida."
+   },
+   {
     "version": "0.4",
     "code": 5,
     "fecha": "2027-01-01",
