@@ -30,6 +30,12 @@
   ],
   "cencerros": [
    {
+    "version": "0.11.0",
+    "code": 13,
+    "fecha": "2027-01-01",
+    "notas": "El Callado se mueve con brazos, muñecas y pies de persona, también agachado. El cencerro suena en cuanto mueves la mano o la muñeca. En la ermita te cuentan para qué es la máscara, y ya no hay que seguirlos con el cencerro: coges una vara y golpeas el suelo a la vez que ellos. Sustos nuevos sin chillido: una mano en el hombro, baja del techo despacio, en la torre copia lo que haces, en la fila hay uno de más y al volver la luz está a tu lado. Fuera se ve el vaho al respirar."
+   },
+   {
     "version": "0.10.0",
     "code": 12,
     "fecha": "2027-01-01",

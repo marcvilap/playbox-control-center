@@ -3034,31 +3034,31 @@
     },
     {
       "id": "cencerros",
-      "version": "0.10.0",
-      "code": 12,
+      "version": "0.11.0",
+      "code": 13,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0.apk",
-        "sha256": "41eef9cd98c75d9247fd421c0efe9e11cb16dbebff816162f15dabc64f3622a6",
-        "tam": 352098184,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.11.0/Cencerros-0.11.0.apk",
+        "sha256": "557bd410d0d5d29a21960fcc629873b03755925189c580ab9d70fc87cf5a1f80",
+        "tam": 356820130,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0.apk.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.11.0/Cencerros-0.11.0.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.11.0/Cencerros-0.11.0.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.11.0/Cencerros-0.11.0.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.11.0/Cencerros-0.11.0.apk.parte03"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0-PC.zip",
-        "sha256": "351864ab29f767a2b8e8733b54c1a390c92bd87a1bd1dc638ff2ced2a4263325",
-        "tam": 308244783,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.11.0/Cencerros-0.11.0-PC.zip",
+        "sha256": "0df9a729e0ff0ff2a4d4c0d4f097b696b94c751e9d4f57fa556ef7ffc6bc24b4",
+        "tam": 312946942,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.10.0/Cencerros-0.10.0-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.11.0/Cencerros-0.11.0-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.11.0/Cencerros-0.11.0-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.11.0/Cencerros-0.11.0-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/cencerros/0.11.0/Cencerros-0.11.0-PC.zip.parte03"
         ]
       },
-      "notas": "Los sustos cambian de una partida a otra. En la torre, El Callado sube por una escalera de verdad y se asoma a miraros. Arriba hay campanario nuevo, con el badajo bien colgado, y el amanecer se ve sobre un valle nevado. En el laberinto, pieles, suelo y paredes con relieve; para meter la mano por el agujero, primero colgad el candil en el gancho de al lado. En la ventisca, seguid el único farol encendido: lleva hasta la ermita. En la ermita, un aro en el suelo marca cuándo sonar todos a la vez. El badajo se lleva colgado del cuello. Al final se explica mejor quién se ha quedado su cara.",
+      "notas": "El Callado se mueve con brazos, muñecas y pies de persona, también agachado. El cencerro suena en cuanto mueves la mano o la muñeca. En la ermita te cuentan para qué es la máscara, y ya no hay que seguirlos con el cencerro: coges una vara y golpeas el suelo a la vez que ellos. Sustos nuevos sin chillido: una mano en el hombro, baja del techo despacio, en la torre copia lo que haces, en la fila hay uno de más y al volver la luz está a tu lado. Fuera se ve el vaho al respirar.",
       "juego": {
         "id": "cencerros",
         "nombre": "Cencerros",
@@ -3136,7 +3136,7 @@
           }
         ]
       },
-      "firma": "dmzUMAKU/xO05N1EBO3yb4R1/gNle3xdE4evaO9ybnaLgCCOdPzET6YhVm68wXRDgFXCMtFLsg9/wHb9ePAbBg=="
+      "firma": "ZnqhJXyfqNHg2V53na+/hCE1yrezPkFPcBSZdkiKZnNHbHhPqLCSre8J2PWKr/Tn7VtFvmHHnwJwl1thuOleDA=="
     },
     {
       "id": "expedicion",
