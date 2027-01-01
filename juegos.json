@@ -3965,6 +3965,139 @@
         ]
       },
       "firma": "eNKcwRfXhUeksQUSngJvIL3SGyR7mtpXmUHrrrPRb5JqDnDwGvxXDG/Cojiy3T51QcK0njlFlmbW3FPG0eyDCg=="
+    },
+    {
+      "id": "hoguera",
+      "version": "0.1",
+      "code": 1,
+      "apk": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/hoguera/0.1/Hoguera.apk",
+        "sha256": "5f063e6c568cc24902aa3dc967bb9a1520d69b0d34e91fd8dd18ef79149c4e66",
+        "tam": 207287682,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/hoguera/0.1/Hoguera.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/hoguera/0.1/Hoguera.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/hoguera/0.1/Hoguera.apk.parte02"
+        ]
+      },
+      "pc": {
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/hoguera/0.1/Hoguera-0.1-PC.zip",
+        "sha256": "13e9ce6c644f849c370eed58fa1edf4f7d5deb2ed0439bf1f930ea00a6c9e8b2",
+        "tam": 165414251,
+        "partes": [
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/hoguera/0.1/Hoguera-0.1-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/hoguera/0.1/Hoguera-0.1-PC.zip.parte01"
+        ]
+      },
+      "notas": "Juego nuevo de tiro con arco, todos juntos: de noche y en la nieve, a los muertos solo los para el fuego. Enciendes la flecha en la hoguera, tensas con las dos manos y sueltas. Cada flecha le quita fuego a la hoguera y cada muerto que arde se lo devuelve; si se apaga, hay que reavivarla entre todos. Tres sitios: el bosque, el lago helado y el barco del rey, que se quema entre todos. Empieza con la historia y cada uno elige su vikingo. Al final, un podio sube debajo de cada uno. A partir de 12 años, sin sangre.",
+      "juego": {
+        "id": "hoguera",
+        "nombre": "La última hoguera",
+        "paquete": "es.playbox.hoguera",
+        "prefijo": "HG",
+        "exePC": "Hoguera.exe",
+        "opciones": [
+          {
+            "clave": "escenario",
+            "nombre": "Escenario",
+            "valores": [
+              "todos",
+              "1",
+              "2",
+              "3"
+            ],
+            "etiquetas": [
+              "Los tres seguidos",
+              "1 · El bosque",
+              "2 · El lago helado",
+              "3 · El barco del rey"
+            ],
+            "defecto": "todos"
+          },
+          {
+            "clave": "duracion",
+            "nombre": "Duración",
+            "valores": [
+              "10",
+              "12",
+              "15",
+              "18"
+            ],
+            "etiquetas": [
+              "10 min",
+              "12 min",
+              "15 min",
+              "18 min"
+            ],
+            "defecto": "12"
+          },
+          {
+            "clave": "miedo",
+            "nombre": "Dificultad",
+            "valores": [
+              "facil",
+              "normal",
+              "valientes"
+            ],
+            "etiquetas": [
+              "Suave (primera vez)",
+              "Normal",
+              "Para valientes"
+            ],
+            "defecto": "normal"
+          },
+          {
+            "clave": "intro",
+            "nombre": "Historia al empezar",
+            "valores": [
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Sí (medio minuto)",
+              "No"
+            ],
+            "defecto": "si"
+          },
+          {
+            "clave": "espacio",
+            "nombre": "Espacio",
+            "valores": [
+              "auto",
+              "2x4",
+              "3x3",
+              "4x4",
+              "6x6",
+              "8x8"
+            ],
+            "etiquetas": [
+              "El de las gafas",
+              "2 x 4 m",
+              "3 x 3 m",
+              "4 x 4 m",
+              "6 x 6 m",
+              "8 x 8 m"
+            ],
+            "defecto": "auto"
+          },
+          {
+            "clave": "teleport",
+            "nombre": "Teletransporte (joystick)",
+            "valores": [
+              "auto",
+              "si",
+              "no"
+            ],
+            "etiquetas": [
+              "Solo si hace falta",
+              "Sí",
+              "No"
+            ],
+            "defecto": "auto"
+          }
+        ]
+      },
+      "firma": "+q1RV1Igq9LG8XllU8gK2cjeogc9BSh50Uxd3EbzN3FdOTUsGV+G03d4Hzs15unZWfcxG0lq0rxeg/Cd2GmoDA=="
     }
   ]
 }

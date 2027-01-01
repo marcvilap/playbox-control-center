@@ -474,6 +474,14 @@
     "notas": "Juego nuevo. Un estadio de tebeo de los años setenta, un balón enorme que flota y dos porterías. El balón no se toca: se empuja a tiros de aire. Si le das a un rival, se marea dos segundos y medio y no puede tirar. Dos partes, con cambio de campo, rojos contra azules. Práctica al empezar y rivales de la máquina si falta gente."
    }
   ],
+  "hoguera": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2027-01-01",
+    "notas": "Juego nuevo de tiro con arco, todos juntos: de noche y en la nieve, a los muertos solo los para el fuego. Enciendes la flecha en la hoguera, tensas con las dos manos y sueltas. Cada flecha le quita fuego a la hoguera y cada muerto que arde se lo devuelve; si se apaga, hay que reavivarla entre todos. Tres sitios: el bosque, el lago helado y el barco del rey, que se quema entre todos. Empieza con la historia y cada uno elige su vikingo. Al final, un podio sube debajo de cada uno. A partir de 12 años, sin sangre."
+   }
+  ],
   "lagohelado": [
    {
     "version": "1.5.19",
