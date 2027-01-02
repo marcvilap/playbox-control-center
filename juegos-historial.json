@@ -474,6 +474,14 @@
     "notas": "Juego nuevo. Un estadio de tebeo de los años setenta, un balón enorme que flota y dos porterías. El balón no se toca: se empuja a tiros de aire. Si le das a un rival, se marea dos segundos y medio y no puede tirar. Dos partes, con cambio de campo, rojos contra azules. Práctica al empezar y rivales de la máquina si falta gente."
    }
   ],
+  "hiphip": [
+   {
+    "version": "0.1",
+    "code": 1,
+    "fecha": "2027-01-01",
+    "notas": "Juego nuevo de minijuegos para niños con una pandilla de monstruos. Bombo se ha comido su fiesta de cumpleaños y le ha dado hipo: cada ¡hip! suelta un juego. Seis pruebas: ¡Mi cola!, ¡Mi cara!, Suelo con hambre, Shhh…, ¡Que muerde! y Coro de eructos. Cada una se explica antes con una maqueta animada, tres pasos en un cristal y voz; los avisos y las etiquetas también son de cristal. A mitad de cada prueba llega el hipo y cambia algo. Al final, tres ¡hurras! con los brazos arriba, la tarta con las velas de todos y el podio."
+   }
+  ],
   "hoguera": [
    {
     "version": "0.1",
@@ -1531,6 +1539,12 @@
   ],
   "zonacero": [
    {
+    "version": "12.2",
+    "code": 113,
+    "fecha": "2027-01-02",
+    "notas": "Tus compañeros pisan el suelo: antes se les hundían los pies. La guía de PlayBox sabe en cada momento qué les toca a los jugadores."
+   },
+   {
     "version": "12.1",
     "code": 112,
     "fecha": "2026-12-27",
@@ -2063,14 +2077,6 @@
     "code": 4,
     "fecha": "2026-11-23",
     "notas": "Zona Cero en equipo completo: historia, jefe, vehículos, premios, ver en la tele"
-   }
-  ],
-  "hiphip": [
-   {
-    "version": "0.1",
-    "code": 1,
-    "fecha": "2027-01-01",
-    "notas": "Juego nuevo de minijuegos para niños con una pandilla de monstruos. Bombo se ha comido su fiesta de cumpleaños y le ha dado hipo: cada ¡hip! suelta un juego. Seis pruebas: ¡Mi cola!, ¡Mi cara!, Suelo con hambre, Shhh…, ¡Que muerde! y Coro de eructos. Cada una se explica antes con una maqueta animada, tres pasos en un cristal y voz; los avisos y las etiquetas también son de cristal. A mitad de cada prueba llega el hipo y cambia algo. Al final, tres ¡hurras! con los brazos arriba, la tarta con las velas de todos y el podio."
    }
   ]
  }

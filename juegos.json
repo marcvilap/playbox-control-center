@@ -2,32 +2,32 @@
   "juegos": [
     {
       "id": "zonacero",
-      "version": "12.1",
-      "code": 112,
+      "version": "12.2",
+      "code": 113,
       "apk": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.1/ZonaCero-12.1.apk",
-        "sha256": "0bca73e462b28cd387b8be1d37722131dc876eb5a50d77ce2204c787b367ad9b",
-        "tam": 377945273,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.2/ZonaCero-12.2.apk",
+        "sha256": "be8ca9ff88e077b28ef1e030f701dff239e064d12940e082141195db92951364",
+        "tam": 377952385,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.1/ZonaCero-12.1.apk.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.1/ZonaCero-12.1.apk.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.1/ZonaCero-12.1.apk.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.1/ZonaCero-12.1.apk.parte03",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.1/ZonaCero-12.1.apk.parte04"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.2/ZonaCero-12.2.apk.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.2/ZonaCero-12.2.apk.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.2/ZonaCero-12.2.apk.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.2/ZonaCero-12.2.apk.parte03",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.2/ZonaCero-12.2.apk.parte04"
         ]
       },
       "pc": {
-        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.1/ZonaCero-12.1-PC.zip",
-        "sha256": "5c93e23bf8666b5cce881dda1d9b52c2b91ed2faef8e4128a089088d0208004f",
-        "tam": 338752806,
+        "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.2/ZonaCero-12.2-PC.zip",
+        "sha256": "e50c23a4209bfe4250a6a569200c3b59b7a10887e7aab477d1735c4e57feceec",
+        "tam": 336115036,
         "partes": [
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.1/ZonaCero-12.1-PC.zip.parte00",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.1/ZonaCero-12.1-PC.zip.parte01",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.1/ZonaCero-12.1-PC.zip.parte02",
-          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.1/ZonaCero-12.1-PC.zip.parte03"
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.2/ZonaCero-12.2-PC.zip.parte00",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.2/ZonaCero-12.2-PC.zip.parte01",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.2/ZonaCero-12.2-PC.zip.parte02",
+          "https://raw.githubusercontent.com/marcvilap/playbox-control-center/juegos/zonacero/12.2/ZonaCero-12.2-PC.zip.parte03"
         ]
       },
-      "notas": "Un taxi llega por la calle, frena y bajan cuatro zombis. Saltan desde 27 ventanas y salen también los de la hamburguesería. Sin el coche zombi de antes.",
+      "notas": "Tus compañeros pisan el suelo: antes se les hundían los pies. La guía de PlayBox sabe en cada momento qué les toca a los jugadores.",
       "juego": {
         "id": "zonacero",
         "nombre": "Zona Cero",
@@ -160,7 +160,7 @@
           }
         ]
       },
-      "firma": "6KwuDJ3UCLsu/kxXSOvAzFalNw0GmiX9sjtdyrHnD5JZcvxthzFlpIBiGj0ClRuJ+4+Ba8IEzuOJ0Y0RCJ7yDQ=="
+      "firma": "pX2U8JHGpICn9QZ0qkdcHCqPsre3H8TU/woIxTrVKNViQB7vDtl9e93ExMPwxXCaZfP9QUpYlpgahLd6CF2+CA=="
     },
     {
       "id": "piratas",
