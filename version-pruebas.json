@@ -1,12 +1,12 @@
 {
-  "version": "0.9.120",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.120.exe",
-  "sha256": "d4f478cc23a0f4a5dfd0a07b6011c5ca15292347514d0aecc041d053cad8d776",
-  "firma": "7tBUJjF35X3J8syM5JfUuZzL3q6Fi1DueQlMHdyQRenDqAtiinNNo26RyudpZIHv09CuAvYY3/1uUMxbpcpVCw==",
-  "notas": "Launcher nuevo y mucho más fácil: se abre en los juegos, eliges uno, eliges gafas y a jugar. Las gafas se ven dibujadas: tocas una para arreglarla y añades otra ahí mismo. Ajustes corto, con las actualizaciones a la vista. Guía del Game Master en cada juego: una tira con fotos que va sola por donde van los jugadores y dice qué tienen que hacer y qué decirles si se atascan. Tu sala a medida exacta, por ejemplo 7,6 por 7,9. En el ordenador de administración, decides qué juegos ven los demás centros.",
+  "version": "0.9.121",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.121.exe",
+  "sha256": "6e7adf0b35f7f7538395cf19b64fe83c015861847e8ae35b32401accf9cf4699",
+  "firma": "9rjCMF5q7FBb2SkIN69jz1+8ApiGDfhfHXXMsWsbCVIs5sAHhuou2mdVeT9wmbMTSxzu/6+WmL8dLD5ZEOFVAg==",
+  "notas": "Practicar sin gafas: el juego de verdad con jugadores de mentira en tu ordenador y fallos para aprender a arreglarlos. Revisión antes de jugar: cada gafa en verde o en rojo (batería, wifi, versión, mapa y zona de seguridad) y se arregla con un botón. Si un jugador se sale, vuelve siempre a su misma partida con su nombre y sus puntos, o le cambias la gafa. «Ha pasado algo»: te dice qué ha sido y qué hacer. Partida de instructor: no gasta minutos y todos salen como INSTRUCTOR.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.120-mac",
-    "sha256": "29b948934b4543488a643302ea3d0afbba3c174d77752ce041604aadcfcd21e8",
-    "firma": "9xnt2geM9JqZ/DDcbBXMTLjAQHVOorRb7pIIPqReA65E7ZlsAWCspfuqOS+vV6RvwKOn3MIeFfzvmVqALOKlAA=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.121-mac",
+    "sha256": "c979ac8590bb574c9da31cd580dce34193dd30862b3b34a457da92fedd9c9c0c",
+    "firma": "iyzNgB7suOb9Tem8Pu/kDj6z2F9ho/uPuAAwBPix8jMSO5aQG6ICBaXBcWPImP0lGk9MZ36eWG0dkK4f8bwHBg=="
   }
 }
