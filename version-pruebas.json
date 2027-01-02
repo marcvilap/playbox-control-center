@@ -1,12 +1,12 @@
 {
-  "version": "0.9.119",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.119.exe",
-  "sha256": "87be397be1bbb8bffc4868abb4bb533d11473f9f48d329746e473f16d9bf4e86",
-  "firma": "Y6Bt4PChPKY9lLmwD9Ukl7lUIhBTXKOVdrTbIIqvtMQt8OoZ3u9xlgjKlS1KZ8d2TCNCjWLINLhxYowGpbEzDA==",
+  "version": "0.9.120",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.120.exe",
+  "sha256": "d4f478cc23a0f4a5dfd0a07b6011c5ca15292347514d0aecc041d053cad8d776",
+  "firma": "7tBUJjF35X3J8syM5JfUuZzL3q6Fi1DueQlMHdyQRenDqAtiinNNo26RyudpZIHv09CuAvYY3/1uUMxbpcpVCw==",
   "notas": "Launcher nuevo y mucho más fácil: se abre en los juegos, eliges uno, eliges gafas y a jugar. Las gafas se ven dibujadas: tocas una para arreglarla y añades otra ahí mismo. Ajustes corto, con las actualizaciones a la vista. Guía del Game Master en cada juego: una tira con fotos que va sola por donde van los jugadores y dice qué tienen que hacer y qué decirles si se atascan. Tu sala a medida exacta, por ejemplo 7,6 por 7,9. En el ordenador de administración, decides qué juegos ven los demás centros.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.119-mac",
-    "sha256": "40b8d890623290997d33276c334483edc0ffeb60d648393cc74006a26c33453e",
-    "firma": "pIaiNVfY20iWoc7X7gnPQfp17WZ064TpLxIYzN0uFqK4AMJKpkIbNki/fXowtpz1PeuVH0n5yeLeOSuFtsnoDA=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.120-mac",
+    "sha256": "29b948934b4543488a643302ea3d0afbba3c174d77752ce041604aadcfcd21e8",
+    "firma": "9xnt2geM9JqZ/DDcbBXMTLjAQHVOorRb7pIIPqReA65E7ZlsAWCspfuqOS+vV6RvwKOn3MIeFfzvmVqALOKlAA=="
   }
 }
