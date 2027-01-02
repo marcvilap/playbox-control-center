@@ -1,12 +1,12 @@
 {
-  "version": "0.9.118",
-  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.118.exe",
-  "sha256": "1f5973c20d9e10e24c6da16f51e8d3a8731d808d7e75cbf0f98d216d9a20aa32",
-  "firma": "dGfuJNbO5v7S5vquWYvKnUr+9+5IPoN/GVkXVwBqNs721XU6FstlV56WkDckqq/tCetyPIHizRh8KqAxYmwMDQ==",
-  "notas": "Primer paso del sistema de licencias, en el canal de pruebas y sin obligar a nada: cada ordenador se puede vincular con un codigo del centro (Ajustes, Licencia) y, cuando el centro sea cliente, se cobra por minuto de jugador con el primer minuto de cada partida gratis; La Feria y las pausas no cuentan. Se ve el estado y los minutos que quedan. Sin vincular, todo sigue igual que antes.",
+  "version": "0.9.119",
+  "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.119.exe",
+  "sha256": "87be397be1bbb8bffc4868abb4bb533d11473f9f48d329746e473f16d9bf4e86",
+  "firma": "Y6Bt4PChPKY9lLmwD9Ukl7lUIhBTXKOVdrTbIIqvtMQt8OoZ3u9xlgjKlS1KZ8d2TCNCjWLINLhxYowGpbEzDA==",
+  "notas": "Launcher nuevo y mucho más fácil: se abre en los juegos, eliges uno, eliges gafas y a jugar. Las gafas se ven dibujadas: tocas una para arreglarla y añades otra ahí mismo. Ajustes corto, con las actualizaciones a la vista. Guía del Game Master en cada juego: una tira con fotos que va sola por donde van los jugadores y dice qué tienen que hacer y qué decirles si se atascan. Tu sala a medida exacta, por ejemplo 7,6 por 7,9. En el ordenador de administración, decides qué juegos ven los demás centros.",
   "mac": {
-    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.118-mac",
-    "sha256": "00ba2391024f88606e0c6ee5e436090107b178bc9f97cb55027022e9968cd9d2",
-    "firma": "zBlbw8p4GNkMPOaeGHXvEBO7exDyqwFCCgNfkMid0HT85wzrtS1tTS1SuOmuFR0O+mlUNBWVLemyy3drBkZnCA=="
+    "url": "https://raw.githubusercontent.com/marcvilap/playbox-control-center/actualizaciones/playbox-0.9.119-mac",
+    "sha256": "40b8d890623290997d33276c334483edc0ffeb60d648393cc74006a26c33453e",
+    "firma": "pIaiNVfY20iWoc7X7gnPQfp17WZ064TpLxIYzN0uFqK4AMJKpkIbNki/fXowtpz1PeuVH0n5yeLeOSuFtsnoDA=="
   }
 }
